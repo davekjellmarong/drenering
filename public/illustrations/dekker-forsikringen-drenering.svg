@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img">
+  <rect width="1200" height="600" fill="#eff6ff"/>
+  <rect x="0" y="420" width="1200" height="180" fill="#c9a27e"/>
+  <rect x="0" y="408" width="1200" height="14" fill="#7fae6b"/>
+  <g fill="#a8825f"><circle cx="90" cy="490" r="10"/><circle cx="600" cy="560" r="12"/><circle cx="1110" cy="500" r="11"/></g>
+  <polygon points="140,150 600,20 1060,150" fill="#1e3a8a"/>
+  <rect x="180" y="150" width="840" height="110" fill="#ffffff"/>
+  <rect x="260" y="175" width="90" height="60" rx="4" fill="#bfdbfe"/>
+  <rect x="850" y="175" width="90" height="60" rx="4" fill="#bfdbfe"/>
+  <!-- basement rooms -->
+  <rect x="180" y="260" width="840" height="150" fill="#94a3b8"/>
+  <rect x="200" y="272" width="380" height="126" fill="#dbe7f3"/>
+  <rect x="620" y="272" width="380" height="126" fill="#dbe7f3"/>
+  <!-- left room: water on floor -->
+  <path d="M200 372 q40 -14 80 0 t80 0 t80 0 t60 0 V398 H200Z" fill="#60a5fa"/>
+  <!-- right room: damp wall only -->
+  <g fill="#93b4d6"><ellipse cx="640" cy="320" rx="14" ry="30"/><ellipse cx="660" cy="350" rx="10" ry="22"/><ellipse cx="640" cy="378" rx="12" ry="18"/></g>
+  <!-- tick -->
+  <circle cx="390" cy="318" r="34" fill="#7fae6b"/>
+  <path d="M372 318 l14 14 l26 -30" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- cross -->
+  <circle cx="810" cy="318" r="34" fill="#b4533c"/>
+  <path d="M794 302 l32 32 M826 302 l-32 32" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+  <!-- old cracked drain pipe -->
+  <rect x="150" y="436" width="900" height="34" rx="17" fill="#d6b98c"/>
+  <path d="M470 436 l14 14 l-12 10 l16 10 M760 436 l-10 16 l14 8 l-8 10" stroke="#7a5c3a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <g fill="#60a5fa"><circle cx="480" cy="486" r="7"/><circle cx="756" cy="488" r="7"/></g>
+  <!-- rain -->
+  <g stroke="#60a5fa" stroke-width="5" stroke-linecap="round"><path d="M60 60 l-12 30"/><path d="M110 110 l-12 30"/><path d="M1110 50 l-12 30"/><path d="M1150 120 l-12 30"/></g>
+</svg>

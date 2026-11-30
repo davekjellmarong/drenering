@@ -18,7 +18,7 @@ faq:
   - q: "Er det billigere å gjøre drenering selv?"
     a: "Du sparer arbeidstimer, men tar selv risikoen for feil fall, feil masser eller skade på grunnmur og ledninger. Dyp graving langs en grunnmur er også en sikkerhetsrisiko. Mange velger å grave selv og la en fagperson vurdere resten, men det bør avtales på forhånd."
   - q: "Dekker forsikringen drenering?"
-    a: "Vanligvis ikke selve dreneringen, som regnes som vedlikehold. Skader som følge av plutselige hendelser kan dekkes, men vilkårene varierer. Les vilkårene i din egen forsikring eller spør selskapet."
+    a: "Vanligvis ikke selve dreneringen, som regnes som vedlikehold. Skader som følge av plutselige hendelser kan dekkes, men vilkårene varierer. Les vilkårene i din egen forsikring eller spør selskapet. Hva selskapene selv skriver, er samlet i artikkelen om dekker forsikringen drenering."
   - q: "Hvor ofte må drenering byttes?"
     a: "Huseierne oppgir at en drenering normalt varer mellom 20 og 60 år. Levetiden avhenger av fyllmasser, jordtype, terreng og nedbør. Er du usikker på tilstanden, kan en kamerainspeksjon av drensrøret gi svar før du bestemmer deg."
 sources:

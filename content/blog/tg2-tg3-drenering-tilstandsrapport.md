@@ -80,4 +80,4 @@ Du trenger ikke skifte drenering bare fordi den har TG2. Men en vurdering fra en
 - Det er blitt gjort arbeid på deler av dreneringen og du vet ikke hva.
 - Takvann er koblet til drensrøret eller har dårlig utløp.
 
-Hvordan arbeidet gjøres og hva som bør stå i et tilbud, står i [drenering rundt hus](/drenering/drenering-rundt-hus). Vil du ha en vurdering av din bolig, kan du [be om tilbud](/tilbud) og beskrive TG-graden og alderen i meldingen.
+Hvordan arbeidet gjøres og hva som bør stå i et tilbud, står i [drenering rundt hus](/drenering/drenering-rundt-hus). Husforsikringen følger andre regler enn eierskifteforsikringen; det står i [dekker forsikringen drenering](/blog/dekker-forsikringen-drenering). Vil du ha en vurdering av din bolig, kan du [be om tilbud](/tilbud) og beskrive TG-graden og alderen i meldingen.
