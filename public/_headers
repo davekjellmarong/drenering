@@ -1,0 +1,8 @@
+# next/og writes the generated PNGs without a file extension; Cloudflare Pages
+# would otherwise guess the content type.
+/blog/*/opengraph-image
+  Content-Type: image/png
+/drenering/*/opengraph-image
+  Content-Type: image/png
+/tjenester/*/opengraph-image
+  Content-Type: image/png
