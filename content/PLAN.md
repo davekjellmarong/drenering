@@ -23,6 +23,11 @@ STRATEGY.md section 12): price searches are the biggest commercial cluster,
 city pages are closest to page 1, and overvann searches are a surprisingly
 large group.
 
+### Next up (added 2026-12-02 from a first look at `content/data/gsc/2026-12/`)
+The next run is an optimisation run on this export (STRATEGY.md section 10); use these notes as a starting point, then reorder the backlog from the full data.
+- [ ] Optimisation run on `content/data/gsc/2026-12/`. Impressions roughly doubled from October to November (about 550 → 1 350 per two weeks), clicks are still about 4 a week. Pages at positions 10–20 come first: `/blog/drenerende-masser` (11.5, 257 impressions), `/tjenester/drensror-installasjon` (12.8), `/drenering/vanninntrenging` (15.8), `/drenering/kalkulator` (19.0), `/drenering/kristiansand` (20.3). Rewrite titles/descriptions for CTR where impressions are high and clicks zero (`/drenering/hva-er-drenering` 1 427 impressions, `/drenering/drenerings-renne` 661, `overflatedrenering` 99 impressions at 13.3).
+- [ ] City data: Hamar. "drenering hamar" is at position 13.4 and the first real lead came from Hamar, so this city page is worth the sourced-data treatment before the other remaining cities.
+
 ### Foundation (highest return first)
 - [x] City data framework (partly done 2026-11-02: framework + SSB house counts; rainfall/municipal links still open) (`src/utils/cityData.ts`, sourced fields only, components render only present fields; STRATEGY.md section 5). Fill the striking-distance cities first: Sandnes (position 12.6), Kristiansand (17.7), Tromsø (16.8), Stavanger (18.9). Also give city titles/descriptions a CTR-oriented rewrite.
 - [x] City data: Trondheim (23.6), Tønsberg (21.7), Fredrikstad (24.8), Drammen (31.4). (done 2026-11-03)
