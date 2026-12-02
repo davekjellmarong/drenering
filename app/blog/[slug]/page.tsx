@@ -30,7 +30,6 @@ export async function generateMetadata({
       url: `/blog/${slug}`,
       publishedTime: article.date,
       modifiedTime: article.updated,
-      images: article.image ? [article.image] : undefined,
     },
   };
 }

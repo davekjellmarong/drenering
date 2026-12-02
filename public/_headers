@@ -1,0 +1,5 @@
+# Next.js writes the generated Open Graph PNGs without a file extension
+/blog/*/opengraph-image
+  Content-Type: image/png
+/drenering/*/opengraph-image
+  Content-Type: image/png
