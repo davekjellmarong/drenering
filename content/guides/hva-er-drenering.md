@@ -1,11 +1,11 @@
 ---
 title: "Hva er drenering?"
-metaTitle: "Hva er drenering? Forklaring, deler og levetid"
+metaTitle: "Hva er drenering? Slik fungerer drenering rundt hus"
 navTitle: "Hva er drenering?"
-description: "Hva er drenering? Drensrør og drenerende masser leder vann bort fra grunnmuren. Se hvordan det virker, hvor vannet tar veien, levetid og tegn på svikt."
+description: "Hva er drenering, og hvordan drenerer man et hus? Se hvordan drensrør og drenerende masser leder vannet bort fra grunnmuren, hvor det tar veien og levetid."
 summary: "Drenering betyr å lede bort vann. Rundt et hus handler det om å senke vannet i grunnen under kjellergulvet og lede bort overflatevann, med drensrør i drenerende masser langs grunnmuren. Ifølge Huseierne varer en drenering normalt 20–60 år."
 date: "2025-02-28"
-updated: "2026-11-06"
+updated: "2026-12-03"
 readingTime: 6
 order: 1
 image: "/illustrations/hva-er-drenering.svg"
@@ -19,6 +19,10 @@ faq:
     a: "Huseierne oppgir normalt 20–60 år. Hvor i spennet du havner, avhenger av massene som ble brukt, jordtype, terreng og nedbør. Er du usikker på tilstanden, kan en kamerainspeksjon av drensrøret vise om det er tett eller skadet."
   - q: "Hva er forskjellen på drenering og overvannshåndtering?"
     a: "Drenering tar vannet som allerede har sunket ned i grunnen rundt grunnmuren. Overvannshåndtering handler om vannet fra tak og overflater og om hvor det skal ta veien. Takvann skal ikke føres inn på husdreneringen, men i egne rør."
+  - q: "Hvordan drenerer man et hus?"
+    a: "Vanligvis graves det fram langs grunnmuren, og et perforert drensrør legges med fall i drenerende masser, pakket i fiberduk, med et utløp som tar vannet bort. I tillegg bør terrenget ha fall bort fra huset og takvannet ledes i egne rør. Hele rekkefølgen står i guiden om [drenering rundt hus](/drenering/drenering-rundt-hus)."
+  - q: "Hvordan kan jeg drenere vann bort fra huset uten å grave?"
+    a: "Det du kan gjøre uten graving, er å få vannet til å ikke havne ved grunnmuren: sørg for fall på terrenget bort fra huset, koble nedløpene fra og lede takvannet bort, og rens rennene. Det erstatter ikke drensrør rundt grunnmuren hvis vannet allerede står i grunnen. Se [drenering uten graving](/blog/drenering-uten-graving) og [overflatedrenering](/drenering/drenerings-renne)."
   - q: "Kan jeg gjøre drenering selv?"
     a: "Mange gjør deler av jobben selv, typisk gravingen, men feil fall på rørene, feil masser eller skade på grunnmuren gir problemer som er dyre å rette opp. Dyp graving langs en grunnmur er også en sikkerhetsrisiko. Avtal på forhånd hva du gjør selv og hva fagfolk gjør."
 sources:

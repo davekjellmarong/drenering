@@ -1,11 +1,11 @@
 ---
 title: "Dreneringsrenne og overflatedrenering"
-metaTitle: "Dreneringsrenne: overflatedrenering for innkjørsel og uteplass"
+metaTitle: "Overflatedrenering: dreneringsrenne, fall og utløp"
 navTitle: "Dreneringsrenne"
-description: "Når trenger du dreneringsrenne? Slik fungerer overflatedrenering foran garasje, innkjørsel og terrasse, og hva du bør tenke på ved valg og montering."
+description: "Overflatedrenering leder regn og smeltevann bort fra huset. Se når du trenger dreneringsrenne, hva som kan løse det uten renne, og hva utløpet må være."
 summary: "En dreneringsrenne er en åpen renne med rist som samler opp regn og smeltevann fra harde flater som innkjørsel, garasjeplass og terrasse, og leder det bort før det renner mot huset. Den løser overflatevann, men erstatter ikke drenering rundt grunnmuren."
 date: "2025-03-01"
-updated: "2026-11-05"
+updated: "2026-12-03"
 readingTime: 4
 order: 6
 image: "/illustrations/dreneringsrenne.svg"
@@ -13,6 +13,8 @@ imageAlt: "Innkjørsel med dreneringsrenne foran garasjen som fanger regnvannet.
 faq:
   - q: "Erstatter en dreneringsrenne drenering rundt huset?"
     a: "Nei. Rennen tar vann på overflaten. Vann som allerede har trukket ned i bakken mot grunnmuren, må håndteres av drenering rundt grunnmuren."
+  - q: "Hva er overflatedrenering?"
+    a: "Å lede bort regn og smeltevann som renner på bakken, før det trekker ned mot grunnmuren. Det kan være en dreneringsrenne, fall på terrenget eller et frakoblet taknedløp. Vann som allerede er i grunnen, tas av drenering rundt grunnmuren."
   - q: "Hva er forskjellen på overflatedrenering og overvannshåndtering?"
     a: "Overflatedrenering er selve løsningen, for eksempel en renne som samler vann fra en flate. Overvannshåndtering er hele planen for hvor regn og smeltevann fra tak og tomt skal ta veien."
   - q: "Hvor skal vannet fra rennen gå?"
@@ -34,6 +36,16 @@ En dreneringsrenne er en smal, nedfelt renne med rist på toppen. Den legges på
 - Nederst i en innkjørsel som heller mot huset
 - Langs terrasse, uteplass eller hellelegging uten nok fall
 - Ved kjellernedgang og trapper
+
+## Overflatedrenering uten renne
+
+Ikke alt overflatevann krever en renne. Før du kjøper noe, kan du sjekke tre ting:
+
+- **Terrenget.** Heller bakken mot huset, bringer hvert regnskyll vann mot grunnmuren. Fall bort fra huset er det billigste tiltaket, men det kan kreve at massene flyttes eller at belegget legges om.
+- **Nedløpene.** Slippes takvannet ut like ved grunnmuren, blir det mye vann på ett sted. Se avsnittet om frakobling under.
+- **Rennene på taket.** Tette takrenner gir overløp langs veggen. Rens dem for løv.
+
+En renne gjør mest nytte der vannet kommer fra en stor hard flate, som innkjørsel eller hellelegging, og ikke har noe naturlig sted å gå.
 
 ## Overflatedrenering eller grunnmursdrenering?
 

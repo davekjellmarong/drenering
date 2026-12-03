@@ -9,7 +9,7 @@ export const metadata = {
   alternates: { canonical: "/drenering/kalkulator" },
   title: "Drenering kalkulator: regn ut meter og grov pris",
   description:
-    "Regn ut meter grunnmur og se et grovt prisspenn for drenering, med sjekkliste over det som påvirker prisen. Et regnestykke, ikke et tilbud.",
+    "Drenering kalkulator: regn ut meter grunnmur og få et grovt prisspenn per løpemeter, med sjekkliste over det som påvirker prisen. Ikke et tilbud.",
   openGraph: {
     type: "website",
     title: "Drenering kalkulator: regn ut meter og grov pris",
