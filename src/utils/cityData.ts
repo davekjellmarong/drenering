@@ -37,4 +37,6 @@ export const CITY_DATA: Record<string, CityData> = {
   asker: { municipality: "Asker", detachedHouses: { value: 21774, year: "2026", ...SSB_BOLIGER } },
   larvik: { municipality: "Larvik", detachedHouses: { value: 13032, year: "2026", ...SSB_BOLIGER } },
   lillehammer: { municipality: "Lillehammer", detachedHouses: { value: 6834, year: "2026", ...SSB_BOLIGER } },
+  // Added 2026-12-04 (same method; region code 3403, since 0403 is the pre-2020 Hamar; Larvik 13 032 re-checked).
+  hamar: { municipality: "Hamar", detachedHouses: { value: 7248, year: "2026", ...SSB_BOLIGER } },
 };
