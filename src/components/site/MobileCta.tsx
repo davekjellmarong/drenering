@@ -15,6 +15,7 @@ export function MobileCta() {
     <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-white/95 p-3 backdrop-blur sm:hidden">
       <Link
         href="/tilbud"
+        data-cta="mobile-bar"
         className="block rounded-lg bg-clay-500 py-3 text-center font-semibold text-white"
       >
         Få gratis tilbud på drenering

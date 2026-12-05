@@ -5,6 +5,7 @@ import { POSTHOG_SNIPPET } from "@/src/utils/posthogSnippet";
 import { Header } from "@/src/components/site/Header";
 import { Footer } from "@/src/components/site/Footer";
 import { MobileCta } from "@/src/components/site/MobileCta";
+import { Analytics } from "@/src/components/site/Analytics";
 import { ContentMethods } from "@/src/queryFactory/Article";
 import { CityMethods } from "@/src/queryFactory/City";
 import ReactQueryProvider from "@/src/providers/ReactQueryProvider";
@@ -95,6 +96,7 @@ export default async function RootLayout({
         </ReactQueryProvider>
         <Footer guides={guides} services={services} cities={cities} />
         <MobileCta />
+        <Analytics />
       </body>
     </html>
   );

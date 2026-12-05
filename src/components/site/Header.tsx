@@ -92,6 +92,7 @@ export function Header({ guides }: { guides: NavItem[] }) {
         <div className="flex items-center gap-2">
           <Link
             href="/tilbud"
+            data-cta="header"
             className="hidden rounded-lg bg-clay-500 px-4 py-2 text-sm font-semibold text-white hover:bg-clay-600 sm:inline-block"
           >
             Få gratis tilbud
@@ -137,6 +138,7 @@ export function Header({ guides }: { guides: NavItem[] }) {
           ))}
           <Link
             href="/tilbud"
+            data-cta="header-menu"
             className="mt-4 block rounded-lg bg-clay-500 px-4 py-3 text-center font-semibold text-white"
           >
             Få gratis tilbud

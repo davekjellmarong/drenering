@@ -24,7 +24,7 @@ export function Faq({
   };
 
   return (
-    <section aria-labelledby="faq" className="mt-12">
+    <section aria-labelledby="faq" data-faq className="mt-12">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

@@ -41,6 +41,7 @@ export function Footer({ guides, services, cities }: FooterProps) {
             </p>
             <Link
               href="/tilbud"
+              data-cta="footer"
               className="mt-5 inline-block rounded-lg bg-clay-500 px-4 py-2 font-semibold text-white hover:bg-clay-600"
             >
               Få gratis tilbud

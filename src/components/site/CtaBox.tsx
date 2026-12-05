@@ -16,6 +16,7 @@ export function CtaBox({ title = "Vil du ha tilbud på jobben?" }: { title?: str
           <Link
             key={type.id}
             href={`/tilbud?jobb=${type.id}`}
+            data-cta="ctabox-jobtype"
             className="rounded-full border border-slate-500 px-3 py-1.5 text-sm text-slate-100 hover:border-white hover:text-white"
           >
             {type.title}
@@ -24,6 +25,7 @@ export function CtaBox({ title = "Vil du ha tilbud på jobben?" }: { title?: str
       </div>
       <Link
         href="/tilbud"
+        data-cta="ctabox"
         className="mt-5 inline-block rounded-lg bg-clay-500 px-5 py-3 font-semibold text-white hover:bg-clay-600"
       >
         Få gratis tilbud

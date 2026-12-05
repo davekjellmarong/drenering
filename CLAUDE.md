@@ -113,6 +113,13 @@ whole site its credibility.
   `<head>` by `app/layout.tsx`. Keep the loader line verbatim. There is no
   consent banner yet (the owner's temporary choice); the privacy page
   describes the setup, so update it if the tracking changes.
+- Custom events go through `track()` in `src/utils/track.ts` (never names,
+  phone, email or address). Current events: `quote_form_viewed`,
+  `quote_step_completed`, `quote_submitted`, `quote_submit_failed`,
+  `quote_quickstart_submitted`, `calculator_used`, plus `quote_cta_clicked` and
+  `faq_opened` from the site-wide listener in `src/components/site/Analytics.tsx`.
+  A new link to `/tilbud` is tracked automatically; give prominent ones a
+  `data-cta="<location>"` attribute so they can be told apart.
 - Static export means no Next.js server features: no middleware, no
   `redirects()`, no route handlers that take POST, no server actions, no image
   optimisation, no ISR. Redirects go in `public/_redirects`.

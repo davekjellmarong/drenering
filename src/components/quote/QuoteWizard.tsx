@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { ArrowLeft, ArrowRight, Check } from "lucide-react";
 import { submitForm } from "@/src/utils/submitForm";
+import { track } from "@/src/utils/track";
 import {
   BASEMENT,
   BUILD_YEARS,
@@ -119,6 +120,11 @@ export function QuoteWizard() {
   // Carry over answers from the quick start on the home and city pages.
   useEffect(() => {
     const job = jobTypeById(params.get("jobb"));
+    track("quote_form_viewed", {
+      prefilled_job: job?.id,
+      prefilled_postcode: Boolean(params.get("postnr")),
+      city: params.get("by") ?? undefined,
+    });
     setAnswers((prev) => ({
       ...prev,
       jobtype: job?.value ?? prev.jobtype,
@@ -152,6 +158,18 @@ export function QuoteWizard() {
       );
       return;
     }
+    // Job details only; never names, phone, email or address.
+    track("quote_step_completed", {
+      step: step + 1,
+      step_name: STEPS[step],
+      jobtype: answers.jobtype,
+      ...(step === 0 && { timing: answers.timing || undefined }),
+      ...(step === 1 && {
+        housetype: answers.housetype || undefined,
+        buildyear: answers.buildyear || undefined,
+        basement: answers.basement || undefined,
+      }),
+    });
     if (step < STEPS.length - 1) {
       setStep(step + 1);
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -164,9 +182,19 @@ export function QuoteWizard() {
     setSending(true);
     try {
       await submitForm("tilbud", { ...answers, consent: "Ja" });
+      track("quote_submitted", {
+        jobtype: answers.jobtype,
+        timing: answers.timing || undefined,
+        housetype: answers.housetype || undefined,
+        buildyear: answers.buildyear || undefined,
+        basement: answers.basement || undefined,
+        has_description: answers.description.trim() !== "",
+      });
       router.push("/tilbud/takk");
     } catch (e) {
-      setError(e instanceof Error ? e.message : "Noe gikk galt. Prøv igjen.");
+      const message = e instanceof Error ? e.message : "Noe gikk galt. Prøv igjen.";
+      track("quote_submit_failed", { error: message, jobtype: answers.jobtype });
+      setError(message);
       setSending(false);
     }
   };

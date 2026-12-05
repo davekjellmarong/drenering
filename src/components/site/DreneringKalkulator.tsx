@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { track } from "@/src/utils/track";
 import Link from "next/link";
 
 // Huseierne.no (updated 06.11.2025): "Priser for drenering varierer mellom
@@ -63,6 +64,16 @@ export function DreneringKalkulator() {
   const [bredde, setBredde] = useState("8");
   const [direkte, setDirekte] = useState("");
   const [svar, setSvar] = useState<Record<string, string>>({});
+
+  // One calculator_used event per visit, on the visitor's first change.
+  const touched = useRef(false);
+  const first = useRef(true);
+  useEffect(() => {
+    if (first.current) { first.current = false; return; }
+    if (touched.current) return;
+    touched.current = true;
+    track("calculator_used");
+  }, [lengde, bredde, direkte, svar]);
 
   const rect = 2 * (Number(lengde) + Number(bredde));
   const meter = direkte !== "" ? Number(direkte) : rect;
@@ -161,7 +172,7 @@ export function DreneringKalkulator() {
         )}
       </div>
 
-      <Link href="/tilbud?jobb=ny-drenering"
+      <Link href="/tilbud?jobb=ny-drenering" data-cta="calculator"
         className="mt-6 inline-block rounded-lg bg-clay-500 px-5 py-3 font-semibold text-white hover:bg-clay-600">
         Få pris på din bolig
       </Link>

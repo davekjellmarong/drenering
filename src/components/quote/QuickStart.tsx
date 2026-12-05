@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { JOB_TYPES } from "./options";
+import { track } from "@/src/utils/track";
 
 // First step of the quote form, embedded on the home and city pages. It sends
 // the visitor to /tilbud with their answers in the URL, so nothing is lost.
@@ -18,6 +19,12 @@ export function QuickStart({ city }: { city?: string }) {
     if (job) params.set("jobb", job);
     if (zip) params.set("postnr", zip);
     if (city) params.set("by", city);
+    track("quote_quickstart_submitted", {
+      jobtype: job || undefined,
+      has_postcode: Boolean(zip),
+      city,
+      page: window.location.pathname,
+    });
     router.push(`/tilbud${params.size ? `?${params}` : ""}`);
   };
 

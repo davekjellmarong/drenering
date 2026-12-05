@@ -170,6 +170,7 @@ export function ArticleLayout({ article, url, breadcrumbs, related }: ArticleLay
               </p>
               <Link
                 href="/tilbud"
+                data-cta="article-sidebar"
                 className="mt-4 block rounded-lg bg-clay-500 py-2.5 text-center text-sm font-semibold text-white hover:bg-clay-600"
               >
                 Kom i gang
