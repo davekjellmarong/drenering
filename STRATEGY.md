@@ -239,6 +239,11 @@ Never use paid links, link networks or link exchanges at scale.
   2. pages at positions 8–20: add the missing subtopics and FAQs, and strengthen internal links;
   3. queries with no matching page: add them to the backlog;
   4. log the before and after.
+- **Visitor behaviour:** a local job writes a PostHog report every Monday to
+  `content/data/posthog/YYYY-WW.md` (what's read, scroll depth, quote-form
+  drop-off, bot traffic, 3 content suggestions). Read the newest one when
+  choosing which existing page to improve, and weigh its suggestions alongside
+  PLAN.md; small samples are hints, not proof.
 - **Refresh runs:** PLAN.md mixes in refresh and fact-audit runs. Old pages
   with unsourced claims hurt trust more than missing pages do.
 - **Leads:** if a run notices the quote form failing, put it at the top of
