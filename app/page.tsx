@@ -64,8 +64,10 @@ export default async function HomePage() {
               Få tilbud på drenering fra firma i ditt område
             </h1>
             <p className="mt-5 max-w-xl text-lg text-slate-700">
-              Beskriv jobben én gang, så sender vi forespørselen til opptil 3
-              dreneringsfirma der du bor. Du sammenligner og velger selv.
+              Drenering fører vann i grunnen vekk fra de delene av huset som
+              ligger mot bakken, og beskytter mot fukt og skader. Beskriv jobben
+              én gang, så sender vi forespørselen til opptil 3 dreneringsfirma
+              der du bor. Du sammenligner og velger selv.
             </p>
             <ul className="mt-6 grid gap-2 text-slate-700 sm:grid-cols-2">
               {["Opptil 3 tilbud", "Ingen forpliktelser", "Firma i ditt område", "Ærlige guider om pris"].map((item) => (
@@ -85,6 +87,51 @@ export default async function HomePage() {
           </div>
           <QuickStart />
         </div>
+      </section>
+
+      {/* Crawlable intro text */}
+      <section className="container mx-auto max-w-3xl px-4 pt-16">
+        <h2 className="text-3xl font-bold tracking-tight text-ink-900">Hva er drenering, og hva innebærer jobben?</h2>
+        <p className="mt-4 text-slate-700">
+          Drenering er et system av drensrør og drenerende masser som samler vann
+          i grunnen og fører det bort fra grunnmuren. Huseierne oppgir at en
+          fungerende drenering vanligvis varer mellom 20 og 60 år, og at vær og
+          grunnforhold påvirker levetiden. Alder alene betyr altså ikke at du må
+          grave. Les{" "}
+          <Link href="/drenering/hva-er-drenering" className="font-semibold text-brand-700 underline">
+            hva drenering er og hvordan den virker
+          </Link>{" "}
+          eller sjekk{" "}
+          <Link href="/blog/tegn-pa-at-boligen-trenger-ny-drenering" className="font-semibold text-brand-700 underline">
+            tegn på at boligen trenger ny drenering
+          </Link>
+          .
+        </p>
+        <p className="mt-4 text-slate-700">
+          Jobben går ut på å grave fram grunnmuren, legge nytt drensrør med fall
+          vekk fra huset (Huseierne anbefaler 1:200, altså 1 cm på 2 meter),
+          fylle på drenerende masser og gjerne isolere og beskytte muren før
+          grøften fylles igjen. Se{" "}
+          <Link href="/drenering/drenering-rundt-hus" className="font-semibold text-brand-700 underline">
+            steg for steg hvordan drenering rundt hus gjøres
+          </Link>
+          .
+        </p>
+        <p className="mt-4 text-slate-700">
+          Til sammenligning oppgir Huseierne at drenering varierer mellom 4 000
+          og 9 000 kroner per løpemeter. Artikkelen sier ikke om beløpet er med
+          eller uten mva., eller hva som er med, så les det som en ramme og ikke
+          som et tilbud. Bare skriftlige tilbud på din bolig gir et tall du kan
+          bruke. Kilde:{" "}
+          <a
+            href="https://www.huseierne.no/alt-om-bolig/vedlikehold-og-oppussing/drenering-nar-og-hvordan-gjor-du-det/"
+            className="text-brand-700 underline"
+            rel="noopener"
+          >
+            Huseierne, oppdatert 06.11.2025
+          </a>
+          .
+        </p>
       </section>
 
       {/* How it works */}
