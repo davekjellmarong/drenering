@@ -22,6 +22,10 @@ Har huset stakekummer, kan røret spyles og inspiseres med kamera. Det er en rel
 
 Er røret knust, mangler fall eller er tett av masser rundt, hjelper det sjelden å spyle. Da må grunnmuren graves fram og røret skiftes, gjerne sammen med nye [drenerende masser](/blog/drenerende-masser) og grunnmursplate. Se [drenering rundt hus](/drenering/drenering-rundt-hus) og [boligdrenering](/tjenester/boligdrenering) for hele jobben.
 
+## Legging av drensrør
+
+Et drensrør legges i en grøft med drenerende masser rundt, og fiberduk utenpå som hindrer at jord og røtter trenger inn. Rør i grus er også kjernen i det som ofte kalles «fransk drenering»; se [typer drenering](/drenering/typer-drenering#hva-er-fransk-drenering).
+
 ## Hva tilbudet bør si om rørene
 
 - Rørtype og dimensjon
