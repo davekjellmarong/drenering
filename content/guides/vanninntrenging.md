@@ -38,7 +38,7 @@ Det som ser ut som samme problem, har ofte tre ulike årsaker som krever ulike t
 
 | Kilde | Typisk tegn | Vanlig tiltak |
 |---|---|---|
-| Vann utenfra (regn, snøsmelting, tett drenering) | Våte flekker eller vann på gulvet etter regn, saltutslag, maling som flasser | Fall på terrenget, nedløp bort fra huset, utbedret drenering |
+| Vann utenfra (regn, [snøsmelting](/blog/vann-i-kjeller-ved-snosmelting), tett drenering) | Våte flekker eller vann på gulvet etter regn, saltutslag, maling som flasser | Fall på terrenget, nedløp bort fra huset, utbedret drenering |
 | Fukt som trekkes opp fra grunnen (kapillær fukt) | Fuktig nederst på veggen, uavhengig av været | Utvendig fuktsikring og bedre drenering (Huseierne) |
 | Kondens innenfra | Dugg og dråper på kalde flater og rør, verst på varme, fuktige dager | Ventilasjon, varme og mindre fukt inne |
 

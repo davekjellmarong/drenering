@@ -57,7 +57,7 @@ The next run is an optimisation run on this export (STRATEGY.md section 10); use
 - [x] (done 2026-12-02) Tech: PNG Open Graph images via `next/og` for blog posts and pillars (Facebook doesn't render SVG og:image).
 
 ### Expansion
-- [ ] Article: vann i kjeller ved snøsmelting og vårflom (MUST be live by 2027-02-01; move up if needed).
+- [x] (done 2026-12-09) Article: vann i kjeller ved snøsmelting og vårflom.
 - [ ] Article: takrenner, nedløp og overvann (connection to drainage, simple fixes first).
 - [ ] Article: pumpekum og pumpesump.
 - [ ] City data: Sarpsborg, Ålesund, Sandefjord.
@@ -77,6 +77,7 @@ The next run is an optimisation run on this export (STRATEGY.md section 10); use
 - [ ] Price index from partner quote data (STRATEGY.md section 6).
 
 ## Done
+- 2026-12-09: New article `/blog/vann-i-kjeller-ved-snosmelting` (live ahead of the 2027-02-01 deadline) + SVG. Info gain: ties the cause (frozen ground, frozen sluk, nedløp, drensrør) to a symptom-to-first-check table, and separates quick fixes from when drenering is the answer. Sources opened: vannogavlopssenteret.no (two pages, contractor sites, flagged as such), frende.no, huseierne.no, nve.no. Linked from vanninntrenging, fukt-i-kjeller, dekker-forsikringen, tegn-pa-at-boligen. Not done: no tilbakeslagsventil section (only seen in a snippet); follow-up idea: takrenner/nedløp article can cover frosne nedløp with sourced detail.
 - 2026-12-07: Homepage text. Added an answer-first definition to the hero paragraph and a crawlable section "Hva er drenering, og hva innebærer jobben?" (definition, 20–60 år, 1:200 fall, 4 000–9 000 kr/løpemeter with the no-VAT/scope caveat) with descriptive links to hva-er-drenering, tegn-på-ny-drenering and drenering-rundt-hus; the pris link and quick-start form stay as before. Info gain: sourced facts and honest price caveat in plain text instead of only cards. Source re-opened this run: Huseierne (updated 06.11.2025). Not done: the GSC Queries/Pages exports have no per-page query split, so which queries the homepage lost could not be compared; judge by the January export. No new GSC export.
 - 2026-12-04: City data for Hamar (7 248 eneboliger): SSB table 06513, 2026, fetched from data.ssb.no (region code 3403; the old 0403 is the pre-2020 municipality and returns 0; method re-checked against Larvik 13 032). Hamar page now gets the "Boliger og grunn" section with the NGU løsmassekart link. Info gain: sourced housing-stock figure instead of name-swapped text. Not done: rainfall normals (met.no) and Hamar kommune overvann/gravemelding links not opened, so the page is still short; no illustration or article added (data item). Follow-up: municipal links for Hamar, then Sarpsborg/Ålesund/Sandefjord (use current codes, check the 2020 merger codes). No new GSC export.
 

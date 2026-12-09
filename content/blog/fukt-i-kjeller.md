@@ -42,7 +42,7 @@ Mugg trenger fukt, organisk materiale (trevirke, sponplater, papp) og noe varme.
 | Kilde | Hvordan det ofte ser ut | Hva som ofte hjelper |
 |---|---|---|
 | Fukt fra grunnen | Fuktig luft og lukt uavhengig av været, særlig i krypkjeller | Fuktsperre på bakken, lufting, utvendig fuktsikring |
-| Vann utenfra | Fukt og saltutslag på vegg, verre etter regn og snøsmelting | Terreng, nedløp og drenering |
+| Vann utenfra | Fukt og saltutslag på vegg, verre etter regn og [snøsmelting](/blog/vann-i-kjeller-ved-snosmelting) | Terreng, nedløp og drenering |
 | For dårlig lufting | Innestengt lukt, kondens på kalde flater | Åpne og rense ventiler, ventilasjon |
 | Kondens | Dråper på kalde rør, vegger og tak, ofte om sommeren | Mindre varm, fuktig luft inn i kald kjeller |
 

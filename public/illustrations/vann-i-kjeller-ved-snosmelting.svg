@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img">
+  <rect width="1200" height="600" fill="#eff6ff"/>
+  <!-- frozen ground -->
+  <rect x="0" y="400" width="1200" height="200" fill="#c9a27e"/>
+  <rect x="0" y="400" width="1200" height="40" fill="#bfdbfe" opacity="0.7"/>
+  <rect x="0" y="388" width="1200" height="16" fill="#ffffff"/>
+  <!-- house -->
+  <rect x="380" y="150" width="440" height="120" fill="#ffffff"/>
+  <polygon points="350,155 600,50 850,155" fill="#1e3a8a"/>
+  <rect x="440" y="180" width="70" height="56" rx="4" fill="#bfdbfe"/>
+  <rect x="690" y="180" width="70" height="56" rx="4" fill="#bfdbfe"/>
+  <!-- basement -->
+  <rect x="380" y="270" width="30" height="170" fill="#94a3b8"/>
+  <rect x="790" y="270" width="30" height="170" fill="#94a3b8"/>
+  <rect x="410" y="270" width="380" height="170" fill="#dbe7f3"/>
+  <rect x="410" y="425" width="380" height="15" fill="#60a5fa"/>
+  <!-- snow piles -->
+  <path d="M60 390 Q160 320 280 390Z" fill="#ffffff"/>
+  <path d="M900 390 Q1010 310 1140 390Z" fill="#ffffff"/>
+  <!-- meltwater on surface toward wall -->
+  <path d="M290 384 C330 392 350 380 372 384" stroke="#2563eb" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M885 384 C850 392 830 380 828 384" stroke="#2563eb" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- drain pipe with face -->
+  <rect x="330" y="450" width="500" height="44" rx="22" fill="#60a5fa"/>
+  <circle cx="570" cy="472" r="5" fill="#1e3a8a"/><circle cx="630" cy="472" r="5" fill="#1e3a8a"/>
+  <path d="M580 484 Q600 494 620 484" stroke="#1e3a8a" stroke-width="4" fill="none"/>
+  <!-- gravel -->
+  <g fill="#a8825f"><circle cx="360" cy="520" r="9"/><circle cx="470" cy="525" r="8"/><circle cx="700" cy="522" r="9"/><circle cx="800" cy="518" r="8"/></g>
+  <!-- frozen gully with ice -->
+  <rect x="940" y="372" width="70" height="20" fill="#1e3a8a"/>
+  <path d="M950 372 L960 350 L975 372 L990 346 L1000 372Z" fill="#bfdbfe"/>
+  <!-- sun -->
+  <circle cx="1080" cy="90" r="40" fill="#fde68a"/>
+  <g stroke="#fde68a" stroke-width="6" stroke-linecap="round"><path d="M1080 28V10"/><path d="M1142 90H1160"/><path d="M1018 90H1000"/><path d="M1124 46L1136 34"/><path d="M1036 46L1024 34"/></g>
+  <!-- drops from roof -->
+  <g fill="#2563eb"><path d="M860 170 q8 14 0 20 q-8 -6 0 -20Z"/><path d="M880 200 q8 14 0 20 q-8 -6 0 -20Z"/></g>
+</svg>

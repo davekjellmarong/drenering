@@ -55,7 +55,7 @@ Mye fukt kommer ikke fra drensrørene. Gå gjennom disse først, siden de er bil
 1. **Gå ut etter neste regnskyll.** Huseierne råder deg til å inspisere. Se hvor vannet renner, og om det blir stående mot grunnmuren.
 2. **Se på terrenget.** Huseierne anbefaler fall på 1:50 ut fra grunnmuren over minst 3 meter. Heller bakken mot huset, kan det være nok å rette den opp.
 3. **Se på nedløpene.** Takvann som slippes rett ved veggen gir mye vann akkurat der det gjør mest skade. Se [overvannshåndtering](/tjenester/overvannshandtering) for hvordan du leder det bort.
-4. **Skill vann fra kondens.** Kondens dukker opp på kalde flater på varme, fuktige dager. Vann utenfra følger regn og snøsmelting. Se [hvordan du skiller vanninntrenging fra kondens](/drenering/vanninntrenging).
+4. **Skill vann fra kondens.** Kondens dukker opp på kalde flater på varme, fuktige dager. Vann utenfra følger regn og [snøsmelting](/blog/vann-i-kjeller-ved-snosmelting). Se [hvordan du skiller vanninntrenging fra kondens](/drenering/vanninntrenging).
 5. **Sjekk om det finnes en drenskum.** Er huset bygget med kum med sandfang og vannlås, kan du se om det står slam der eller om vannet renner fritt.
 
 Er du fortsatt usikker, er neste steg en befaring. Huseierne foreslår kamerainspeksjon av drensrørene som en måte å få klarhet på. Da ser du om rørene er hele og åpne før du tar stilling til å grave opp grunnmuren. Hva spyling, inspeksjon og utskifting av røret innebærer, står under [drensrør: legging, utskifting og spyling](/tjenester/drensror-installasjon).

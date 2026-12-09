@@ -64,7 +64,7 @@ Vilkårene er ikke like. I vilkår som ikke har kravet om vannspeil eller synlig
 
 I praksis stiller selskapene gjerne tre spørsmål, og svarene dine avgjør mye.
 
-Kom vannet plutselig, for eksempel under styrtregn eller snøsmelting, eller har det sivet inn gradvis i årevis? Sto det vann på gulvet, eller bare fukt og mugg? Og skyldes det slitt drenering og manglende vedlikehold, eller en hendelse utenfra, som en flom eller et rør som sprakk?
+Kom vannet plutselig, for eksempel under styrtregn eller [snøsmelting](/blog/vann-i-kjeller-ved-snosmelting), eller har det sivet inn gradvis i årevis? Sto det vann på gulvet, eller bare fukt og mugg? Og skyldes det slitt drenering og manglende vedlikehold, eller en hendelse utenfra, som en flom eller et rør som sprakk?
 
 Fukt som langsomt har bygd seg opp, havner derfor ofte utenfor dekningen, mens vann som plutselig trenger inn har en bedre sak. Selskapet vurderer hver sak konkret, og utfallet kan ikke leses ut av en tekst som denne. Hva som faktisk er årsaken til fukten, kan også være uklart. Det er der en uavhengig fagperson kan hjelpe, og det er der [fukt i kjeller og krypkjeller](/blog/fukt-i-kjeller) og [vanninntrenging](/drenering/vanninntrenging) kan hjelpe deg å skille mellom kondens, rørlekkasje og vann fra grunnen.
 
