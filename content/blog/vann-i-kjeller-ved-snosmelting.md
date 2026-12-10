@@ -56,7 +56,7 @@ Når vannet først er på vei inn, handler det om å begrense skaden. Disse råd
 
 1. **Fjern snø og is inntil grunnmuren.** Grav renner i snøen som leder smeltevannet bort fra huset.
 2. **Hold avløp, sluk og rister åpne.** Frende skriver at tette avløp får vannet til å renne inn i stedet for vekk.
-3. **Sjekk nedløpene.** De skal være frie for is og lede vannet ut, ikke ned langs veggen. Huseierne skriver at nedløpsvann skal ledes vekk fra boligen.
+3. **Sjekk [takrenner og nedløp](/blog/takrenner-og-overvann).** De skal være frie for is og lede vannet ut, ikke ned langs veggen. Huseierne skriver at nedløpsvann skal ledes vekk fra boligen.
 4. **Løft verdisaker opp fra gulvet** hvis du er usikker på om vannet kommer til kjelleren eller garasjen, som Frende også råder til.
 5. **Pump ut stående vann**, og ta bilder før du tørker opp. Det er nyttig om du senere skal ta kontakt med forsikringsselskapet. Hva som dekkes, avhenger av årsak og vilkår, se [dekker forsikringen vann i kjeller eller ny drenering](/blog/dekker-forsikringen-drenering).
 

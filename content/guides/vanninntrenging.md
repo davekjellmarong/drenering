@@ -84,7 +84,7 @@ Huseierne foreslår disse enkle sjekkene etter neste kraftige regnvær:
 
 1. Gå ut og se om vann blir stående mot veggene.
 2. Kontroller at terrenget heller bort fra huset.
-3. Kontroller at taknedløpene leder vannet bort fra veggene. Takvann skal ikke føres inn på drensrøret, se [overvannshåndtering](/tjenester/overvannshandtering).
+3. Kontroller at [takrenner og nedløp](/blog/takrenner-og-overvann) leder vannet bort fra veggene. Takvann skal ikke føres inn på drensrøret, se [overvannshåndtering](/tjenester/overvannshandtering).
 4. Se om du har en drenskum du kan åpne og se i.
 5. Sjekk ventilasjonen i kjelleren, og la ikke ventiler stå lukket gjennom kalde perioder.
 6. Flytt ting vekk fra veggene. Huseierne anbefaler 10 til 15 cm avstand til yttervegg.

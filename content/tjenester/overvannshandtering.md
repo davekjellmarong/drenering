@@ -32,7 +32,7 @@ Overvann er regnet og smeltevannet som renner av taket, innkjørselen og terreng
 
 Tre typer vann blandes ofte sammen, og det skaper problemer:
 
-- **Takvann** kommer fra takrenner og nedløp.
+- **Takvann** kommer fra takrenner og nedløp. Se [takrenner og nedløp: slik sjekker du dem](/blog/takrenner-og-overvann).
 - **Overflatevann** renner på bakken, på innkjørsel, terrasse og plen.
 - **Drensvann** er vannet i bakken som samles opp av [drensrøret rundt grunnmuren](/drenering/drenering-rundt-hus).
 

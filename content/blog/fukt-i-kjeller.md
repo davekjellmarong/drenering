@@ -73,7 +73,7 @@ Huseierne anbefaler å gå gjennom boligen en gang i året midt på vinteren, fo
 2. Lukt. Mugglukt er et tegn i seg selv.
 3. Se på trevirket: misfarging, sprekker eller hvite trådlignende belegg. Stikk en kniv i treverket. Går den lett inn eller smuldrer treet, er det trolig råte.
 4. Sjekk at ventilene lar seg åpne fra innsiden, og rens dem om nødvendig.
-5. Gå utenfor: står det vann mot muren, heller terrenget mot huset, eller slipper et nedløp vannet like ved veggen?
+5. Gå utenfor: står det vann mot muren, heller terrenget mot huset, eller slipper et nedløp vannet like ved veggen? Se [takrenner og nedløp](/blog/takrenner-og-overvann).
 6. Mål luftfuktigheten. Huseierne oppgir risiko for mugg når den ligger over 70 prosent over tid, og at trevirke bør ha under 20 prosent fuktinnhold.
 
 Har du ikke tilgang til hele krypkjelleren, anbefaler Huseierne å lage en inspeksjonsluke. Er du usikker på tilstanden, kan en bygningssakkyndig vurdere den.

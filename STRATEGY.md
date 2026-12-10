@@ -120,7 +120,7 @@ Status: ✔ exists and is good, ◐ exists but needs work, ○ planned.
 | Housing | forsikring vann i kjeller, eierskifteforsikring drenering | /blog/dekker-forsikringen-drenering | ✓ published 2026-11-30 |
 | Hiring | dreneringsfirma, velge dreneringsfirma, kontrakt drenering | /blog/hvordan-velge-riktig-dreneringsfirma | ✓ rewritten 2026-11-18 |
 | Hiring | søknadsplikt drenering | /blog/soknadsplikt-drenering | ○ (dibk.no only) |
-| Outdoor | takrenner nedløp, takvann drenering | /blog/takrenner-og-overvann | ○ |
+| Outdoor | takrenner nedløp, takvann drenering | /blog/takrenner-og-overvann | ✓ 2026-12-10 |
 | Outdoor | drenering hage plen | /blog/drenering-av-hage-og-plen | ○ |
 | Services | drensrør installasjon / industriell drenering | /tjenester/* | ◐ thin |
 | Services | boligdrenering | /tjenester/boligdrenering | ✔ expanded 2026-11-17 |

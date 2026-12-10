@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img">
+  <rect width="1200" height="600" fill="#eff6ff"/>
+  <!-- clouds + rain -->
+  <g fill="#bfdbfe"><ellipse cx="260" cy="70" rx="110" ry="40"/><ellipse cx="360" cy="85" rx="90" ry="35"/><ellipse cx="900" cy="60" rx="100" ry="36"/></g>
+  <g stroke="#2563eb" stroke-width="5" stroke-linecap="round"><path d="M230 130l-10 28"/><path d="M280 135l-10 28"/><path d="M340 135l-10 28"/><path d="M880 120l-10 28"/><path d="M940 125l-10 28"/></g>
+  <!-- ground -->
+  <path d="M0 440 L560 440 L1200 480 L1200 600 L0 600Z" fill="#c9a27e"/>
+  <path d="M0 440 L560 440 L1200 480 L1200 490 L560 450 L0 450Z" fill="#84cc16" opacity="0.55"/>
+  <!-- house -->
+  <rect x="150" y="230" width="360" height="215" fill="#ffffff"/>
+  <polygon points="110,235 330,110 550,235" fill="#1e3a8a"/>
+  <rect x="200" y="270" width="70" height="60" rx="4" fill="#bfdbfe"/>
+  <rect x="380" y="270" width="70" height="60" rx="4" fill="#bfdbfe"/>
+  <!-- foundation + drain pipe separate -->
+  <rect x="150" y="445" width="30" height="100" fill="#94a3b8"/>
+  <rect x="100" y="520" width="170" height="30" rx="15" fill="#60a5fa"/>
+  <circle cx="160" cy="535" r="3" fill="#1e3a8a"/>
+  <g fill="#a8825f"><circle cx="130" cy="570" r="8"/><circle cx="200" cy="575" r="8"/></g>
+  <!-- gutter -->
+  <path d="M540 232 L585 232 L585 246 L555 246Z" fill="#2563eb"/>
+  <!-- downpipe with face -->
+  <rect x="560" y="236" width="34" height="196" rx="8" fill="#60a5fa"/>
+  <circle cx="570" cy="300" r="4" fill="#1e3a8a"/><circle cx="584" cy="300" r="4" fill="#1e3a8a"/>
+  <path d="M570 315 Q577 323 584 315" stroke="#1e3a8a" stroke-width="3" fill="none"/>
+  <!-- extension pipe leading out over lawn -->
+  <path d="M577 432 Q640 440 720 458" stroke="#60a5fa" stroke-width="22" fill="none" stroke-linecap="round"/>
+  <!-- water spreading on lawn -->
+  <path d="M740 470 Q820 486 900 476" stroke="#2563eb" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="2 18"/>
+  <ellipse cx="900" cy="500" rx="80" ry="12" fill="#60a5fa" opacity="0.6"/>
+  <!-- arrow showing fall away from house -->
+  <path d="M700 400 L860 418" stroke="#1e3a8a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <polygon points="870,419 850,410 852,426" fill="#1e3a8a"/>
+  <!-- flower bed -->
+  <g fill="#16a34a"><circle cx="1010" cy="470" r="14"/><circle cx="1050" cy="478" r="16"/><circle cx="1095" cy="486" r="14"/></g>
+</svg>
