@@ -108,7 +108,7 @@ Status: ✔ exists and is good, ◐ exists but needs work, ○ planned.
 | Process | drenering egeninnsats | /blog/drenering-egeninnsats | ○ |
 | Process | hvor lang tid tar drenering | section in rundt-hus pillar | ○ |
 | Process | drensrør spyling / rørinspeksjon | /blog/spyling-og-inspeksjon-av-drensror | ○ |
-| Process | pumpekum, pumpesump | /blog/pumpekum | ○ |
+| Process | pumpekum, pumpesump | /blog/pumpekum | ✓ 2026-12-11 |
 | Process | dreneringsrenne | /drenering/drenerings-renne | ◐ |
 | Problem | vann i kjeller, vanninntrenging | /drenering/vanninntrenging | ✓ (2026-11-10) |
 | Problem | fukt i kjeller (damp, smell, mould; not running water) | /blog/fukt-i-kjeller | ✓ (2026-11-26) |

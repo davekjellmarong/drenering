@@ -56,6 +56,6 @@ Mange hus trenger mer enn én ting. Et typisk eksempel er ny grunnmursdrenering,
 
 ## Hvor går vannet til slutt?
 
-Uansett type må vannet ha et sted å gå. Store norske leksikon og Huseierne nevner utløp til åpen grunn eller bekk, kobling til kommunalt overvannsnett via drenskum (bare der kommunen tillater det) og pumpekum der terrenget ikke gir fall. Les mer i [hva er drenering](/drenering/hva-er-drenering#hvor-tar-vannet-veien).
+Uansett type må vannet ha et sted å gå. Store norske leksikon og Huseierne nevner utløp til åpen grunn eller bekk, kobling til kommunalt overvannsnett via drenskum (bare der kommunen tillater det) og [pumpekum](/blog/pumpekum) der terrenget ikke gir fall. Les mer i [hva er drenering](/drenering/hva-er-drenering#hvor-tar-vannet-veien).
 
 Vil du vite hva det koster, se [prisguiden](/drenering/pris). Når du vet hva du trenger, kan du [be om tilbud](/tilbud) fra firma som tar jobber i ditt område. Dekning er ikke garantert overalt.

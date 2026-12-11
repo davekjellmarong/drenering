@@ -53,7 +53,7 @@ Ni forhold går igjen når firma forklarer hvorfor tilbudene sprikker. Noen kan 
 | Masser og bortkjøring | Gamle masser skal ofte ut og nye drenerende masser inn. Avstand til mottak og mengde påvirker prisen. |
 | Isolasjon og grunnmursplate | Å isolere grunnmuren samtidig er billigere enn å grave igjen senere, men legger til materialer og arbeid. Avklar om det er med i tilbudet. |
 | Gammel drenering og tilstand på muren | Gammelt drensrør skal fjernes. Fukt- eller sprekkskader på grunnmuren som oppdages underveis kan gi tilleggsarbeid. |
-| Overvann og tilknytning | Hvor vannet skal ledes, om det er kommunal ledning, kum eller pumpekum, kan endre omfanget betydelig. |
+| Overvann og tilknytning | Hvor vannet skal ledes, om det er kommunal ledning, kum eller [pumpekum](/blog/pumpekum), kan endre omfanget betydelig. |
 | Tid på året og ledig kapasitet | Gravesesongen er travel. Firma som har ledig kapasitet kan være mer fleksible, men frost og tele kan også gjøre arbeid dyrere om vinteren. |
 
 ## Drenering pris per meter: hvorfor tallene ikke kan sammenlignes

@@ -80,7 +80,7 @@ For en vanlig huseier betyr det i praksis: tenk på hvor vannet fra taket, innkj
 
 Frakobling av et nedløp og litt terrengforming kan mange gjøre selv. Du bør få hjelp når:
 
-- vannet må ledes under bakken, til kum eller kommunalt nett,
+- vannet må ledes under bakken, til kum eller kommunalt nett (der terrenget ikke gir fall kan det trenge en [pumpekum](/blog/pumpekum)),
 - du ser vann eller fukt i kjelleren, selv om taket og terrenget er i orden,
 - tomten heller mot huset og må terrengreguleres, eller
 - du uansett skal grave, for eksempel ved drenering. Da er det smart å vurdere overvannet i samme jobb.

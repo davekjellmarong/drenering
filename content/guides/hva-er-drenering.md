@@ -58,7 +58,7 @@ Et drensrør som bare samler vann, hjelper ikke uten et sted å sende det. Store
 | Til kommunalt nett via drenskum | I tettbygde strøk kobles røret til overvannsnettet gjennom en kum med sandfang og vannlås. Huseierne understreker at dette bare er lov der kommunen tillater det. |
 | Pumpekum med drenspumpe | Der terrenget ikke gir fall, samles vannet i en kum og pumpes ut. Pumpen starter og stopper automatisk, og SNL anbefaler alarm hvis den ikke starter. |
 
-Utløpet er en av de tingene du bør få avklart i et tilbud, for det avgjør både pris og hvor sårbart anlegget er. Står boligen i et område uten selvfall, er pumpekum aktuelt.
+Utløpet er en av de tingene du bør få avklart i et tilbud, for det avgjør både pris og hvor sårbart anlegget er. Står boligen i et område uten selvfall, er pumpekum aktuelt. Se [pumpekum og pumpesump](/blog/pumpekum) for hva den består av og hva du bør spørre om.
 
 ## Drenering, overflatevann og takvann er tre ulike ting
 
