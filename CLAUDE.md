@@ -101,7 +101,11 @@ whole site its credibility.
   "#1", no savings figures, no ratings or stars, no example companies, no network
   size ("tusenvis", "stort nettverk"), no "verifisert/lisensiert", no response-time
   promises ("innen 24 timer"), no 24/7. The site is run by one person and is only
-  just signing up contractors. On 2026-10-27 the owner found an invented
+  just signing up contractors. The other direction matters just as much: never
+  write that the site has no, few or only new partner firms, that it is
+  "under oppbygging", or that coverage is thin (owner, 2026-12-12: it would
+  kill trust). For each lead the owner finds firms in that area; describe
+  that neutrally ("firma som jobber i ditt område", "opptil 3 firma"). On 2026-10-27 the owner found an invented
   "spart 8500 kr i gjennomsnitt" badge and a whole set of claims like these had to
   be removed.
 - Owner and contact details live in `OWNER` in `src/utils/Constants.ts`; reuse
