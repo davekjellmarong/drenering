@@ -10,6 +10,20 @@
 /drenering/baerekraftig /tjenester/overvannshandtering 301
 /drenering/klimaendringer /tjenester/overvannshandtering 301
 
+# Root-level URLs from the old site that Google still crawls (404s found 2026-12-12).
+/typer-drenering /drenering/typer-drenering 301
+/typer-drenering/ /drenering/typer-drenering 301
+/baerekraftig-drenering /tjenester/overvannshandtering 301
+/baerekraftig-drenering/ /tjenester/overvannshandtering 301
+/drenering-og-klimaendringer /tjenester/overvannshandtering 301
+/drenering-og-klimaendringer/ /tjenester/overvannshandtering 301
+/om-drenering /drenering/hva-er-drenering 301
+/om-drenering/ /drenering/hva-er-drenering 301
+/fa-tilbud /tilbud 301
+/fa-tilbud/ /tilbud 301
+/kontakt-ekspert /tilbud 301
+/kontakt-ekspert/ /tilbud 301
+
 # Removed mock dashboard.
 /kontrollpanel / 301
 
