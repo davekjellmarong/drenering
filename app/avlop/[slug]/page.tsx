@@ -1,7 +1,3 @@
-// PARKED ROUTE. Next.js ignores folders starting with "_", and a static export
-// fails on a dynamic route with no pages. When the first content/avlop/*.md
-// exists, rename this folder to app/avlop/[slug] in the same commit.
-
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ContentMethods } from "@/src/queryFactory/Article";

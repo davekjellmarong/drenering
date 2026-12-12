@@ -37,7 +37,7 @@ export function QuickStart({ city }: { city?: string }) {
         Hva trenger du hjelp med{city ? ` i ${city}` : ""}?
       </p>
       <div className="mt-4 grid gap-2">
-        {JOB_TYPES.map((type) => (
+        {JOB_TYPES.filter((type) => type.id !== "avlop").map((type) => (
           <label
             key={type.id}
             className={`flex cursor-pointer items-center gap-3 rounded-lg border px-3 py-2.5 text-sm transition-colors ${

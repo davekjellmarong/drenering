@@ -66,5 +66,8 @@ export const BUILD_YEARS = [
 
 export const BASEMENT = ["Ja, full kjeller", "Delvis / underetasje", "Nei", "Vet ikke"];
 
+// "avlop" is offered in the full quote form only, not in the homepage/city
+// quick start, so the drenering pages stay about drenering (STRATEGY.md 10b).
+
 export const jobTypeById = (id: string | null) =>
   JOB_TYPES.find((job) => job.id === id);
