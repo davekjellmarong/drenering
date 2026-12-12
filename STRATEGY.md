@@ -304,8 +304,25 @@ Rules so the site stays a drenering site:
   avløp og overvann (pålegg in towns, what the job involves, overlap with
   drenering), stikkledning (bytte/rehabilitere, owner responsibility),
   slamavskiller og infiltrasjon. Check search results first; adjust.
-- The quote form has an "Avløp" job type (`?jobb=avlop`); avløp pages link to
-  `/tilbud?jobb=avlop`.
+- The quote form has an "Avløp" job type (`?jobb=avlop`, full form only, not
+  the homepage/city quick start); avløp pages link to `/tilbud?jobb=avlop`.
+- Full research (owner's Claude Doc, 12 Dec 2026, not in the repo):
+  https://claude.ai/artifact/BLrTuMnoVz5paZbPCSY3gL. Points that matter here:
+  rørleggertilbud.no is the only lead site that recurs on avløp terms (5 of 8,
+  each with a dated price guide), so a page must beat a price guide, not a
+  thin page. Rørfornying (bids up to 153 NOK) and rørinspeksjon (up to 202)
+  are the best-paying related terms and belong in the avløp section.
+  Separering results are almost all municipal pages: room for a clear
+  homeowner guide. Unverified claims in it that must be sourced before use:
+  the national 2027/2033 deadline for private systems, Oslo's 600 m
+  tilknytning rule, forurensningsloven § 22 for separering orders.
+- Later candidates from the same research, NOT to start without the owner:
+  støttemur (1k–10k searches a month, same excavation firms, only one lead
+  site seen; could become a second small section here once avløp is proven),
+  and radon (high search volume but mostly about measuring, small jobs).
+  Muggsopp has volume but DIY intent: use it as content inside existing fukt
+  pages, not as a section. Skip tak, asbest, pipe, oljetank, brønnboring,
+  kledning/etterisolering for now.
 
 ## 11. Owner tasks (not doable from code)
 
