@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/bli-partner" },
   title: "For dreneringsfirma: få henvendelser fra huseiere | DinDrenering",
   description:
-    "Få flere kunder og vekst for din dreneringsbedrift ved å bli en del av vårt nettverk",
+    "Få henvendelser fra huseiere som vil ha drenering eller avløp gjort. Du ser jobben før du sier ja, og den første er gratis.",
 };
 
 export default function PartnerSignupPage() {

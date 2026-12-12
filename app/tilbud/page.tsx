@@ -1,5 +1,7 @@
 import { Suspense } from "react";
 import { QuoteWizard } from "@/src/components/quote/QuoteWizard";
+import { Faq } from "@/src/components/site/Faq";
+import { HOMEOWNER_FAQ } from "@/src/utils/homeownerFaq";
 
 export const metadata = {
   alternates: { canonical: "/tilbud" },
@@ -24,6 +26,9 @@ export default function TilbudPage() {
       <Suspense>
         <QuoteWizard />
       </Suspense>
+      <div className="mx-auto max-w-2xl">
+        <Faq items={HOMEOWNER_FAQ} title="Før du sender" />
+      </div>
     </div>
   );
 }

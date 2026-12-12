@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/src/components/site/Breadcrumbs";
 import { CtaBox } from "@/src/components/site/CtaBox";
 import { Faq } from "@/src/components/site/Faq";
+import { HOMEOWNER_FAQ } from "@/src/utils/homeownerFaq";
 
 export const metadata = {
   alternates: { canonical: "/hvordan-funker-det" },
@@ -29,24 +30,6 @@ const STEPS = [
   },
 ];
 
-const FAQ = [
-  {
-    q: "Hva koster det?",
-    a: "Ingenting for deg. Firmaene kan betale for henvendelsene de får gjennom oss, og det er slik tjenesten er finansiert.",
-  },
-  {
-    q: "Blir jeg nedringt?",
-    a: "Forespørselen går til opptil 3 firma, ikke til alle. Vi selger ikke kontaktinformasjonen din videre til andre formål.",
-  },
-  {
-    q: "Hva om ingen firma tar kontakt?",
-    a: "Vi kan ikke garantere at alle forespørsler får svar, særlig i travle perioder eller i områder med få firma. Send oss gjerne en e-post hvis du ikke har hørt noe.",
-  },
-  {
-    q: "Er dere et dreneringsfirma?",
-    a: "Nei. Vi utfører ikke arbeid og gir ikke pristilbud selv. Avtalen inngår du direkte med firmaet du velger.",
-  },
-];
 
 export default function HowItWorksPage() {
   return (
@@ -92,7 +75,7 @@ export default function HowItWorksPage() {
           </p>
         </div>
 
-        <Faq items={FAQ} />
+        <Faq items={HOMEOWNER_FAQ} />
 
         <div className="mt-12">
           <CtaBox title="Klar til å beskrive jobben?" />

@@ -6,30 +6,32 @@ import {
 } from "@/src/components/ui/card";
 import { Shield, CheckCircle, Building, Users } from "lucide-react";
 
+// The contractor offer, stated plainly (inspired by how dränering.nu explains
+// its model). Only what is true today: STRATEGY.md section 11, item 7.
 const benefits = [
   {
-    title: "Utvidelse av kundegrunnlag",
+    title: "Du ser jobben før du sier ja",
     description:
-      "Få henvendelser fra huseiere i ditt område som leter etter noen til å gjøre dreneringsjobben",
-    icon: Users,
+      "Vi sender deg en beskrivelse av jobben og hvor den er, uten kundens kontaktinformasjon. Sier du ja, får du kontaktinformasjonen og tar kontakt selv.",
+    icon: CheckCircle,
   },
   {
-    title: "Økt kredibilitet",
+    title: "Første henvendelse er gratis",
     description:
-      "Bli presentert for kunder som allerede har bestemt seg for å få gjort jobben",
+      "Du betaler ikke for den første jobben vi sender deg, så du kan se hva slags henvendelser det er før vi snakker om pris.",
     icon: Shield,
   },
   {
-    title: "Vekst for virksomheten",
+    title: "Betal per henvendelse, ikke for synlighet",
     description:
-      "Fokuser på det du er best på, mens vi hjelper deg med å finne kundene",
+      "Etter det betaler du per henvendelse du takker ja til, til en pris vi avtaler direkte. Det koster ingenting å registrere seg, og du forplikter deg ikke til noe.",
     icon: Building,
   },
   {
-    title: "Enkel prosess",
+    title: "Høyst 3 firma per jobb",
     description:
-      "Fyll ut skjemaet, så tar vi kontakt for å avtale hvordan samarbeidet kan se ut",
-    icon: CheckCircle,
+      "Samme henvendelse går til maks tre firma, så du konkurrerer ikke mot ti andre om hver jobb. Vi tar imot både drenerings- og avløpsjobber.",
+    icon: Users,
   },
 ];
 
