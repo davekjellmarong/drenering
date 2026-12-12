@@ -7,8 +7,9 @@ import { Article } from "../utils/types";
 //   content/blog/<slug>.md      → /blog/<slug>
 //   content/guides/<slug>.md    → /drenering/<slug>
 //   content/tjenester/<slug>.md → /tjenester/<slug>
+//   content/avlop/<slug>.md     → /avlop/<slug> (separate avløp section)
 // The slug is the file name; everything else comes from the frontmatter.
-export type Collection = "blog" | "guides" | "tjenester";
+export type Collection = "blog" | "guides" | "tjenester" | "avlop";
 
 const dir = (collection: Collection) =>
   path.join(process.cwd(), "content", collection);
@@ -45,7 +46,7 @@ const getAll = (collection: Collection): Article[] => {
     .map((file) => readEntry(collection, file.replace(/\.md$/, "")))
     .filter((entry): entry is Article => entry !== null);
 
-  // Guides and services have a fixed menu order; blog posts are newest first.
+  // Guides, services and avløp have a fixed order; blog posts are newest first.
   return collection === "blog"
     ? entries.sort((a, b) => b.date.localeCompare(a.date))
     : entries.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));

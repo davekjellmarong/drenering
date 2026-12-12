@@ -19,7 +19,7 @@ const staticRoutes = (dir = "app", route = ""): string[] => {
   const routes: string[] = [];
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     if (entry.isFile() && entry.name === "page.tsx") routes.push(route || "/");
-    if (entry.isDirectory() && !entry.name.startsWith("[")) {
+    if (entry.isDirectory() && !entry.name.startsWith("[") && !entry.name.startsWith("_")) {
       routes.push(
         ...staticRoutes(path.join(dir, entry.name), `${route}/${entry.name}`)
       );
@@ -33,9 +33,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const articles = await ContentMethods.getAll("blog");
   const guides = await ContentMethods.getAll("guides");
   const services = await ContentMethods.getAll("tjenester");
+  const avlop = await ContentMethods.getAll("avlop");
 
   const pages = staticRoutes()
     .filter((route) => !EXCLUDE.includes(route))
+    // The avløp hub is noindex until the section has pages.
+    .filter((route) => route !== "/avlop" || avlop.length > 0)
     .map((route) => ({ url: `${SITE}${route === "/" ? "" : route}` }));
 
   return [
@@ -47,6 +50,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...services.map((service) => ({
       url: `${SITE}/tjenester/${service.slug}`,
       lastModified: service.updated,
+    })),
+    ...avlop.map((page) => ({
+      url: `${SITE}/avlop/${page.slug}`,
+      lastModified: page.updated,
     })),
     ...cities.map((city) => ({ url: `${SITE}/drenering/${city.slug}` })),
     ...articles.map((article) => ({

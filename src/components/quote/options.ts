@@ -27,6 +27,12 @@ export const JOB_TYPES = [
     hint: "Takvann, renner, terreng",
   },
   {
+    id: "avlop",
+    value: "Avløp: minirenseanlegg, stikkledning eller separering",
+    title: "Avløp",
+    hint: "Minirenseanlegg, stikkledning, separering",
+  },
+  {
     id: "annet",
     value: "Annet / vet ikke",
     title: "Annet eller vet ikke",

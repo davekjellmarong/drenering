@@ -270,6 +270,43 @@ Never use paid links, link networks or link exchanges at scale.
      pad the backlog with near-duplicate keyword variants; those belong as
      sections, FAQs or synonyms on the page that already ranks.
 
+### 10b. Avløp section (decided 2026-12-12)
+
+The owner chose avløp (private avløpsanlegg, minirenseanlegg, slamavskiller,
+infiltrasjon, stikkledning, separering of wastewater and overvann) as the
+second lead niche, inside this site rather than on a new domain: the same
+excavation firms do drenering and avløp, demand is forced by municipal
+pålegg with deadlines, and a new domain would start with no trust. Research
+summary (owner's Claude chat research, December 2026, rough Keyword Planner
+ranges): about 4 500 relevant searches a month vs about 8 800 for drenering;
+roughly 500 a month each for avløp, minirenseanlegg, minirenseanlegg pris,
+infiltrasjonsanlegg, slamavskiller, stikkledning; no volume data for
+separering, pålegg or tilknytning terms (likely question searches); no
+dedicated avløp lead site found. None of these figures go on the site.
+
+Rules so the site stays a drenering site:
+- Pages live only in `content/avlop/` → `/avlop/<slug>`, with the hub at
+  `/avlop`. Never in the header menu, the homepage or the "Guider" menu. The
+  only sitewide link is "Avløp" in the footer's Tjenester column (added
+  automatically once the section has pages).
+- Link between drenering and avløp only where the topics genuinely meet
+  (overvann, separering, stikkledning in the same trench as drenering,
+  gravemelding, municipal rules).
+- Same source and writing rules as everything else. Regulations come from
+  Lovdata (forurensningsforskriften kapittel 12 and 13), Miljødirektoratet,
+  Norsk Vann or the municipality; prices only from a source that states them.
+- Pace: at most one avløp page per week, alternating with drenering work,
+  4–5 strong pages first. Then check the next GSC export: if drenering pages
+  hold or improve, continue; if they drop, pause avløp and tell the owner.
+- Suggested first pages, one search intent each: minirenseanlegg (what it is,
+  when it's required, what drives the price), pålegg om oppgradering av
+  privat avløp (what the letter means, deadlines, what to do), separering av
+  avløp og overvann (pålegg in towns, what the job involves, overlap with
+  drenering), stikkledning (bytte/rehabilitere, owner responsibility),
+  slamavskiller og infiltrasjon. Check search results first; adjust.
+- The quote form has an "Avløp" job type (`?jobb=avlop`); avløp pages link to
+  `/tilbud?jobb=avlop`.
+
 ## 11. Owner tasks (not doable from code)
 
 Must do:

@@ -30,6 +30,7 @@ All written content is Markdown with frontmatter, read at build time by
 | `content/guides/<slug>.md` | `/drenering/<slug>` | Pillar guides (also in the header "Guider" menu, sorted by `order`) |
 | `content/tjenester/<slug>.md` | `/tjenester/<slug>` | Service pages |
 | `content/blog/<slug>.md` | `/blog/<slug>` | Articles (spokes) |
+| `content/avlop/<slug>.md` | `/avlop/<slug>` | Separate avløp section (STRATEGY.md section 10b); never in the header or homepage |
 
 Frontmatter:
 ```yaml

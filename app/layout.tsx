@@ -70,6 +70,11 @@ export default async function RootLayout({
   });
   const guides = (await ContentMethods.getAll("guides")).map(toNav("/drenering"));
   const services = (await ContentMethods.getAll("tjenester")).map(toNav("/tjenester"));
+  // The avløp section stays out of the header and homepage; one footer link
+  // once it has pages.
+  if ((await ContentMethods.getAll("avlop")).length > 0) {
+    services.push({ href: "/avlop", title: "Avløp" });
+  }
   const cities = (await CityMethods.getAll()).map((city) => ({
     href: `/drenering/${city.slug}`,
     title: city.name,
