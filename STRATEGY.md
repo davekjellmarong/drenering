@@ -316,10 +316,12 @@ Rules so the site stays a drenering site:
   homeowner guide. Unverified claims in it that must be sourced before use:
   the national 2027/2033 deadline for private systems, Oslo's 600 m
   tilknytning rule, forurensningsloven § 22 for separering orders.
+- No new websites (owner, 2026-12-12): drenering plus the avløp section only.
 - Later candidates from the same research, NOT to start without the owner:
   støttemur (1k–10k searches a month, same excavation firms, only one lead
   site seen; could become a second small section here once avløp is proven),
-  and radon (high search volume but mostly about measuring, small jobs).
+  and radon (dropped by the owner 2026-12-12: established radon firms and
+  directories already rank; no radon site or section).
   Muggsopp has volume but DIY intent: use it as content inside existing fukt
   pages, not as a section. Skip tak, asbest, pipe, oljetank, brønnboring,
   kledning/etterisolering for now.
