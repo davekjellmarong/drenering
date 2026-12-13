@@ -232,9 +232,12 @@ Never use paid links, link networks or link exchanges at scale.
 
 ## 10. Measurement and the daily run
 
-- **GSC data:** the owner drops a Search Console export (queries + pages, last
-  28 days) into `content/data/gsc/YYYY-MM.csv` about once a month. When a new
-  file appears, the next run is an **optimisation run** instead of a backlog item:
+- **GSC data:** fetched automatically from the Search Console API every Monday
+  by the owner's Mac (`scripts/gsc.mjs`, run by the local weekly PostHog job)
+  into `content/data/gsc/YYYY-MM/` (last 90 days: Queries, Pages, PageQueries
+  = page × query, Countries, Devices, Chart). The folder for the current month
+  is overwritten each week. When a new month's folder appears, the next run is
+  an **optimisation run** instead of a backlog item:
   1. queries with many impressions but low CTR: rewrite the title and description;
   2. pages at positions 8–20: add the missing subtopics and FAQs, and strengthen internal links;
   3. queries with no matching page: add them to the backlog;
@@ -346,8 +349,10 @@ Then:
 
 5. **Bing Webmaster Tools:** import from GSC (2 minutes). Bing feeds ChatGPT
    search and Copilot.
-6. **Monthly GSC export** into `content/data/gsc/` (or ask Claude to set up the
-   GSC API with a service account).
+6. ~~Monthly GSC export~~ DONE 2026-12-13: the API fetch runs weekly from the
+   owner's Mac (OAuth login with the owner's account; the service-account route
+   hit Google's "email not found" bug). If it fails with `invalid_grant`, the
+   owner runs `node scripts/gsc.mjs login` once.
 7. **Founding partners, now, not in two months:**
    - Recruit 3–5 drenering contractors in the top cities. Offer free leads for
      a period in return for:
