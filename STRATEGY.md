@@ -232,16 +232,28 @@ Never use paid links, link networks or link exchanges at scale.
 
 ## 10. Measurement and the daily run
 
-- **GSC data:** fetched automatically from the Search Console API every Monday
-  by the owner's Mac (`scripts/gsc.mjs`, run by the local weekly PostHog job)
-  into `content/data/gsc/YYYY-MM/` (last 90 days: Queries, Pages, PageQueries
-  = page × query, Countries, Devices, Chart). The folder for the current month
-  is overwritten each week. When a new month's folder appears, the next run is
-  an **optimisation run** instead of a backlog item:
-  1. queries with many impressions but low CTR: rewrite the title and description;
-  2. pages at positions 8–20: add the missing subtopics and FAQs, and strengthen internal links;
-  3. queries with no matching page: add them to the backlog;
-  4. log the before and after.
+- **GSC data, every weekday:** the owner's Mac fetches Search Console at about
+  08:10 Oslo (`scripts/gsc.mjs`, local task "dindrenering-gsc-daily") into
+  `content/data/gsc/YYYY-MM/`: last 90 days of Queries, Pages, PageQueries
+  (page × query), Countries, Devices, Chart (per day), plus Indexing.csv
+  (Google's index status and chosen canonical for every sitemap URL) and
+  Sitemaps.csv. If the Mac is off, the newest folder is a few days old;
+  Filters.csv says the date range.
+- **Fix mistakes the same day (owner, 2026-12-13).** New articles go at an
+  interval; mistakes don't wait. Every daily run starts with the data, before
+  its content item, and fixes what it finds in the same run:
+  1. a sitemap URL that isn't indexed, or where Google picked another canonical;
+  2. two of our pages splitting one query, with the less fitting page ahead
+     (fix with headings, anchors and links, not by deleting content);
+  3. a page at positions 5–15 with a title or description that doesn't match
+     the query people actually use;
+  4. 404s and broken internal links.
+  Queries with no matching page go to the backlog, not into a rushed page.
+- **Change log and follow-up:** every data-driven change goes in
+  `content/data/gsc/CHANGES.md` with the before-numbers and two check dates
+  (about +14 and +28 days). Each run checks rows whose date has passed,
+  writes the result and decides keep/adjust/revert. Don't change the same
+  page again before its 14-day check unless something is broken.
 - **Visitor behaviour:** a local job writes a PostHog report every Monday to
   `content/data/posthog/YYYY-WW.md` (what's read, scroll depth, quote-form
   drop-off, bot traffic, 3 content suggestions). Read the newest one when

@@ -4,6 +4,7 @@
 //
 //   node scripts/gsc.mjs login            one-time: opens a Google login, saves a refresh token
 //   node scripts/gsc.mjs fetch [--days 90] [--out content/data/gsc/YYYY-MM]
+//   node scripts/gsc.mjs query --dims date --page /drenering/oslo   (ad-hoc check)
 //
 // Credentials, first match wins:
 //   env GSC_CLIENT_ID, GSC_CLIENT_SECRET, GSC_REFRESH_TOKEN   (the cloud routine)
@@ -189,9 +190,34 @@ async function fetchData(args) {
   console.log(`Wrote ${out} (${iso(start)} to ${iso(end)}, ${site})`);
 }
 
+// Ad-hoc question, printed as CSV: which queries/pages/dates for one page or query.
+//   node scripts/gsc.mjs query --dims query,page --page /om-oss/kontakt --days 90
+//   node scripts/gsc.mjs query --dims date --query "drenering oslo" --days 28
+async function adhoc(args) {
+  const days = Number(args.days ?? 28);
+  const end = new Date(Date.now() - 3 * 864e5);
+  const start = new Date(end.getTime() - (days - 1) * 864e5);
+  const token = await accessToken();
+  const owned = (await api(token, "GET", "sites")).siteEntry?.map((s) => s.siteUrl) ?? [];
+  const site = SITES.find((s) => owned.includes(s)) ?? die("no access to the property");
+  const filters = [];
+  if (args.page) filters.push({ dimension: "page", operator: args.page.startsWith("http") ? "equals" : "contains", expression: args.page });
+  if (args.query) filters.push({ dimension: "query", operator: "equals", expression: args.query });
+  const dims = (args.dims ?? "query").split(",");
+  const res = await api(token, "POST", `sites/${encodeURIComponent(site)}/searchAnalytics/query`, {
+    startDate: iso(start), endDate: iso(end), dimensions: dims, rowLimit: 1000, type: "web",
+    dimensionFilterGroups: filters.length ? [{ filters }] : undefined,
+  });
+  const rows = (res.rows ?? []).sort((a, b) => dims[0] === "date" ? a.keys[0].localeCompare(b.keys[0]) : b.impressions - a.impressions);
+  console.log([...dims, "clicks", "impressions", "ctr", "position"].join(","));
+  for (const r of rows) console.log([...r.keys.map((k) => k.replace("https://www.dindrenering.no", "")), r.clicks, r.impressions, pct(r.ctr), pos(r.position)].map(csvCell).join(","));
+  console.error(`${iso(start)} to ${iso(end)}`);
+}
+
 const [cmd, ...rest] = process.argv.slice(2);
 const args = {};
 for (let i = 0; i < rest.length; i += 2) args[rest[i].replace(/^--/, "")] = rest[i + 1];
 if (cmd === "login") await login();
 else if (cmd === "fetch") await fetchData(args);
-else die("usage: node scripts/gsc.mjs login | fetch [--days 90] [--out DIR]");
+else if (cmd === "query") await adhoc(args);
+else die("usage: node scripts/gsc.mjs login | fetch [--days 90] [--out DIR] | query --dims query,page,date [--page P] [--query Q] [--days 28]");

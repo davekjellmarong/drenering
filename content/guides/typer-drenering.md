@@ -34,7 +34,7 @@ Drensrør i drenerende masser langs foten av grunnmuren, sammen med grunnmurspla
 
 ## Overflatedrenering
 
-Leder bort regn og smeltevann som renner på bakken, før det trekker ned mot grunnmuren. Typiske løsninger er riktig fall på terrenget, [dreneringsrenner](/drenering/drenerings-renne) foran garasje og innkjørsel, og sluk.
+Leder bort regn og smeltevann som renner på bakken, før det trekker ned mot grunnmuren. Typiske løsninger er riktig fall på terrenget, dreneringsrenner foran garasje og innkjørsel, og sluk. Hvordan du velger løsning, og hva utløpet må være, står i guiden om [overflatedrenering og dreneringsrenne](/drenering/drenerings-renne).
 
 ## Drensgrøft
 

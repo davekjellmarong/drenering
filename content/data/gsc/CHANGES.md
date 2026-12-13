@@ -1,0 +1,29 @@
+# SEO change log (what we changed, and when to check if it worked)
+
+Every fix made because of Search Console data gets a row here, with the numbers
+before the change. The daily job checks this file first: when a check date has
+passed, it looks up the same page/query (`node scripts/gsc.mjs query ...` if it
+has access, otherwise the newest `content/data/gsc/YYYY-MM/` files), writes the
+result in the row, and decides: keep, adjust, or revert. Google needs time to
+recrawl, so judge at about 14 days and decide at about 28 days; don't change
+the same page again before its 14-day check unless something is broken.
+
+Baselines are the last 28 days before the change unless noted. Position =
+average position (lower is better).
+
+## Open
+
+| Changed | Page / query | What we changed | Baseline | Check 1 | Check 2 | Result |
+|---|---|---|---|---|---|---|
+| 2026-12-07 | `/` for "drenering" | Homepage text rewritten | "drenering" homepage: 294 impr, pos 42.5 (6 months) | 2026-12-21 | 2027-01-04 | |
+| 2026-12-12 | 6 old root URLs | 301s in `public/_redirects` (typer-drenering, om-drenering, fa-tilbud, kontakt-ekspert, baerekraftig-drenering, drenering-og-klimaendringer) | 7 URLs "Not found (404)" in GSC | 2026-12-26 | 2027-01-09 | |
+| 2026-12-13 | `/blog/grunnmursplate-knotteplast` | Owner clicked "Request indexing". Page HTML checked: own title, H1, canonical | "Duplicate without user-selected canonical", Google canonical `/drenering/moss` | 2026-12-20 | 2027-01-03 | |
+| 2026-12-13 | "overflatedrenering" | typer-drenering now links to drenerings-renne with the anchor "overflatedrenering og dreneringsrenne", so one page is the target | drenerings-renne 28 impr pos 13.0; typer-drenering 13 impr pos 27.9 | 2026-12-27 | 2027-01-10 | |
+| 2026-12-13 | "drenering rundt hus" | hva-er-drenering H2 "Hvordan fungerer drenering rundt hus?" renamed to "Hva består en drenering av?"; its link to drenering-rundt-hus now says what's there | hva-er-drenering 72 impr pos 54.5; drenering-rundt-hus 38 impr pos 60.8 (1 click) | 2026-12-27 | 2027-01-10 | Goal: drenering-rundt-hus ranks above hva-er-drenering |
+| 2026-12-13 | `/om-oss/kontakt` for city searches | No change. Its city impressions come from the old site and are fading (last seen 2026-11-11) | tønsberg, larvik, sarpsborg, kristiansand at pos 22–35, 1 impr a day or less | 2027-01-10 | | If still there: link to the city pages from it |
+
+## Closed
+
+| Changed | Page / query | What we changed | Baseline | Result | Decision |
+|---|---|---|---|---|---|
+| 2026-12-12 | `/blog/tegn-pa-at-boligen-trenger-ny-drenering` | Nothing (was "Crawled – currently not indexed") | not indexed | Indexed (URL Inspection 2026-12-13) | No rewrite needed |

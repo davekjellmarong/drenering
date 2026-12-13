@@ -36,7 +36,7 @@ sources:
 
 Drenering betyr å lede bort vann. Når vi snakker om hus, er målet å holde grunnmuren og kjelleren tørr: Store norske leksikon beskriver formålet som å [senke grunnvannsstanden til et nivå lavere enn kjellergulvet](https://snl.no/drenering_-_av_bygninger) og lede bort overflatevann som siver ned rundt bygningen. Huseierne sier det slik: drenering skal få vann i grunnen vekk fra de delene av huset som er i kontakt med bakken.
 
-## Hvordan fungerer drenering rundt hus?
+## Hva består en drenering av?
 
 Se illustrasjonen over. Regn og smeltevann siger ned i jorden, og uten en vei bort presser vannet mot grunnmuren. Et drenssystem gir vannet en enklere vei enn gjennom muren:
 
@@ -46,7 +46,7 @@ Se illustrasjonen over. Regn og smeltevann siger ned i jorden, og uten en vei bo
 - **[Grunnmursplate](/blog/grunnmursplate-knotteplast)** (knotteplast) lar vann renne ned langs muren til drenslaget, i stedet for inn i betongen.
 - **Terreng med fall bort fra huset** gjør at mindre vann havner ved muren i utgangspunktet.
 
-Målene på hver av delene, som kornstørrelse, fall og lag under og over røret, står i guiden om [drenering rundt hus](/drenering/drenering-rundt-hus).
+Selve jobben steg for steg, med mål på kornstørrelse, fall og lagene under og over røret, står i guiden om [drenering rundt hus](/drenering/drenering-rundt-hus). Der står også hva du bør avklare før gravingen starter.
 
 ## Hvor tar vannet veien?
 
