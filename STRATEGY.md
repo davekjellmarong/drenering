@@ -360,7 +360,24 @@ Must do:
 Then:
 
 5. **Bing Webmaster Tools:** import from GSC (2 minutes). Bing feeds ChatGPT
-   search and Copilot.
+   search and Copilot. Plus Cloudflare Crawler Hints on (IndexNow). Owner
+   agreed 2026-12-13; mark DONE when confirmed.
+5b. **External links (GSC showed 0 on 2026-12-12; decided 2026-12-13).** Slow,
+   so a few honest ones, never bought links or link schemes:
+   - Owner's company listings: Proff, Gule Sider and 1881 build their
+     listings from Brønnøysundregistrene, so the company is probably already
+     there. Edit each (BankID) and add www.dindrenering.no as the website.
+   - The owner's own company site (if any) links to dindrenering.no.
+   - Partners: every partner gets an optional "Vi tar oppdrag via DinDrenering"
+     badge/link for their own site (Claude makes the snippet when the first
+     partner signs).
+   - Forums (byggebolig.no, Reddit r/norge): the owner answers real drenering
+     questions helpfully and links a guide only when it answers the question.
+     Few, genuine posts; no spam.
+   - Press, before snowmelt (late Jan/Feb): Claude drafts a short pitch to
+     bolig journalists (klikk.no/Bolig, regional papers) built on a sourced
+     checklist from the site; the owner sends it from their own email.
+   - Not Google Business Profile: lead-generation services aren't eligible.
 6. ~~Monthly GSC export~~ DONE 2026-12-13: the API fetch runs weekly from the
    owner's Mac (OAuth login with the owner's account; the service-account route
    hit Google's "email not found" bug). If it fails with `invalid_grant`, the
