@@ -9,8 +9,9 @@
 //   env GSC_CLIENT_ID, GSC_CLIENT_SECRET, GSC_REFRESH_TOKEN   (the cloud routine)
 //   ~/.config/dindrenering/oauth-client.json + gsc-token.json  (the owner's Mac)
 // Never commit any of these. Output CSVs use the same headers as the manual
-// Search Console export, plus PageQueries.csv (page × query), which the
-// manual export can't give.
+// Search Console export, plus PageQueries.csv (page × query), Indexing.csv
+// (index status of every sitemap URL) and Sitemaps.csv, which the manual
+// export can't give.
 
 import fs from "node:fs";
 import os from "node:os";
@@ -101,7 +102,8 @@ async function accessToken() {
 }
 
 async function api(token, method, urlPath, body) {
-  const res = await fetch(`https://searchconsole.googleapis.com/webmasters/v3/${urlPath}`, {
+  const base = urlPath.startsWith("v1/") ? "https://searchconsole.googleapis.com/" : "https://searchconsole.googleapis.com/webmasters/v3/";
+  const res = await fetch(base + urlPath, {
     method, headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
     body: body ? JSON.stringify(body) : undefined,
   });
@@ -155,6 +157,33 @@ async function fetchData(args) {
     fs.writeFileSync(path.join(out, file), lines.join("\n") + "\n");
     console.log(`${file}: ${rows.length} rows`);
   }
+  // Index status for every URL in the live sitemap (URL Inspection API,
+  // free quota 2,000 a day per property; the sitemap has well under that).
+  // Live sitemap first; if this machine can't reach the site (seen 2026-12-13:
+  // the Mac's resolver briefly returned only IPv6), fall back to the local build.
+  const localSitemap = path.join(path.dirname(new URL(import.meta.url).pathname), "..", "out", "sitemap.xml");
+  const sitemap = await fetch("https://www.dindrenering.no/sitemap.xml").then((r) => r.text()).catch(() => {
+    if (!fs.existsSync(localSitemap)) die("can't read the live sitemap and there is no out/sitemap.xml (run npm run build)");
+    console.log("Live sitemap unreachable; using out/sitemap.xml");
+    return fs.readFileSync(localSitemap, "utf8");
+  });
+  const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const idx = [["URL", "Verdict", "Coverage", "Indexing allowed", "Page fetch", "Last crawl", "Google canonical", "Own canonical"].join(",")];
+  let notIndexed = 0;
+  for (const url of urls) {
+    const r = (await api(token, "POST", "v1/urlInspection/index:inspect", { inspectionUrl: url, siteUrl: site })).inspectionResult?.indexStatusResult ?? {};
+    if (r.verdict !== "PASS") notIndexed++;
+    idx.push([url, r.verdict, r.coverageState, r.indexingState, r.pageFetchState, r.lastCrawlTime ?? "", r.googleCanonical ?? "", r.userCanonical ?? ""].map((v) => csvCell(v ?? "")).join(","));
+  }
+  fs.writeFileSync(path.join(out, "Indexing.csv"), idx.join("\n") + "\n");
+  console.log(`Indexing.csv: ${urls.length} URLs, ${notIndexed} not indexed`);
+
+  const maps = (await api(token, "GET", `sites/${encodeURIComponent(site)}/sitemaps`)).sitemap ?? [];
+  const sm = [["Sitemap", "Last submitted", "Last downloaded", "Errors", "Warnings", "Submitted URLs"].join(",")];
+  for (const m of maps) sm.push([m.path, m.lastSubmitted ?? "", m.lastDownloaded ?? "", m.errors ?? 0, m.warnings ?? 0,
+    (m.contents ?? []).reduce((n, c) => n + Number(c.submitted ?? 0), 0)].map(csvCell).join(","));
+  fs.writeFileSync(path.join(out, "Sitemaps.csv"), sm.join("\n") + "\n");
+
   fs.writeFileSync(path.join(out, "Filters.csv"),
     `Filter,Value\nSearch type,Web\nDate,${iso(start)} to ${iso(end)}\nProperty,${site}\nSource,Search Console API (scripts/gsc.mjs)\n`);
   console.log(`Wrote ${out} (${iso(start)} to ${iso(end)}, ${site})`);
