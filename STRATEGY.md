@@ -233,7 +233,7 @@ Never use paid links, link networks or link exchanges at scale.
 ## 10. Measurement and the daily run
 
 - **GSC data, every weekday:** the owner's Mac fetches Search Console at about
-  08:10 Oslo (`scripts/gsc.mjs`, local task "dindrenering-gsc-daily") into
+  09:00 Oslo (`scripts/gsc.mjs`, local task "dindrenering-gsc-daily") into
   `content/data/gsc/YYYY-MM/`: last 90 days of Queries, Pages, PageQueries
   (page × query), Countries, Devices, Chart (per day), plus Indexing.csv
   (Google's index status and chosen canonical for every sitemap URL) and
