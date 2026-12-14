@@ -58,9 +58,9 @@ export function CityPage({ city, guides, otherCities }: CityPageProps) {
               Drenering i {city.name}
             </h1>
             <p className="mt-4 max-w-xl text-lg text-slate-700">
-              Trenger huset ditt ny drenering, eller har du vann eller fukt i
-              kjelleren? Beskriv jobben én gang, så sender vi forespørselen til
-              dreneringsfirma som jobber i {city.name}.
+              Drenering i {city.name}: trenger huset ditt ny drenering, eller har
+              du vann eller fukt i kjelleren? Beskriv jobben én gang, så sender vi
+              forespørselen til dreneringsfirma som jobber i {city.name}.
             </p>
             <ul className="mt-6 space-y-2 text-slate-700">
               <li>✓ Gratis og uforpliktende</li>

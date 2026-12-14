@@ -21,6 +21,7 @@ average position (lower is better).
 | 2026-12-13 | "overflatedrenering" | typer-drenering now links to drenerings-renne with the anchor "overflatedrenering og dreneringsrenne", so one page is the target | drenerings-renne 28 impr pos 13.0; typer-drenering 13 impr pos 27.9 | 2026-12-27 | 2027-01-10 | |
 | 2026-12-13 | "drenering rundt hus" | hva-er-drenering H2 "Hvordan fungerer drenering rundt hus?" renamed to "Hva består en drenering av?"; its link to drenering-rundt-hus now says what's there | hva-er-drenering 72 impr pos 54.5; drenering-rundt-hus 38 impr pos 60.8 (1 click) | 2026-12-27 | 2027-01-10 | Goal: drenering-rundt-hus ranks above hva-er-drenering |
 | 2026-12-13 | `/om-oss/kontakt` for city searches | No change. Its city impressions come from the old site and are fading (last seen 2026-11-11) | tønsberg, larvik, sarpsborg, kristiansand at pos 22–35, 1 impr a day or less | 2027-01-10 | | If still there: link to the city pages from it |
+| 2026-12-14 | City pages `/drenering/<by>` vs homepage for "drenering <by>" | City page first paragraph now starts with "Drenering i <by>:" (title and H1 already had it). Homepage city links not touched (homepage row open until 2026-12-21) | "drenering oslo": homepage 100 impr pos 69.8, `/drenering/oslo` 111 impr pos 57; larvik page 33 impr pos 21.5; trondheim page 20 impr pos 27.9 | 2026-12-28 | 2027-01-11 | Goal: city page ahead of homepage for city queries |
 
 ## Closed
 
