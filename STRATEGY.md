@@ -387,7 +387,7 @@ Then:
    so a few honest ones, never bought links or link schemes:
    - Owner's company listings: Proff, Gule Sider and 1881 build their
      listings from Brønnøysundregistrene, so the company is probably already
-     there. Edit each (BankID) and add www.dindrenering.no as the website.
+     there. Edit each (BankID) and add www.dindrenering.no as the website or an extra link. Gule Sider DONE 2026-12-15 (company description covers web development and DinDrenering); 1881 and Proff still to do.
    - The owner's own company site (if any) links to dindrenering.no.
    - Partners: every partner gets an optional "Vi tar oppdrag via DinDrenering"
      badge/link for their own site (Claude makes the snippet when the first
