@@ -347,9 +347,9 @@ No separate content track: the same pages that rank on Google are the ones AI
 answers quote. What we do on top:
 1. **Be crawlable.** robots.txt allows every bot (GPTBot, OAI-SearchBot,
    ClaudeBot, PerplexityBot, Google-Extended, Bingbot all got 200 on
-   2026-12-15 with a spoofed user agent; Cloudflare can still block real bots
-   by IP, so the owner checks that Cloudflare's "Block AI bots"/AI Crawl
-   Control is off). Never block AI search bots.
+   2026-12-15 with a spoofed user agent; Cloudflare's "AI Crawler and Agent access
+   policies" checked by the owner 2026-12-15: Search, Training and Agents all
+   "Allow", Bot Preference Sync off). Never block AI search bots.
 2. **Be in Bing.** ChatGPT search and Copilot lean on Bing's index: Bing
    Webmaster Tools + IndexNow (owner task 5).
 3. **Quotable pages.** Answer first in 2–3 self-contained sentences, tables
@@ -381,8 +381,8 @@ Must do:
 Then:
 
 5. **Bing Webmaster Tools:** import from GSC (2 minutes). Bing feeds ChatGPT
-   search and Copilot. Plus Cloudflare Crawler Hints on (IndexNow). Owner
-   agreed 2026-12-13; mark DONE when confirmed.
+   search and Copilot. Cloudflare Crawler Hints (IndexNow) turned on by the
+   owner 2026-12-15. Bing import still to do.
 5b. **External links (GSC showed 0 on 2026-12-12; decided 2026-12-13).** Slow,
    so a few honest ones, never bought links or link schemes:
    - Owner's company listings: Proff, Gule Sider and 1881 build their
