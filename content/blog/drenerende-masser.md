@@ -2,10 +2,10 @@
 title: "Drenerende masser: hva du bruker rundt drensrøret og hvorfor"
 metaTitle: "Drenerende masser: pukk, singel og lettklinker"
 navTitle: "Drenerende masser"
-description: "Hvilke drenerende masser brukes rundt drensrør? Se kornstørrelser, lagtykkelse, forskjellen på pukk, singel og lettklinker, og hvorfor kildene ikke er enige."
+description: "Hva er drenerende masse og fyllmasse rundt drensrør? Kornstørrelser, lagtykkelse, pukk, singel og lettklinker, og når en drensplate erstatter massene."
 summary: "Drenerende masser er rene, grove steinmasser uten jord, som pukk, grus eller lettklinker, som legges rundt drensrøret slik at vann kommer fram til røret. Huseierne oppgir 4–16 mm, mens produsenter og byggevarekjeder også anbefaler grovere pukk som 16/22 over røret. Fiberduk rundt massene hindrer at finstoff tetter dem."
 date: "2026-11-11"
-updated: "2026-11-11"
+updated: "2026-12-15"
 readingTime: 6
 image: "/illustrations/drenerende-masser.svg"
 imageAlt: "Snitt av en grøft med fiberduk rundt grovt og fint steinmateriale og et drensrør med ansikt i midten, mens en jordklump stoppes utenfor duken."
@@ -20,6 +20,8 @@ faq:
     a: "Ja, de fleste veiledninger anbefaler det. Fiberduken skal hindre at finstoff fra jorda rundt vaskes inn i massene og tetter røret. Uten duk kan dreneringen sette seg igjen over tid."
   - q: "Hvor mye drenerende masse går med?"
     a: "Det avhenger av grøftas bredde, dybde og lengde. Som utgangspunkt oppgir Huseierne 5–10 cm under røret og minst 10 cm over og på sidene. Firmaet bør beregne mengden i tilbudet."
+  - q: "Er en dreneringsmatte det samme som drenerende masser?"
+    a: "Nei. Drenerende masser er løse steinmasser. Det folk søker på som dreneringsmatte eller drensplate er plater som legges mot grunnmuren, og de erstatter bare en del av jobben. Drensrøret og fiberduken rundt det trengs fortsatt. Spør firmaet hvilket system tilbudet bygger på."
 sources:
   - name: "Huseierne: Drenering, slik gjør du det"
     url: "https://www.huseierne.no/hus-bolig/tema/oppussing/drenering-slik-gjor-du-det/"
@@ -27,6 +29,8 @@ sources:
     url: "https://stein.ncc.no/guider/guide-til-drenering-av-husgrunn/"
   - name: "Skolt Pukk: Pukk 16-22 til drenering"
     url: "https://www.skolt-pukk.no/produkter/pukk/pukk-16-22/"
+  - name: "ROCKWOOL: Drensplate"
+    url: "https://www.rockwool.com/no/produkter/drensplate/"
   - name: "Byggteknisk forskrift (TEK17) § 13-10 Fukt fra grunnen, Lovdata"
     url: "https://lovdata.no/forskrift/2017-06-19-840/§13-10"
 ---
@@ -65,6 +69,16 @@ Her er kildene ikke enige, og det er greit å vite før du sammenligner tilbud.
 Tallene som 11/16 og 16/22 er to grenser for størrelsen på steinene. Kildene beskriver ulike løsninger, og alle holder seg til rene, grove masser, så det er ingen enkelt fasit her. En drensmasse på 4–16 mm og en på 16/22 er ikke det samme, og et firma kan ha gode grunner til å velge den ene eller den andre.
 
 Det du bør sjekke i tilbudet er ikke at de bruker akkurat ett tall, men at massen er ren, grov og uten jord, og at firmaet kan si hva de bruker.
+
+## Drenerende fyllmasse og materiale i grunnen rundt huset
+
+Søker du på «drenerende fyllmasse» eller «drenerende materiale i grunnen», er det samme spørsmål som over, bare formulert annerledes: hva skal ligge mot grunnmuren, og hva kan du fylle på med til slutt? Massene som ligger tettest på røret og muren er de drenerende. Lenger oppe og ut fra muren kan du ifølge Huseierne bruke stedlige masser hvis det er fiberduk i mellom. Uten duk bør også tilbakefyllingen være masser som drenerer og ikke er telefarlige, altså ikke holder på vann som kan fryse.
+
+## Dreneringsmatte og drensplate: erstatter de massene?
+
+«Dreneringsmatte» brukes av mange om plater som legges mot grunnmuren. Det finnes flere produkter, og navnene brukes om hverandre. Knasteplast, som Huseierne beskriver, beskytter isolasjonsplatene og bremser vanninntrenging, men er ikke selv et drenerende lag. Drensplater er en annen type: ROCKWOOL beskriver sin drensplate som en steinullplate med vertikale drensriller og fiberduk på siden som vender mot terrenget, og oppgir at stedlige masser kan brukes ved tilbakefylling.
+
+Det betyr at massene langs veggen kan erstattes av platen, men ikke at resten av dreneringen faller bort. Produsenten bruker fiberduk i underkant av platen og over drensrøret, så røret trenger fortsatt sitt eget lag. Hvilket system som passer, avhenger av grunnmuren og tomta, og det er firmaets vurdering. Les mer om platene i [grunnmursplate og knotteplast](/blog/grunnmursplate-knotteplast) og om isolering i [drenering og etterisolering av grunnmur](/blog/drenering-og-etterisolering-av-grunnmur).
 
 ## Hvorfor fiberduk hører med
 

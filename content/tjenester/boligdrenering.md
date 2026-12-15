@@ -43,7 +43,7 @@ Illustrasjonen over viser tverrsnittet. Tabellen under går gjennom delene i job
 | Graving | Grøft langs grunnmuren. Gamle isolasjonsplater og grunnmursplate fjernes for at muren skal bli synlig. | Hvor dypt, og hvor mange meter? Er det forsvarlig å grave tett på muren? |
 | Grunnmuren | Sprekker og hull tettes, så muren blir motstandsdyktig mot vann utenfra. | Hvordan vurderes og prises skader som dukker opp underveis? |
 | Gammel drenering | Det gamle røret fjernes. | Hva skjer med gamle masser og rør? |
-| Nytt drensrør | Legges på 5–10 cm drenerende masse, med fall på omtrent 1 cm per 2 meter, og pakkes i fiberduk. | Hvilke masser og hvilken kornstørrelse? Se [drenerende masser](/blog/drenerende-masser). |
+| Nytt drensrør | Legges på 5–10 cm drenerende masse, med fall på omtrent 1 cm per 2 meter, og pakkes i fiberduk. | Hvilke masser og hvilken kornstørrelse? Se [drenerende masser, fyllmasse og drensplate](/blog/drenerende-masser). |
 | Kum | Røret føres til en kum som skal ha sandfang og vannlås. | Hvor settes kummene, og kan de brukes til spyling og inspeksjon senere? |
 | Isolasjon og grunnmursplate | Dampåpne isolasjonsplater mot muren og ny grunnmursplate (knasteplast) utenpå, se [grunnmursplate og knotteplast](/blog/grunnmursplate-knotteplast). | Er isolasjon med, og hvor tykk? Se under. |
 | Tilbakefylling | Masser fylles tilbake og komprimeres så det ikke setter seg. | Hvilke masser brukes, og hvem kjører bort overskudd? |

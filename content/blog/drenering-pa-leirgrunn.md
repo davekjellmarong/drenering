@@ -44,7 +44,7 @@ Det gjør at en fungerende drenering betyr mer, og at overvannet bør ledes bort
 På leirgrunn er det finstoff overalt. Hvis jorda får vaske inn i massene rundt røret, kan dreneringen sette seg til over tid. Derfor er to detaljer ekstra viktige:
 
 - **Fiberduk.** Huseierne beskriver at duken skal trekkes helt opp til oversiden av knasteplasten og isolasjonsplatene, slik at fine partikler holdes utenfor. NVEs veiledning for dreneringstiltak i kvikkleireområder peker på samme problem: finstoff som vaskes ut kan tette drenering, og de anbefaler filter av sortert sand eller grus, eller egnet geotekstil.
-- **Rene, drenerende masser.** Rundt og over røret skal det ligge masser som slipper vann gjennom. Huseierne oppgir et 5–10 cm lag med kornstørrelse 4–16 mm under røret, og minst 10 cm av samme masse over og på sidene. Å fylle igjen med leira du gravde opp, er ikke det samme. Les mer i [drenerende masser](/blog/drenerende-masser).
+- **Rene, drenerende masser.** Rundt og over røret skal det ligge masser som slipper vann gjennom. Huseierne oppgir et 5–10 cm lag med kornstørrelse 4–16 mm under røret, og minst 10 cm av samme masse over og på sidene. Å fylle igjen med leira du gravde opp, er ikke det samme. Les mer i [drenerende masser og drenerende fyllmasse](/blog/drenerende-masser).
 
 Huseierne oppgir også et fall på rundt 1:200 på røret, altså omtrent 1 cm per 2 meter, og at levetiden blant annet avhenger av jordtype. Vi har ikke funnet en kilde på hva som er typisk for leirtomter, så spør firmaet hvordan de løser det på din tomt.
 

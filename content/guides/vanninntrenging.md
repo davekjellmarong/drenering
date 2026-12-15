@@ -2,7 +2,7 @@
 title: "Vanninntrenging i kjeller: årsaker, tegn og hva du gjør"
 metaTitle: "Vanninntrenging i kjeller: årsaker, tegn og løsning"
 navTitle: "Vann og fukt i kjelleren"
-description: "Vanninntrenging i kjelleren? Slik skiller du vann utenfra fra kondens og oppstigende fukt, hva du kan sjekke selv og når drenering er løsningen."
+description: "Vanninntrenging (vanninntrengning) i kjelleren? Slik skiller du vann utenfra fra kondens og oppstigende fukt, og når drenering er løsningen."
 summary: "Vanninntrenging (også skrevet vanninntrengning eller vanngjennomtrengning) er vann som kommer inn gjennom grunnmur eller kjellergulv fordi vannet utenfor ikke ledes bort. Finn først ut om fukten kommer utenfra, opp fra grunnen eller fra kondens innenfra. Er det vann utenfra, er den varige løsningen som regel bedre drenering, fall på terrenget og at takvannet ledes bort."
 date: "2025-07-21"
 updated: "2026-11-10"
