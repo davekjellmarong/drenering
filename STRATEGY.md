@@ -341,6 +341,27 @@ Rules so the site stays a drenering site:
   pages, not as a section. Skip tak, asbest, pipe, oljetank, brønnboring,
   kledning/etterisolering for now.
 
+## 10c. AI answers (ChatGPT, Copilot, Perplexity, Claude, Google AI Overviews) (decided 2026-12-15)
+
+No separate content track: the same pages that rank on Google are the ones AI
+answers quote. What we do on top:
+1. **Be crawlable.** robots.txt allows every bot (GPTBot, OAI-SearchBot,
+   ClaudeBot, PerplexityBot, Google-Extended, Bingbot all got 200 on
+   2026-12-15 with a spoofed user agent; Cloudflare can still block real bots
+   by IP, so the owner checks that Cloudflare's "Block AI bots"/AI Crawl
+   Control is off). Never block AI search bots.
+2. **Be in Bing.** ChatGPT search and Copilot lean on Bing's index: Bing
+   Webmaster Tools + IndexNow (owner task 5).
+3. **Quotable pages.** Answer first in 2–3 self-contained sentences, tables
+   and checklists, sourced numbers, the "Kort svar" box and FAQ JSON-LD
+   (already the house style; keep it).
+4. **Be mentioned elsewhere.** AI answers favour sources other sites cite, so
+   the link plan in 5b counts double.
+5. **Measure.** The weekly PostHog report counts visits referred by
+   chatgpt.com, perplexity.ai, copilot.microsoft.com, bing.com/chat,
+   claude.ai and gemini.google.com.
+Skipped: llms.txt (no evidence the big AI search tools use it).
+
 ## 11. Owner tasks (not doable from code)
 
 Must do:
