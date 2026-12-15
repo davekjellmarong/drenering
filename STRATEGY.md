@@ -380,9 +380,9 @@ Must do:
 
 Then:
 
-5. **Bing Webmaster Tools:** import from GSC (2 minutes). Bing feeds ChatGPT
+5. ~~Bing Webmaster Tools~~ DONE 2026-12-15 (imported from GSC). Bing feeds ChatGPT
    search and Copilot. Cloudflare Crawler Hints (IndexNow) turned on by the
-   owner 2026-12-15. Bing import still to do.
+   owner 2026-12-15.
 5b. **External links (GSC showed 0 on 2026-12-12; decided 2026-12-13).** Slow,
    so a few honest ones, never bought links or link schemes:
    - Owner's company listings: Proff, Gule Sider and 1881 build their
