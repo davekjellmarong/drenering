@@ -60,7 +60,7 @@ Konklusjonen vi kan stå inne for er smal: slike metoder er ikke en kopi av dren
 
 ## Når er graving likevel nødvendig?
 
-Når problemet er vann som står mot grunnmuren, og drensrøret er gammelt, ødelagt eller mangler, er det utvendig drenering som fjerner årsaken. Huseierne beskriver utskifting av drenering som en omfattende jobb som de fleste overlater til fagfolk. Du kan lese hvordan den er bygd opp i [guiden til drenering rundt hus](/drenering/drenering-rundt-hus), og hvilke typer som finnes i [typer drenering](/drenering/typer-drenering). Er du usikker på om tiden er inne, hjelper [tegn på at boligen trenger ny drenering](/blog/tegn-pa-at-boligen-trenger-ny-drenering).
+Når problemet er vann som står mot grunnmuren, og drensrøret er gammelt, ødelagt eller mangler, er det utvendig drenering som fjerner årsaken. Huseierne beskriver utskifting av drenering som en omfattende jobb som de fleste overlater til fagfolk. Du kan lese hvordan den er bygd opp i [guiden til drenering rundt hus](/drenering/drenering-rundt-hus), inkludert hva du kan gjøre selv og hva som gjelder for [drenering av gammel grunnmur](/drenering/drenering-rundt-hus#drenering-av-gammel-grunnmur), og hvilke typer som finnes i [typer drenering](/drenering/typer-drenering). Er du usikker på om tiden er inne, hjelper [tegn på at boligen trenger ny drenering](/blog/tegn-pa-at-boligen-trenger-ny-drenering).
 
 ## Spørsmål å stille hvis noen selger deg drenering uten graving
 

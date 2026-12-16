@@ -2,10 +2,10 @@
 title: "Drenering rundt hus: slik gjøres jobben"
 metaTitle: "Drenering rundt hus: steg for steg, mål og materialer"
 navTitle: "Drenering rundt hus"
-description: "Slik drenerer man rundt hus: 13 steg fra graving til tilbakefylling, med anbefalte mål for drensrør, fall, masser og fiberduk, og hva tilbudet må avklare."
+description: "Drenering rundt hus steg for steg: mål for drensrør, fall og masser, hva du kan gjøre selv, og hva som gjelder for gammel grunnmur."
 summary: "Ved drenering rundt hus graves grunnmuren fram, gammelt drensrør fjernes, og nytt drensrør legges med fall 1:200 i 4–16 mm drenerende masser, pakket i fiberduk og med grunnmursplate mot muren. Isolering gjøres ofte samtidig, fordi muren uansett er gravd fri."
 date: "2026-10-30"
-updated: "2026-11-04"
+updated: "2026-12-16"
 readingTime: 8
 order: 3
 image: "/illustrations/drenering-rundt-hus-oppbygging.svg"
@@ -19,9 +19,15 @@ faq:
     a: "Drenerende masser som grus eller lettklinker med kornstørrelse 4–16 mm, ifølge Huseierne. Massene skal ikke inneholde jord, og fiberduk hindrer at finstoff tetter dem. Andre kilder bruker også grovere pukk, se [drenerende masser](/blog/drenerende-masser)."
   - q: "Må jeg søke kommunen om å drenere?"
     a: "Vanlig drenering rundt eget hus er som regel ikke søknadspliktig, men det kan være regler for hvor vannet skal ledes, og om du kobler deg til kommunalt nett. Huseierne skriver at kobling til kommunalt overvanns- eller avløpsnett bare er tillatt hvis kommunen tillater det. Sjekk med kommunen eller la firmaet avklare det, og husk gravemelding hvis det graves nær kabler og ledninger."
+  - q: "Kan jeg drenere rundt huset selv?"
+    a: "Noe av jobben kan du gjøre selv, skriver Huseierne, men de fleste bruker fagfolk fordi det er en omfattende jobb. Det viktigste er å sikre at det er forsvarlig å grave langs grunnmuren, og å få fall og utløp riktig. Er du i tvil, få en fagperson til å vurdere jobben først."
+  - q: "Hva er viktig ved drenering av gammel grunnmur?"
+    a: "Å sjekke murens tilstand mens den står åpen. Oppussingsguiden anbefaler å se etter sprekker og avskalling og å reparere skader før ny drenering legges. Vokser sprekkene, bør en fagperson vurdere grunnen før graving."
   - q: "Hvor lang tid tar det?"
     a: "Det finnes ikke et vanlig tall som passer alle hus. Det avhenger av hvor mange meter som skal graves, grunnforholdene, isolering og været. Be om en fremdriftsplan med oppstart og ferdigdato i tilbudet."
 sources:
+  - name: "Oppussingsguiden: Slik drenerer du en gammel grunnmur (sjekket 16.12.2026)"
+    url: "https://www.oppussingsguiden.no/prosjektguider/kjeller/drenering-av-gammel-grunnmur/"
   - name: "Huseierne: Drenering av huset, slik gjør du jobben riktig (oppdatert 06.11.2025, viser til SINTEF)"
     url: "https://www.huseierne.no/hus-bolig/tema/oppussing/drenering-slik-gjor-du-det/"
 ---
@@ -99,6 +105,33 @@ Det finnes ikke en oppgitt standardtid vi kan stå inne for, og de kildene vi ha
 - Hvem som gjør istandsetting av hage, plen og innkjørsel
 - Fremdriftsplan, betalingsplan og hvilken garanti som gjelder
 
-Skal du leie inn firma, finner du sjekkliste, spørsmål til befaringen og hva kontrakten bør si i [hvordan velge riktig dreneringsfirma](/blog/hvordan-velge-riktig-dreneringsfirma). Er du usikker på om det er nødvendig å drenere i det hele tatt, se [tegn på at huset trenger ny drenering](/blog/tegn-pa-at-boligen-trenger-ny-drenering). Mye av jobben kan i teorien gjøres selv, men Huseierne skriver at de fleste bruker fagfolk fordi jobben er omfattende. Hva en boligdrenering omfatter som tjeneste, står på siden om [boligdrenering](/tjenester/boligdrenering). En komplett sjekkliste for tilbudet finner du i [prisguiden for drenering](/drenering/pris), og tips til valg av firma i [hvordan velge riktig dreneringsfirma](/blog/hvordan-velge-riktig-dreneringsfirma). Vil du ha en fagperson til å vurdere huset ditt og finne firma som gjør jobben, kan du [be om tilbud](/tilbud).
+## Kan du drenere rundt huset selv?
+
+Delvis. Huseierne skriver at noe av jobben kan du gjøre selv, men også at å skifte drenering er en omfattende jobb som de fleste overlater til fagfolk, og at du bør søke hjelp hvis du er i tvil om hvordan det skal gjøres. Et fornuftig skille er mellom det som er lite risikabelt og det som kan gå galt for huset:
+
+| Kan være aktuelt å gjøre selv | Bør vurderes av fagfolk |
+|---|---|
+| Sjekke terrengfall, nedløp og renner (se [takrenner og overvann](/blog/takrenner-og-overvann)) | Graving dypt langs grunnmuren, særlig hvis den kan bli ustabil |
+| Reparere småskader på muren mens den står åpen | Å fastsette fall, nivå og utløp slik at røret faktisk drenerer |
+| Legge grunnmursplate og tilbakefylle | Valg av utløp, kobling til kommunalt nett og pumpekum |
+| Rydde og reetablere hage og plen etterpå | Grunn med leire, høyt grunnvann eller fjell |
+
+Inndelingen er vår vurdering ut fra stegene over, ikke en regel fra Huseierne. Huseierne peker på én ting du uansett må gjøre før du graver: undersøke om det er forsvarlig å grave rundt bygningen, slik at grunnmur og fundament forblir stabile. Husk også at kommunen kan stille krav til hvor drensvannet ledes, og at gravemelding kan trengs nær kabler og ledninger. Vil du bidra selv, kan du spørre firmaet om du kan ta deler av istandsettingen selv, for eksempel hage og plen. Det er ikke gitt at de går med på det.
+
+## Drenering av gammel grunnmur
+
+Er huset gammelt, er det som regel selve muren som avgjør hva som må gjøres, ikke bare røret. Oppussingsguiden anbefaler å sjekke hva muren er laget av (betong, leca eller naturstein) og se etter synlige sprekker eller avskalling før du planlegger. Små sprekker kan komme av telehiv. Mindre sprekker kan ifølge samme kilde tettes med reparasjonsmørtel, mens større skader kan kreve støp eller injeksjon. Skader bør repareres før ny drenering legges, og tettesjiktet kommer på utsiden av muren.
+
+Dette passer med stegene over: muren er åpen mens du drenerer, og da er det anledningen til å se tilstanden og utbedre. Huseierne nevner det samme for porøse flater som lettklinker, som kan behandles med slemming eller puss for å få en vannavvisende overflate. Skal du etterisolere samtidig, står detaljene i [drenering og etterisolering av grunnmur](/blog/drenering-og-etterisolering-av-grunnmur).
+
+Noen ting avgjør du ikke fra bakkenivå:
+
+- Sprekker som vokser, eller tegn til bevegelse i muren. Da kan det trengs en vurdering av grunnen før graving, og Oppussingsguiden anbefaler å kontakte en maskinentreprenør med erfaring fra drenering og grunnarbeid hvis du er usikker på tilstanden.
+- Ukjent alder på dreneringen. Se [tegn på at huset trenger ny drenering](/blog/tegn-pa-at-boligen-trenger-ny-drenering) og kamerainspeksjon i [drenering uten graving](/blog/drenering-uten-graving).
+- Fuktighet som egentlig er kondens eller oppstigende fukt, der ny drenering ikke hjelper. Sjekk [vanninntrenging i kjeller](/drenering/vanninntrenging) først.
+
+Vi har ikke funnet en uavhengig kilde som sier hvor stor andel av gamle murer som trenger reparasjon, så vi oppgir ingen slike tall. Be firmaet vurdere muren på befaringen og skrive i tilbudet hva som er med hvis muren viser seg å være dårligere enn antatt.
+
+Skal du leie inn firma, finner du sjekkliste, spørsmål til befaringen og hva kontrakten bør si i [hvordan velge riktig dreneringsfirma](/blog/hvordan-velge-riktig-dreneringsfirma). Er du usikker på om det er nødvendig å drenere i det hele tatt, se [tegn på at huset trenger ny drenering](/blog/tegn-pa-at-boligen-trenger-ny-drenering). Hva en boligdrenering omfatter som tjeneste, står på siden om [boligdrenering](/tjenester/boligdrenering), og en komplett sjekkliste for tilbudet finner du i [prisguiden for drenering](/drenering/pris). Vil du ha en fagperson til å vurdere huset ditt og finne firma som gjør jobben, kan du [be om tilbud](/tilbud).
 
 Er grunnen leire, finnes det egne hensyn til duk, masser og eventuell kvikkleire. Les [drenering på leirgrunn](/blog/drenering-pa-leirgrunn) før du planlegger graving.
