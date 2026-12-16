@@ -1,6 +1,6 @@
 Page,Query,Clicks,Impressions,CTR,Position
-https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering rundt hus,1,48,2.08%,60.29
-https://www.dindrenering.no/drenering/kalkulator,drenering kalkulator,1,39,2.56%,6.44
+https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering rundt hus,1,56,1.79%,58.27
+https://www.dindrenering.no/drenering/kalkulator,drenering kalkulator,1,43,2.33%,6.28
 https://www.dindrenering.no/drenering/pris,hva koster drenering,1,16,6.25%,36.81
 https://www.dindrenering.no/drenering/sarpsborg,drenering sarpsborg,1,7,14.29%,21.86
 https://www.dindrenering.no/drenering/vanninntrenging,vanninntrenging,1,3,33.33%,2
@@ -9,15 +9,16 @@ https://www.dindrenering.no/,draining norsk,0,1,0%,49
 https://www.dindrenering.no/,drenere grunnmur,0,3,0%,54
 https://www.dindrenering.no/,drenere hus,0,1,0%,23
 https://www.dindrenering.no/,drenere hus pris,0,1,0%,33
-https://www.dindrenering.no/,drenere pris,0,17,0%,49
+https://www.dindrenering.no/,drenere pris,0,18,0%,50.28
 https://www.dindrenering.no/,drenere rundt hus,0,3,0%,68.67
 https://www.dindrenering.no/,drenere rundt huset pris,0,4,0%,48
-https://www.dindrenering.no/,drenere rundt huset selv,0,1,0%,34
+https://www.dindrenering.no/,drenere rundt huset selv,0,2,0%,53.5
 https://www.dindrenering.no/,drenere vann,0,5,0%,45.8
-https://www.dindrenering.no/,drenering,0,300,0%,42.75
+https://www.dindrenering.no/,drenering,0,310,0%,43.24
 https://www.dindrenering.no/,drenering av bolig,0,3,0%,58.33
+https://www.dindrenering.no/,drenering av gammel grunnmur,0,1,0%,52
 https://www.dindrenering.no/,drenering av grunnmur,0,1,0%,53
-https://www.dindrenering.no/,drenering av hus,0,3,0%,34
+https://www.dindrenering.no/,drenering av hus,0,4,0%,36.5
 https://www.dindrenering.no/,drenering av hus pris,0,2,0%,37.5
 https://www.dindrenering.no/,drenering av overvann,0,3,0%,48.33
 https://www.dindrenering.no/,drenering av tomt,0,2,0%,38
@@ -27,7 +28,7 @@ https://www.dindrenering.no/,drenering drammen,0,1,0%,78
 https://www.dindrenering.no/,drenering finnmark,0,6,0%,37.5
 https://www.dindrenering.no/,drenering follo,0,5,0%,57.6
 https://www.dindrenering.no/,drenering gjøre selv,0,1,0%,85
-https://www.dindrenering.no/,drenering grunnmur,0,3,0%,43.67
+https://www.dindrenering.no/,drenering grunnmur,0,4,0%,45.25
 https://www.dindrenering.no/,drenering hus,0,2,0%,67.5
 https://www.dindrenering.no/,drenering hus oslo,0,1,0%,49
 https://www.dindrenering.no/,drenering hus pris,0,3,0%,37.67
@@ -38,18 +39,19 @@ https://www.dindrenering.no/,drenering larvik,0,11,0%,54.82
 https://www.dindrenering.no/,drenering lillehammer,0,3,0%,60
 https://www.dindrenering.no/,drenering nesodden,0,1,0%,25
 https://www.dindrenering.no/,drenering nittedal,0,2,0%,27
-https://www.dindrenering.no/,drenering nordhordland,0,3,0%,47.33
-https://www.dindrenering.no/,drenering oslo,0,103,0%,69.87
+https://www.dindrenering.no/,drenering nordhordland,0,4,0%,54
+https://www.dindrenering.no/,drenering og graving,0,2,0%,61.5
+https://www.dindrenering.no/,drenering oslo,0,108,0%,70.19
 https://www.dindrenering.no/,drenering overvann,0,1,0%,37
 https://www.dindrenering.no/,drenering plate på mark,0,1,0%,61
-https://www.dindrenering.no/,drenering rundt hus,0,4,0%,49.75
+https://www.dindrenering.no/,drenering rundt hus,0,8,0%,53.63
 https://www.dindrenering.no/,drenering rundt hus pris,0,1,0%,18
 https://www.dindrenering.no/,drenering ski,0,1,0%,20
 https://www.dindrenering.no/,drenering stranda,0,3,0%,56
 https://www.dindrenering.no/,drenering tønsberg,0,5,0%,58.2
 https://www.dindrenering.no/,dreneringsarbeid,0,10,0%,72
 https://www.dindrenering.no/,dreneringshjelpen,0,1,0%,6
-https://www.dindrenering.no/,dreneringsmatter,0,1,0%,84
+https://www.dindrenering.no/,dreneringsmatter,0,2,0%,69.5
 https://www.dindrenering.no/,dreneringsrenne,0,2,0%,87
 https://www.dindrenering.no/,dreneringssystem,0,1,0%,82
 https://www.dindrenering.no/,drening,0,7,0%,78.43
@@ -65,11 +67,17 @@ https://www.dindrenering.no/,hva koster det å drenere et hus,0,1,0%,50
 https://www.dindrenering.no/,hva koster drenering,0,1,0%,52
 https://www.dindrenering.no/,hvor mye koster drenering,0,2,0%,44
 https://www.dindrenering.no/,hvordan drenere hus,0,1,0%,98
-https://www.dindrenering.no/,lede vannet bort fra huset,0,2,0%,50.5
+https://www.dindrenering.no/,lede vannet bort fra huset,0,3,0%,64
 https://www.dindrenering.no/,overflatevann drenering,0,1,0%,41
 https://www.dindrenering.no/,pris drenering hus,0,1,0%,42
 https://www.dindrenering.no/,pris på drenering av grunnmur,0,9,0%,47
 https://www.dindrenering.no/,vanninntrengning,0,7,0%,67.57
+https://www.dindrenering.no/avlop,avløp hytte,0,1,0%,29
+https://www.dindrenering.no/avlop,infiltrasjonsanlegg hytte,0,1,0%,44
+https://www.dindrenering.no/avlop,renseanlegg,0,1,0%,18
+https://www.dindrenering.no/avlop/minirenseanlegg,avløpsanlegg,0,1,0%,22
+https://www.dindrenering.no/avlop/minirenseanlegg,minirenseanlegg,0,4,0%,58
+https://www.dindrenering.no/avlop/minirenseanlegg,minirenseanlegg hytte,0,1,0%,64
 https://www.dindrenering.no/blog,drenere,0,1,0%,80
 https://www.dindrenering.no/blog,drenere selv,0,1,0%,33
 https://www.dindrenering.no/blog,drenering,0,19,0%,59.84
@@ -79,24 +87,24 @@ https://www.dindrenering.no/blog,fuktsikring,0,1,0%,30
 https://www.dindrenering.no/blog,hva er drenering,0,1,0%,94
 https://www.dindrenering.no/blog,legge drenering selv,0,4,0%,73.75
 https://www.dindrenering.no/blog,moss kvikkleire,0,1,0%,23
-https://www.dindrenering.no/blog/dekker-forsikringen-drenering,dekker forsikring drenering,0,13,0%,6.92
+https://www.dindrenering.no/blog/dekker-forsikringen-drenering,dekker forsikring drenering,0,15,0%,7.07
 https://www.dindrenering.no/blog/dekker-forsikringen-drenering,drenering forsikring,0,10,0%,10.2
 https://www.dindrenering.no/blog/dekker-forsikringen-drenering,fukt i kjeller forsikring,0,9,0%,11.89
 https://www.dindrenering.no/blog/dekker-forsikringen-drenering,grunnvann i kjeller forsikring,0,12,0%,21.33
 https://www.dindrenering.no/blog/dekker-forsikringen-drenering,kloakk i kjeller forsikring,0,2,0%,40.5
 https://www.dindrenering.no/blog/dekker-forsikringen-drenering,vann i kjeller,0,3,0%,9.67
 https://www.dindrenering.no/blog/dekker-forsikringen-drenering,vann i kjeller forsikring,0,7,0%,16.57
-https://www.dindrenering.no/blog/drenerende-masser,drenerende fyllmasse,0,45,0%,13.47
-https://www.dindrenering.no/blog/drenerende-masser,drenerende masse,0,29,0%,6.24
-https://www.dindrenering.no/blog/drenerende-masser,drenerende masser,0,32,0%,7.88
-https://www.dindrenering.no/blog/drenerende-masser,drenerende materiale grunn,0,56,0%,11.7
+https://www.dindrenering.no/blog/drenerende-masser,drenerende fyllmasse,0,48,0%,13.1
+https://www.dindrenering.no/blog/drenerende-masser,drenerende masse,0,34,0%,5.62
+https://www.dindrenering.no/blog/drenerende-masser,drenerende masser,0,35,0%,8.09
+https://www.dindrenering.no/blog/drenerende-masser,drenerende materiale grunn,0,58,0%,11.69
 https://www.dindrenering.no/blog/drenerende-masser,drenering bak støttemur,0,2,0%,5.5
 https://www.dindrenering.no/blog/drenerende-masser,drenering duk,0,3,0%,18
 https://www.dindrenering.no/blog/drenerende-masser,drenering støttemur,0,2,0%,29.5
 https://www.dindrenering.no/blog/drenerende-masser,drenerings duk,0,6,0%,11.17
-https://www.dindrenering.no/blog/drenerende-masser,dreneringsgrøft,0,1,0%,57
+https://www.dindrenering.no/blog/drenerende-masser,dreneringsgrøft,0,2,0%,53.5
 https://www.dindrenering.no/blog/drenerende-masser,dreneringskum,0,2,0%,42.5
-https://www.dindrenering.no/blog/drenerende-masser,dreneringsmatter,0,40,0%,34.05
+https://www.dindrenering.no/blog/drenerende-masser,dreneringsmatter,0,41,0%,34.66
 https://www.dindrenering.no/blog/drenerende-masser,dreneringsrør hage,0,2,0%,22.5
 https://www.dindrenering.no/blog/drenerende-masser,drensgrøft,0,5,0%,71
 https://www.dindrenering.no/blog/drenerende-masser,drenskum,0,3,0%,51
@@ -109,49 +117,50 @@ https://www.dindrenering.no/blog/drenerende-masser,pukk fraksjoner,0,1,0%,91
 https://www.dindrenering.no/blog/drenerende-masser,pukk sirkelen,0,3,0%,2
 https://www.dindrenering.no/blog/drenerende-masser,pukk størrelse,0,4,0%,13.5
 https://www.dindrenering.no/blog/drenerende-masser,pukk til drenering,0,4,0%,32.75
-https://www.dindrenering.no/blog/drenerende-masser,renseløsning tette masser,0,2,0%,31
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenere grunnmur,0,33,0%,33.03
+https://www.dindrenering.no/blog/drenerende-masser,renseløsning tette masser,0,5,0%,56.8
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenere grunnmur,0,37,0%,32.7
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenerende isolasjonsmateriale,0,4,0%,15
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering av gammel grunnmur,0,10,0%,37.5
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering av grunnmur,0,17,0%,35.82
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering av gammel grunnmur,0,11,0%,37
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering av grunnmur,0,19,0%,36.42
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering av kjeller,0,1,0%,23
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering bak støttemur,0,5,0%,11.6
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering grunnmur,0,16,0%,38.56
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering isolasjon,0,18,0%,24.61
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering grunnmur,0,18,0%,38.44
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering isolasjon,0,20,0%,23.8
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering kjeller,0,1,0%,82
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering og isolering av grunnmur,0,4,0%,25.75
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering og isolering av grunnmur pris,0,3,0%,23.67
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering og isolering av grunnmur pris,0,5,0%,22.2
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,drenering rundt grunnmur,0,4,0%,70.5
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,etterisolere grunnmur,0,13,0%,24.46
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,etterisolere grunnmur,0,16,0%,23.13
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,etterisolere kjellergulv,0,1,0%,6
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,etterisolere kjellervegg,0,2,0%,24
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,etterisolering av grunnmur,0,8,0%,29.88
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,etterisolering grunnmur,0,3,0%,24
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,etterisolering av grunnmur,0,10,0%,28
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,etterisolering grunnmur,0,6,0%,20.17
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,etterisolering kjeller,0,1,0%,26
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,grunnmur drenering,0,2,0%,25.5
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,grunnmur isolasjon,0,4,0%,27.25
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolasjon av grunnmur,0,5,0%,25.2
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolasjon grunnmur,0,1,0%,24
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolasjon av grunnmur,0,8,0%,25.75
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolasjon grunnmur,0,2,0%,25.5
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolasjon grunnmur utvendig,0,13,0%,30.62
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolasjon i grunnen,0,3,0%,35
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolere grunnmur,0,43,0%,28.7
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolasjon i grunnen,0,4,0%,48.25
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolere grunnmur,0,49,0%,28.08
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolere grunnmur over bakkenivå,0,1,0%,35
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolere grunnmur over terreng,0,1,0%,18
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolere grunnmur under bakkenivå,0,6,0%,29.17
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolere grunnmur under bakkenivå,0,9,0%,28.33
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolere grunnmur utvendig,0,1,0%,26
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolering av grunnmur,0,1,0%,24
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolering av grunnmur innvendig,0,4,0%,24.75
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolering av grunnmur innvendig,0,7,0%,25.71
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolering av grunnmur utvendig,0,2,0%,24
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolering grunnmur,0,4,0%,27
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolering grunnmur,0,6,0%,23.83
 https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,isolering grunnmur utvendig,0,3,0%,47.33
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,pris drenering og etterisolering,0,5,0%,22
-https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,utvendig isolering av grunnmur,0,7,0%,28
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,pris drenering og etterisolering,0,6,0%,21.5
+https://www.dindrenering.no/blog/drenering-og-etterisolering-av-grunnmur,utvendig isolering av grunnmur,0,9,0%,27.56
 https://www.dindrenering.no/blog/drenering-pa-leirgrunn,bygge på leirgrunn,0,4,0%,13.25
-https://www.dindrenering.no/blog/drenering-pa-leirgrunn,dreneringsmatter,0,11,0%,46
+https://www.dindrenering.no/blog/drenering-pa-leirgrunn,dreneringsmatter,0,12,0%,48.58
+https://www.dindrenering.no/blog/drenering-pa-leirgrunn,fiberduk drenering,0,1,0%,9
 https://www.dindrenering.no/blog/drenering-uten-graving,drenere selv,0,1,0%,25
-https://www.dindrenering.no/blog/drenering-uten-graving,drenering,0,31,0%,21.45
+https://www.dindrenering.no/blog/drenering-uten-graving,drenering,0,38,0%,21.18
 https://www.dindrenering.no/blog/drenering-uten-graving,drenering gjøre selv,0,1,0%,64
-https://www.dindrenering.no/blog/drenering-uten-graving,drenering uten graving,0,11,0%,10.18
+https://www.dindrenering.no/blog/drenering-uten-graving,drenering uten graving,0,12,0%,9.67
 https://www.dindrenering.no/blog/drenering-uten-graving,grave drenering selv,0,3,0%,36.67
 https://www.dindrenering.no/blog/fukt-i-kjeller,70 luftfuktighet kjeller,0,1,0%,8
 https://www.dindrenering.no/blog/fukt-i-kjeller,avfukter kjeller,0,9,0%,22.33
@@ -161,22 +170,22 @@ https://www.dindrenering.no/blog/fukt-i-kjeller,behandling mot fukt,0,4,0%,30
 https://www.dindrenering.no/blog/fukt-i-kjeller,fjerne fukt,0,1,0%,39
 https://www.dindrenering.no/blog/fukt-i-kjeller,fukt,0,9,0%,16
 https://www.dindrenering.no/blog/fukt-i-kjeller,fukt i huset,0,5,0%,10.4
-https://www.dindrenering.no/blog/fukt-i-kjeller,fukt i kjeller,0,30,0%,52.1
+https://www.dindrenering.no/blog/fukt-i-kjeller,fukt i kjeller,0,35,0%,49.8
 https://www.dindrenering.no/blog/fukt-i-kjeller,fukt i kjeller kostnad,0,1,0%,9
 https://www.dindrenering.no/blog/fukt-i-kjeller,fukt i krypkjeller,0,2,0%,26.5
 https://www.dindrenering.no/blog/fukt-i-kjeller,fukt i vegg,0,4,0%,23.75
-https://www.dindrenering.no/blog/fukt-i-kjeller,fukt kjeller,0,3,0%,43.67
+https://www.dindrenering.no/blog/fukt-i-kjeller,fukt kjeller,0,5,0%,40.2
 https://www.dindrenering.no/blog/fukt-i-kjeller,fukt tips,0,3,0%,32.33
 https://www.dindrenering.no/blog/fukt-i-kjeller,fukt årsak,0,3,0%,30
-https://www.dindrenering.no/blog/fukt-i-kjeller,fuktig kjeller,0,3,0%,42
+https://www.dindrenering.no/blog/fukt-i-kjeller,fuktig kjeller,0,4,0%,41.25
 https://www.dindrenering.no/blog/fukt-i-kjeller,fuktighet i kjeller,0,2,0%,6.5
-https://www.dindrenering.no/blog/fukt-i-kjeller,fuktskade kjeller,0,4,0%,22.5
+https://www.dindrenering.no/blog/fukt-i-kjeller,fuktskade kjeller,0,5,0%,24.2
 https://www.dindrenering.no/blog/fukt-i-kjeller,fuktskader i kjeller,0,2,0%,25
-https://www.dindrenering.no/blog/fukt-i-kjeller,hvit muggsopp kjeller,0,12,0%,36.33
-https://www.dindrenering.no/blog/fukt-i-kjeller,hvordan bli kvitt fukt i kjeller,0,3,0%,38.33
+https://www.dindrenering.no/blog/fukt-i-kjeller,hvit muggsopp kjeller,0,14,0%,34.14
+https://www.dindrenering.no/blog/fukt-i-kjeller,hvordan bli kvitt fukt i kjeller,0,5,0%,37.2
 https://www.dindrenering.no/blog/fukt-i-kjeller,kjellerlukt,0,3,0%,9
 https://www.dindrenering.no/blog/fukt-i-kjeller,krypkjeller fukt,0,9,0%,25
-https://www.dindrenering.no/blog/fukt-i-kjeller,luftavfukter kjeller,0,1,0%,13
+https://www.dindrenering.no/blog/fukt-i-kjeller,luftavfukter kjeller,0,2,0%,31.5
 https://www.dindrenering.no/blog/fukt-i-kjeller,luftfuktighet i kjeller,0,3,0%,6.33
 https://www.dindrenering.no/blog/fukt-i-kjeller,luftfuktighet kjeller,0,6,0%,6.33
 https://www.dindrenering.no/blog/fukt-i-kjeller,mugglukt,0,1,0%,24
@@ -184,16 +193,18 @@ https://www.dindrenering.no/blog/fukt-i-kjeller,muggsopp i kjeller,0,2,0%,26.5
 https://www.dindrenering.no/blog/fukt-i-kjeller,muggsopp kjeller,0,1,0%,7
 https://www.dindrenering.no/blog/fukt-i-kjeller,redusere fukt,0,1,0%,25
 https://www.dindrenering.no/blog/fukt-i-kjeller,sopp i kjeller,0,4,0%,54.25
-https://www.dindrenering.no/blog/fukt-i-kjeller,tegn på fukt i kjeller,0,4,0%,33.25
+https://www.dindrenering.no/blog/fukt-i-kjeller,tegn på fukt i kjeller,0,5,0%,32.8
 https://www.dindrenering.no/blog/fukt-i-kjeller,vanninntrengning i kjeller,0,1,0%,7
 https://www.dindrenering.no/blog/hvordan-velge-riktig-dreneringsfirma,hva innebærer egentlig kartlegging av et dreneringssystem i en næringseiendom i oslo?,0,2,0%,8.5
+https://www.dindrenering.no/blog/pumpekum,pumpekum,0,3,0%,11.67
+https://www.dindrenering.no/blog/pumpekum,pumper for drensvann,0,1,0%,33
 https://www.dindrenering.no/blog/takrenner-og-overvann,drenering overvann,0,2,0%,7
-https://www.dindrenering.no/blog/takrenner-og-overvann,lede vannet bort fra huset,0,1,0%,89
+https://www.dindrenering.no/blog/takrenner-og-overvann,lede vannet bort fra huset,0,3,0%,39
 https://www.dindrenering.no/blog/takrenner-og-overvann,overflatevann drenering,0,2,0%,9
 https://www.dindrenering.no/blog/tegn-pa-at-boligen-trenger-ny-drenering,drenere,0,1,0%,22
 https://www.dindrenering.no/blog/tegn-pa-at-boligen-trenger-ny-drenering,drenere rundt hus,0,1,0%,7
-https://www.dindrenering.no/blog/tegn-pa-at-boligen-trenger-ny-drenering,drenere vann,0,3,0%,35
-https://www.dindrenering.no/blog/tegn-pa-at-boligen-trenger-ny-drenering,drenering,0,31,0%,36.65
+https://www.dindrenering.no/blog/tegn-pa-at-boligen-trenger-ny-drenering,drenere vann,0,4,0%,40.25
+https://www.dindrenering.no/blog/tegn-pa-at-boligen-trenger-ny-drenering,drenering,0,44,0%,35.25
 https://www.dindrenering.no/blog/tegn-pa-at-boligen-trenger-ny-drenering,drenering av enebolig,0,2,0%,21
 https://www.dindrenering.no/blog/tegn-pa-at-boligen-trenger-ny-drenering,drenering av hus,0,3,0%,41.33
 https://www.dindrenering.no/blog/tegn-pa-at-boligen-trenger-ny-drenering,drenering av tomt,0,1,0%,5
@@ -206,7 +217,7 @@ https://www.dindrenering.no/blog/tegn-pa-at-boligen-trenger-ny-drenering,hva er 
 https://www.dindrenering.no/blog/tegn-pa-at-boligen-trenger-ny-drenering,overflatevann drenering,0,1,0%,21
 https://www.dindrenering.no/blog/tegn-pa-at-boligen-trenger-ny-drenering,vanninntrenging,0,1,0%,16
 https://www.dindrenering.no/blog/tg2-tg3-drenering-tilstandsrapport,hva betyr tg2 og tg3 på visning?,0,2,0%,8
-https://www.dindrenering.no/blog/tg2-tg3-drenering-tilstandsrapport,tg2,0,26,0%,32.35
+https://www.dindrenering.no/blog/tg2-tg3-drenering-tilstandsrapport,tg2,0,29,0%,32.83
 https://www.dindrenering.no/blog/tg2-tg3-drenering-tilstandsrapport,tg2 betyr,0,1,0%,65
 https://www.dindrenering.no/blog/tg2-tg3-drenering-tilstandsrapport,tg2 og tg3,0,1,0%,16
 https://www.dindrenering.no/blog/vann-i-kjeller-ved-snosmelting,grunnvann i kjeller,0,2,0%,18
@@ -216,7 +227,7 @@ https://www.dindrenering.no/blog/vann-i-kjeller-ved-snosmelting,vanninntrengning
 https://www.dindrenering.no/drenering,drenere,0,6,0%,47.17
 https://www.dindrenering.no/drenering,drenere grunnmur,0,5,0%,80.4
 https://www.dindrenering.no/drenering,drenere hus,0,7,0%,53.14
-https://www.dindrenering.no/drenering,drenere pris,0,7,0%,55.57
+https://www.dindrenering.no/drenering,drenere pris,0,9,0%,53.67
 https://www.dindrenering.no/drenering,drenere rundt hus,0,2,0%,78
 https://www.dindrenering.no/drenering,drenere rundt huset pris,0,2,0%,55
 https://www.dindrenering.no/drenering,drenere rundt huset selv,0,3,0%,43.33
@@ -231,14 +242,15 @@ https://www.dindrenering.no/drenering,drenering av hus pris,0,2,0%,30.5
 https://www.dindrenering.no/drenering,drenering av overvann,0,9,0%,28.33
 https://www.dindrenering.no/drenering,drenering bamble,0,3,0%,16
 https://www.dindrenering.no/drenering,drenering gjøre selv,0,2,0%,70
-https://www.dindrenering.no/drenering,drenering grunnmur,0,38,0%,58.08
+https://www.dindrenering.no/drenering,drenering grunnmur,0,39,0%,58.87
 https://www.dindrenering.no/drenering,drenering hedmark,0,1,0%,7
 https://www.dindrenering.no/drenering,drenering hus,0,12,0%,73.25
+https://www.dindrenering.no/drenering,drenering hus oslo,0,1,0%,36
 https://www.dindrenering.no/drenering,drenering overvann,0,7,0%,8.86
 https://www.dindrenering.no/drenering,drenering pris,0,2,0%,6
 https://www.dindrenering.no/drenering,drenering pris pr meter,0,1,0%,80
 https://www.dindrenering.no/drenering,drenering rundt grunnmur,0,2,0%,39.5
-https://www.dindrenering.no/drenering,drenering rundt hus,0,11,0%,37.45
+https://www.dindrenering.no/drenering,drenering rundt hus,0,13,0%,45.38
 https://www.dindrenering.no/drenering,drenering rundt hus på fjell,0,1,0%,5
 https://www.dindrenering.no/drenering,dreneringsarbeid,0,2,0%,14
 https://www.dindrenering.no/drenering,drening,0,2,0%,53.5
@@ -251,14 +263,13 @@ https://www.dindrenering.no/drenering,hvordan legge drenering,0,2,0%,61.5
 https://www.dindrenering.no/drenering,legge drenering selv,0,3,0%,94.67
 https://www.dindrenering.no/drenering,overflatedrenering,0,1,0%,99
 https://www.dindrenering.no/drenering,pris drenering,0,2,0%,42.5
-https://www.dindrenering.no/drenering,pris på drenering av grunnmur,0,2,0%,74.5
+https://www.dindrenering.no/drenering,pris på drenering av grunnmur,0,4,0%,62.25
 https://www.dindrenering.no/drenering,vanninntrengning,0,2,0%,36
-https://www.dindrenering.no/drenering/%C3%85lesund,takrennerens pris ålesund,0,1,0%,86
-https://www.dindrenering.no/drenering/Bergen,drenering bergen,0,30,0%,39.5
-https://www.dindrenering.no/drenering/Bergen,drenering nordhordland,0,18,0%,50.33
+https://www.dindrenering.no/drenering/Bergen,drenering bergen,0,29,0%,39.45
+https://www.dindrenering.no/drenering/Bergen,drenering nordhordland,0,16,0%,49.75
 https://www.dindrenering.no/drenering/Bergen,grunnarbeid og drenering bergen,0,7,0%,50.14
 https://www.dindrenering.no/drenering/Bergen,"hvem kan hjelpe med drenering rundt huset mitt?. my location is vestland, norway, norway.",0,1,0%,12
-https://www.dindrenering.no/drenering/Drammen,drenering drammen,0,20,0%,21.7
+https://www.dindrenering.no/drenering/Drammen,drenering drammen,0,19,0%,20.74
 https://www.dindrenering.no/drenering/Drammen,graving drenering drammen,0,3,0%,39.67
 https://www.dindrenering.no/drenering/Fredrikstad,asbestsanering fredrikstad,0,2,0%,57.5
 https://www.dindrenering.no/drenering/Fredrikstad,brønnborer fredrikstad,0,3,0%,14.67
@@ -272,85 +283,86 @@ https://www.dindrenering.no/drenering/Fredrikstad,vannboring fredrikstad,0,6,0%,
 https://www.dindrenering.no/drenering/Gj%C3%B8vik,drenering larvik,0,1,0%,81
 https://www.dindrenering.no/drenering/Kristiansand,drenering finnmark,0,1,0%,20
 https://www.dindrenering.no/drenering/Kristiansand,drenering hus pris,0,4,0%,59
-https://www.dindrenering.no/drenering/Kristiansand,drenering kristiansand,0,25,0%,20.88
+https://www.dindrenering.no/drenering/Kristiansand,drenering kristiansand,0,23,0%,21.04
 https://www.dindrenering.no/drenering/Kristiansand,hva koster det å drenere et hus,0,1,0%,67
 https://www.dindrenering.no/drenering/Kristiansand,i kristiansand,0,1,0%,4
 https://www.dindrenering.no/drenering/Kristiansand,pris drenering hus,0,1,0%,63
-https://www.dindrenering.no/drenering/Oslo,drenering oslo,0,85,0%,52.27
-https://www.dindrenering.no/drenering/Sandnes,drenering i sandnes,0,10,0%,17.7
+https://www.dindrenering.no/drenering/Oslo,drenering oslo,0,83,0%,52.4
+https://www.dindrenering.no/drenering/Sandnes,drenering i sandnes,0,9,0%,18.11
 https://www.dindrenering.no/drenering/Sandnes,drenering sandnes,0,3,0%,23.33
 https://www.dindrenering.no/drenering/Stavanger,drenering stavanger,0,3,0%,26
 https://www.dindrenering.no/drenering/Troms%C3%B8,drenering finnmark,0,12,0%,39.17
-https://www.dindrenering.no/drenering/Troms%C3%B8,drenering tromsø,0,1,0%,24
-https://www.dindrenering.no/drenering/Trondheim,drenering trondheim,0,13,0%,29.08
+https://www.dindrenering.no/drenering/Trondheim,drenering trondheim,0,12,0%,28.67
 https://www.dindrenering.no/drenering/alesund,eiendomsvedlikehold ålesund,0,1,0%,54
 https://www.dindrenering.no/drenering/alesund,ekom autorisasjon ålesund,0,1,0%,40
 https://www.dindrenering.no/drenering/alesund,industribygg ålesund,0,1,0%,61
-https://www.dindrenering.no/drenering/alesund,oppussing ålesund,0,1,0%,68
+https://www.dindrenering.no/drenering/alesund,oppussing ålesund,0,3,0%,67.33
 https://www.dindrenering.no/drenering/alesund,overspenningsvern ålesund,0,1,0%,81
-https://www.dindrenering.no/drenering/alesund,rens av takrenner i ålesund,0,12,0%,65
+https://www.dindrenering.no/drenering/alesund,rens av takrenner i ålesund,0,13,0%,64.77
 https://www.dindrenering.no/drenering/alesund,takrenne rens ålesund,0,5,0%,75.4
-https://www.dindrenering.no/drenering/alesund,takrennerens pris ålesund,0,25,0%,50.28
+https://www.dindrenering.no/drenering/alesund,takrennerens pris ålesund,0,26,0%,49.85
 https://www.dindrenering.no/drenering/alesund,takrennerens ålesund,0,13,0%,60.54
 https://www.dindrenering.no/drenering/asker,drenering asker,0,4,0%,17
 https://www.dindrenering.no/drenering/baerum,drenere pris,0,2,0%,15.5
 https://www.dindrenering.no/drenering/baerum,drenering hus pris,0,1,0%,2
 https://www.dindrenering.no/drenering/baerum,drenering oslo,0,1,0%,8
 https://www.dindrenering.no/drenering/bergen,drenering bergen,0,5,0%,43.6
-https://www.dindrenering.no/drenering/bergen,drenering nordhordland,0,12,0%,78.33
-https://www.dindrenering.no/drenering/bergen,grunnarbeid og drenering bergen,0,18,0%,61.33
+https://www.dindrenering.no/drenering/bergen,drenering nordhordland,0,14,0%,80
+https://www.dindrenering.no/drenering/bergen,grunnarbeid og drenering bergen,0,20,0%,60.75
+https://www.dindrenering.no/drenering/bodo,oppussing bodø,0,1,0%,64
 https://www.dindrenering.no/drenering/drammen,drenering drammen,0,6,0%,34.83
 https://www.dindrenering.no/drenering/drammen,drenering hus pris,0,2,0%,6
 https://www.dindrenering.no/drenering/drammen,drening,0,3,0%,9.33
 https://www.dindrenering.no/drenering/drammen,graving drenering drammen,0,1,0%,60
 https://www.dindrenering.no/drenering/drammen,graving og drenering drammen og kongsberg,0,11,0%,58.64
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenere,0,3,0%,86.67
-https://www.dindrenering.no/drenering/drenering-rundt-hus,drenere grunnmur,0,35,0%,79.34
+https://www.dindrenering.no/drenering/drenering-rundt-hus,drenere grunnmur,0,39,0%,78.56
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenere hus,0,5,0%,79.6
-https://www.dindrenering.no/drenering/drenering-rundt-hus,drenere rundt hus,0,17,0%,66.35
+https://www.dindrenering.no/drenering/drenering-rundt-hus,drenere rundt hus,0,20,0%,60.95
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenere rundt hus stranda,0,1,0%,83
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenere rundt huset pris,0,1,0%,83
-https://www.dindrenering.no/drenering/drenering-rundt-hus,drenere rundt huset selv,0,17,0%,51.12
+https://www.dindrenering.no/drenering/drenering-rundt-hus,drenere rundt huset selv,0,19,0%,49.26
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenere selv,0,2,0%,72.5
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenerende fyllmasse,0,9,0%,56.89
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenerende masse,0,2,0%,51
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenerende masser,0,4,0%,53.5
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenerende materiale grunn,0,3,0%,54
-https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering,0,54,0%,93.09
+https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering,0,62,0%,93.27
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering av bolig,0,1,0%,73
-https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering av gammel grunnmur,0,22,0%,53.77
-https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering av grunnmur,0,18,0%,74.33
-https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering av hus,0,19,0%,74.63
+https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering av gammel grunnmur,0,25,0%,56.16
+https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering av grunnmur,0,20,0%,74.7
+https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering av hus,0,20,0%,74.4
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering av tomt,0,2,0%,95
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering bak støttemur,0,2,0%,42
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering duk,0,1,0%,47
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering finnmark,0,1,0%,97
-https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering gjøre selv,0,18,0%,56.11
-https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering grunnmur,0,20,0%,77.85
+https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering gjøre selv,0,20,0%,53.9
+https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering grunnmur,0,23,0%,77.3
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering kalkulator,0,2,0%,9
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering og etterisolering,0,1,0%,66
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering rundt garasje,0,1,0%,44
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering rundt grunnmur,0,4,0%,68.25
 https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering rundt hus på fjell,0,1,0%,46
+https://www.dindrenering.no/drenering/drenering-rundt-hus,drenering rundt hus sintef,0,1,0%,13
 https://www.dindrenering.no/drenering/drenering-rundt-hus,dreneringsmatter,0,13,0%,69
 https://www.dindrenering.no/drenering/drenering-rundt-hus,duk drenering,0,2,0%,47
-https://www.dindrenering.no/drenering/drenering-rundt-hus,fiberduk drenering,0,2,0%,63
+https://www.dindrenering.no/drenering/drenering-rundt-hus,fiberduk drenering,0,3,0%,65
 https://www.dindrenering.no/drenering/drenering-rundt-hus,fiberduk dreneringsgrøft,0,1,0%,49
 https://www.dindrenering.no/drenering/drenering-rundt-hus,grave drenering,0,1,0%,72
 https://www.dindrenering.no/drenering/drenering-rundt-hus,graving drenering,0,1,0%,29
 https://www.dindrenering.no/drenering/drenering-rundt-hus,grunnmur drenering,0,1,0%,62
 https://www.dindrenering.no/drenering/drenering-rundt-hus,husdrenering rundt hus,0,18,0%,57.22
 https://www.dindrenering.no/drenering/drenering-rundt-hus,hva er drenering,0,2,0%,90.5
-https://www.dindrenering.no/drenering/drenering-rundt-hus,hvordan drenere hus,0,22,0%,61.05
-https://www.dindrenering.no/drenering/drenering-rundt-hus,hvordan drenere rundt hus,0,17,0%,53.88
+https://www.dindrenering.no/drenering/drenering-rundt-hus,hvordan drenere hus,0,23,0%,60.7
+https://www.dindrenering.no/drenering/drenering-rundt-hus,hvordan drenere rundt hus,0,20,0%,51.5
 https://www.dindrenering.no/drenering/drenering-rundt-hus,hvordan legge drenering,0,1,0%,70
 https://www.dindrenering.no/drenering/drenering-rundt-hus,hvordan legge dreneringsrør,0,2,0%,38.5
 https://www.dindrenering.no/drenering/drenering-rundt-hus,kan du lage en illustrasjon,0,1,0%,2
-https://www.dindrenering.no/drenering/drenering-rundt-hus,legge drenering selv,0,18,0%,50.44
+https://www.dindrenering.no/drenering/drenering-rundt-hus,legge drenering selv,0,19,0%,50.37
 https://www.dindrenering.no/drenering/drenering-rundt-hus,rundt hus,0,2,0%,9.5
 https://www.dindrenering.no/drenering/drenerings-renne,dreinering,0,7,0%,24
-https://www.dindrenering.no/drenering/drenerings-renne,drenere vann,0,36,0%,71.47
-https://www.dindrenering.no/drenering/drenerings-renne,drenering,0,365,0%,68.48
+https://www.dindrenering.no/drenering/drenerings-renne,drenere vann,0,35,0%,71.34
+https://www.dindrenering.no/drenering/drenerings-renne,drenering,0,356,0%,68.26
 https://www.dindrenering.no/drenering/drenerings-renne,drenering av overvann,0,11,0%,77.36
 https://www.dindrenering.no/drenering/drenerings-renne,drenering overvann,0,1,0%,95
 https://www.dindrenering.no/drenering/drenerings-renne,drenering ski,0,3,0%,56
@@ -361,14 +373,13 @@ https://www.dindrenering.no/drenering/drenerings-renne,drennering,0,5,0%,3.8
 https://www.dindrenering.no/drenering/drenerings-renne,drensen,0,4,0%,34.75
 https://www.dindrenering.no/drenering/drenerings-renne,drensrenne garasje,0,1,0%,70
 https://www.dindrenering.no/drenering/drenerings-renne,hva er drenering,0,5,0%,78.6
-https://www.dindrenering.no/drenering/drenerings-renne,overflatedrenering,0,48,0%,11.65
+https://www.dindrenering.no/drenering/drenerings-renne,overflatedrenering,0,49,0%,11.67
 https://www.dindrenering.no/drenering/drenerings-renne,overflatevann drenering,0,17,0%,73.82
 https://www.dindrenering.no/drenering/drenerings-renne,slukrenne garasje,0,2,0%,36.5
 https://www.dindrenering.no/drenering/drenerings-renne,tett drenering,0,4,0%,61.25
 https://www.dindrenering.no/drenering/drenerings-renne,vann renner inn i garasjen,0,1,0%,46
 https://www.dindrenering.no/drenering/drenerings-renne,vanngjennomtrengning,0,1,0%,94
-https://www.dindrenering.no/drenering/drenerings-renne,vanninntrenging,0,1,0%,79
-https://www.dindrenering.no/drenering/drenerings-renne,vanninntrengning,0,8,0%,69
+https://www.dindrenering.no/drenering/drenerings-renne,vanninntrengning,0,6,0%,68.5
 https://www.dindrenering.no/drenering/drenerings-renne,vannrenne,0,1,0%,72
 https://www.dindrenering.no/drenering/drenerings-renne,veidrenering,0,10,0%,28.1
 https://www.dindrenering.no/drenering/fordeler,dren etter operasjon,0,2,0%,17
@@ -389,7 +400,7 @@ https://www.dindrenering.no/drenering/fordeler,dreneringsarbeid,0,1,0%,77
 https://www.dindrenering.no/drenering/fordeler,grave drenering for hånd,0,2,0%,65.5
 https://www.dindrenering.no/drenering/fordeler,hva er drenering,0,3,0%,82.67
 https://www.dindrenering.no/drenering/fredrikstad,drenering av hus pris,0,2,0%,66
-https://www.dindrenering.no/drenering/fredrikstad,drenering fredrikstad,0,3,0%,48
+https://www.dindrenering.no/drenering/fredrikstad,drenering fredrikstad,0,4,0%,41.25
 https://www.dindrenering.no/drenering/fredrikstad,drenering hus pris,0,1,0%,54
 https://www.dindrenering.no/drenering/fredrikstad,hva koster det å drenere et hus,0,1,0%,70
 https://www.dindrenering.no/drenering/fredrikstad,hva koster drenering,0,1,0%,45
@@ -409,37 +420,37 @@ https://www.dindrenering.no/drenering/hva-er-drenering,dreinering,0,4,0%,8.75
 https://www.dindrenering.no/drenering/hva-er-drenering,dren,0,1,0%,74
 https://www.dindrenering.no/drenering/hva-er-drenering,drenera,0,1,0%,8
 https://www.dindrenering.no/drenering/hva-er-drenering,drenere,0,6,0%,88.83
-https://www.dindrenering.no/drenering/hva-er-drenering,drenere grunnmur,0,66,0%,64.48
-https://www.dindrenering.no/drenering/hva-er-drenering,drenere hage,0,22,0%,76.27
+https://www.dindrenering.no/drenering/hva-er-drenering,drenere grunnmur,0,69,0%,65.26
+https://www.dindrenering.no/drenering/hva-er-drenering,drenere hage,0,24,0%,76.38
 https://www.dindrenering.no/drenering/hva-er-drenering,drenere hus,0,6,0%,53.67
-https://www.dindrenering.no/drenering/hva-er-drenering,drenere rundt hus,0,40,0%,50.35
-https://www.dindrenering.no/drenering/hva-er-drenering,drenere rundt huset selv,0,6,0%,67
+https://www.dindrenering.no/drenering/hva-er-drenering,drenere rundt hus,0,42,0%,50.95
+https://www.dindrenering.no/drenering/hva-er-drenering,drenere rundt huset selv,0,8,0%,68.63
 https://www.dindrenering.no/drenering/hva-er-drenering,drenere selv,0,5,0%,44.8
-https://www.dindrenering.no/drenering/hva-er-drenering,drenere vann,0,65,0%,69.91
+https://www.dindrenering.no/drenering/hva-er-drenering,drenere vann,0,65,0%,70
 https://www.dindrenering.no/drenering/hva-er-drenering,drenerende masse,0,8,0%,29.38
 https://www.dindrenering.no/drenering/hva-er-drenering,drenerende masser,0,8,0%,38
-https://www.dindrenering.no/drenering/hva-er-drenering,drenerende materiale grunn,0,46,0%,48.96
+https://www.dindrenering.no/drenering/hva-er-drenering,drenerende materiale grunn,0,47,0%,49.21
 https://www.dindrenering.no/drenering/hva-er-drenering,dreneri,0,2,0%,8
-https://www.dindrenering.no/drenering/hva-er-drenering,drenering,0,500,0%,70.9
+https://www.dindrenering.no/drenering/hva-er-drenering,drenering,0,507,0%,71.14
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering av bolig,0,1,0%,96
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering av enebolig,0,1,0%,67
-https://www.dindrenering.no/drenering/hva-er-drenering,drenering av gammel grunnmur,0,3,0%,80
-https://www.dindrenering.no/drenering/hva-er-drenering,drenering av grunnmur,0,32,0%,54.66
-https://www.dindrenering.no/drenering/hva-er-drenering,drenering av hus,0,40,0%,57.88
+https://www.dindrenering.no/drenering/hva-er-drenering,drenering av gammel grunnmur,0,4,0%,83.25
+https://www.dindrenering.no/drenering/hva-er-drenering,drenering av grunnmur,0,33,0%,55.67
+https://www.dindrenering.no/drenering/hva-er-drenering,drenering av hus,0,41,0%,58.32
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering av overvann,0,5,0%,96
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering av tomt,0,3,0%,69
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering definisjon,0,3,0%,27.67
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering finnmark,0,4,0%,73.25
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering gammelt hus,0,1,0%,75
-https://www.dindrenering.no/drenering/hva-er-drenering,drenering gjøre selv,0,29,0%,39.59
-https://www.dindrenering.no/drenering/hva-er-drenering,drenering grunnmur,0,42,0%,63.29
+https://www.dindrenering.no/drenering/hva-er-drenering,drenering gjøre selv,0,30,0%,40.97
+https://www.dindrenering.no/drenering/hva-er-drenering,drenering grunnmur,0,45,0%,64.58
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering hage,0,6,0%,71
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering hedmark,0,1,0%,70
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering hus,0,14,0%,58.36
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering kristiansand,0,1,0%,76
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering overvann,0,2,0%,97
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering rundt grunnmur,0,12,0%,52.33
-https://www.dindrenering.no/drenering/hva-er-drenering,drenering rundt hus,0,78,0%,55.68
+https://www.dindrenering.no/drenering/hva-er-drenering,drenering rundt hus,0,80,0%,56.35
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering ski,0,1,0%,82
 https://www.dindrenering.no/drenering/hva-er-drenering,drenering viken,0,1,0%,98
 https://www.dindrenering.no/drenering/hva-er-drenering,dreneringsarbeid,0,1,0%,71
@@ -452,37 +463,39 @@ https://www.dindrenering.no/drenering/hva-er-drenering,drensgrøft,0,2,0%,83.5
 https://www.dindrenering.no/drenering/hva-er-drenering,drenskum,0,6,0%,31.67
 https://www.dindrenering.no/drenering/hva-er-drenering,drensrør hull opp eller ned,0,2,0%,40.5
 https://www.dindrenering.no/drenering/hva-er-drenering,drenzen,0,3,0%,56
-https://www.dindrenering.no/drenering/hva-er-drenering,drænering,0,3,0%,7.67
+https://www.dindrenering.no/drenering/hva-er-drenering,drænering,0,2,0%,7.5
 https://www.dindrenering.no/drenering/hva-er-drenering,duk drenering,0,1,0%,12
 https://www.dindrenering.no/drenering/hva-er-drenering,durnering,0,18,0%,5.94
 https://www.dindrenering.no/drenering/hva-er-drenering,grunnmur drenering,0,1,0%,92
 https://www.dindrenering.no/drenering/hva-er-drenering,husdrenering rundt hus,0,8,0%,41
 https://www.dindrenering.no/drenering/hva-er-drenering,hva betyr drenering,0,1,0%,9
 https://www.dindrenering.no/drenering/hva-er-drenering,hva er drenering,0,26,0%,30.46
-https://www.dindrenering.no/drenering/hva-er-drenering,hvordan drenere hus,0,37,0%,36.43
-https://www.dindrenering.no/drenering/hva-er-drenering,hvordan drenere rundt hus,0,33,0%,40.18
+https://www.dindrenering.no/drenering/hva-er-drenering,hvilken vei skal drensrør ligge,0,1,0%,38
+https://www.dindrenering.no/drenering/hva-er-drenering,hvordan drenere hus,0,38,0%,37.24
+https://www.dindrenering.no/drenering/hva-er-drenering,hvordan drenere rundt hus,0,35,0%,41.91
 https://www.dindrenering.no/drenering/hva-er-drenering,hvordan fungerer drensrør,0,2,0%,50
 https://www.dindrenering.no/drenering/hva-er-drenering,hvordan legge drenering,0,2,0%,40.5
 https://www.dindrenering.no/drenering/hva-er-drenering,hvordan legge dreneringsrør,0,2,0%,51.5
 https://www.dindrenering.no/drenering/hva-er-drenering,lede bort vann fra takrenne,0,1,0%,48
-https://www.dindrenering.no/drenering/hva-er-drenering,lede vannet bort fra huset,0,29,0%,32.1
+https://www.dindrenering.no/drenering/hva-er-drenering,lede vannet bort fra huset,0,30,0%,33.57
 https://www.dindrenering.no/drenering/hva-er-drenering,legge drenering selv,0,28,0%,62.93
 https://www.dindrenering.no/drenering/hva-er-drenering,overflatevann drenering,0,19,0%,45
 https://www.dindrenering.no/drenering/hva-er-drenering,regnvannskassett,0,1,0%,69
 https://www.dindrenering.no/drenering/hva-er-drenering,tett drenering,0,3,0%,28.67
-https://www.dindrenering.no/drenering/hva-er-drenering,vanngjennomtrengning,0,2,0%,63
-https://www.dindrenering.no/drenering/hva-er-drenering,vanninntrenging,0,6,0%,23
-https://www.dindrenering.no/drenering/hva-er-drenering,vanninntrengning,0,8,0%,63.63
+https://www.dindrenering.no/drenering/hva-er-drenering,vanngjennomtrengning,0,1,0%,62
+https://www.dindrenering.no/drenering/hva-er-drenering,vanninntrenging,0,5,0%,22.4
+https://www.dindrenering.no/drenering/hva-er-drenering,vanninntrengning,0,7,0%,63.86
 https://www.dindrenering.no/drenering/hva-er-drenering,vannrenne,0,1,0%,67
 https://www.dindrenering.no/drenering/kalkulator,drenere,0,2,0%,10
 https://www.dindrenering.no/drenering/kalkulator,drenere hus pris,0,4,0%,43.25
-https://www.dindrenering.no/drenering/kalkulator,drenere pris,0,9,0%,45.78
+https://www.dindrenering.no/drenering/kalkulator,drenere pris,0,10,0%,46
 https://www.dindrenering.no/drenering/kalkulator,drenere rundt huset pris,0,3,0%,31.33
 https://www.dindrenering.no/drenering/kalkulator,drenering av enebolig,0,1,0%,82
 https://www.dindrenering.no/drenering/kalkulator,drenering av hus pris,0,3,0%,11.33
 https://www.dindrenering.no/drenering/kalkulator,drenering hus pris,0,7,0%,47.86
 https://www.dindrenering.no/drenering/kalkulator,drenering kostnad,0,3,0%,45.67
-https://www.dindrenering.no/drenering/kalkulator,drenering pris,0,13,0%,20.15
+https://www.dindrenering.no/drenering/kalkulator,drenering og isolering av grunnmur pris,0,1,0%,14
+https://www.dindrenering.no/drenering/kalkulator,drenering pris,0,14,0%,20.21
 https://www.dindrenering.no/drenering/kalkulator,drenering pris pr meter,0,3,0%,10
 https://www.dindrenering.no/drenering/kalkulator,drenering rundt hus pris,0,1,0%,59
 https://www.dindrenering.no/drenering/kalkulator,dreneringskum pris,0,3,0%,38.67
@@ -490,14 +503,14 @@ https://www.dindrenering.no/drenering/kalkulator,drening,0,3,0%,14
 https://www.dindrenering.no/drenering/kalkulator,drensen,0,4,0%,17.25
 https://www.dindrenering.no/drenering/kalkulator,hva koster drenering,0,13,0%,23.85
 https://www.dindrenering.no/drenering/kalkulator,hvor mye koster drenering,0,24,0%,27.25
-https://www.dindrenering.no/drenering/kalkulator,pris drenering,0,2,0%,63
+https://www.dindrenering.no/drenering/kalkulator,pris drenering,0,3,0%,51.33
 https://www.dindrenering.no/drenering/kalkulator,pris drenering av hus,0,1,0%,60
 https://www.dindrenering.no/drenering/kalkulator,pris drenering hus,0,4,0%,52.5
 https://www.dindrenering.no/drenering/kalkulator,pris på drenering,0,1,0%,23
-https://www.dindrenering.no/drenering/kalkulator,pris på drenering av grunnmur,0,20,0%,52.05
+https://www.dindrenering.no/drenering/kalkulator,pris på drenering av grunnmur,0,23,0%,53.26
 https://www.dindrenering.no/drenering/klimaendringer,dreinering,0,1,0%,20
 https://www.dindrenering.no/drenering/klimaendringer,drenering av overvann,0,2,0%,14
-https://www.dindrenering.no/drenering/klimaendringer,drenering finnmark,0,1,0%,41
+https://www.dindrenering.no/drenering/klimaendringer,drenering finnmark,0,2,0%,27
 https://www.dindrenering.no/drenering/klimaendringer,drenering overvann,0,5,0%,15
 https://www.dindrenering.no/drenering/klimaendringer,drenering ski,0,5,0%,26.6
 https://www.dindrenering.no/drenering/klimaendringer,drenering viken,0,2,0%,10.5
@@ -505,20 +518,20 @@ https://www.dindrenering.no/drenering/klimaendringer,dreneringssystem,0,1,0%,24
 https://www.dindrenering.no/drenering/kristiansand,drenere rundt huset pris,0,1,0%,66
 https://www.dindrenering.no/drenering/kristiansand,drenering av hus pris,0,1,0%,64
 https://www.dindrenering.no/drenering/kristiansand,drenering hus pris,0,1,0%,65
-https://www.dindrenering.no/drenering/kristiansand,drenering kristiansand,0,14,0%,22.29
+https://www.dindrenering.no/drenering/kristiansand,drenering kristiansand,0,16,0%,22.38
 https://www.dindrenering.no/drenering/kristiansand,hva koster drenering,0,3,0%,36.33
 https://www.dindrenering.no/drenering/kristiansand,pris drenering hus,0,1,0%,67
 https://www.dindrenering.no/drenering/kristiansand,pris på drenering rundt hus,0,1,0%,51
-https://www.dindrenering.no/drenering/kristiansand,utomhus kristiansand,0,6,0%,67.67
-https://www.dindrenering.no/drenering/larvik,drenering larvik,0,33,0%,21.45
+https://www.dindrenering.no/drenering/kristiansand,utomhus kristiansand,0,8,0%,66.38
+https://www.dindrenering.no/drenering/larvik,drenering larvik,0,35,0%,21.2
 https://www.dindrenering.no/drenering/lillehammer,drenering finnmark,0,2,0%,78
 https://www.dindrenering.no/drenering/lillehammer,drenering hedmark,0,1,0%,91
 https://www.dindrenering.no/drenering/lillehammer,drenering lillehammer,0,14,0%,14
 https://www.dindrenering.no/drenering/moss,drenering moss,0,2,0%,41.5
 https://www.dindrenering.no/drenering/oslo,drenere hus,0,1,0%,11
-https://www.dindrenering.no/drenering/oslo,drenere pris,0,2,0%,56
+https://www.dindrenering.no/drenering/oslo,drenere pris,0,3,0%,58.67
 https://www.dindrenering.no/drenering/oslo,drenere vann,0,1,0%,72
-https://www.dindrenering.no/drenering/oslo,drenering,0,23,0%,49.87
+https://www.dindrenering.no/drenering/oslo,drenering,0,26,0%,44.5
 https://www.dindrenering.no/drenering/oslo,drenering av bolig,0,1,0%,13
 https://www.dindrenering.no/drenering/oslo,drenering av enebolig,0,3,0%,43
 https://www.dindrenering.no/drenering/oslo,drenering av hus,0,2,0%,37.5
@@ -526,13 +539,13 @@ https://www.dindrenering.no/drenering/oslo,drenering av hus pris,0,1,0%,8
 https://www.dindrenering.no/drenering/oslo,drenering hus oslo,0,2,0%,47
 https://www.dindrenering.no/drenering/oslo,drenering hus pris,0,3,0%,16
 https://www.dindrenering.no/drenering/oslo,drenering kalkulator,0,1,0%,9
-https://www.dindrenering.no/drenering/oslo,drenering oslo,0,115,0%,56.84
+https://www.dindrenering.no/drenering/oslo,drenering oslo,0,120,0%,55.97
 https://www.dindrenering.no/drenering/oslo,drenering pris,0,1,0%,19
 https://www.dindrenering.no/drenering/oslo,dreneringsarbeid,0,5,0%,29.4
 https://www.dindrenering.no/drenering/oslo,hva koster drenering,0,1,0%,6
 https://www.dindrenering.no/drenering/oslo,veidrenering,0,4,0%,9
 https://www.dindrenering.no/drenering/pris,drenere hus pris,0,7,0%,53.86
-https://www.dindrenering.no/drenering/pris,drenere pris,0,84,0%,39.9
+https://www.dindrenering.no/drenering/pris,drenere pris,0,85,0%,39.42
 https://www.dindrenering.no/drenering/pris,drenere rundt huset pris,0,18,0%,43.44
 https://www.dindrenering.no/drenering/pris,drenering,0,17,0%,12.06
 https://www.dindrenering.no/drenering/pris,drenering av enebolig,0,3,0%,19
@@ -541,7 +554,7 @@ https://www.dindrenering.no/drenering/pris,drenering hus pris,0,23,0%,42.61
 https://www.dindrenering.no/drenering/pris,drenering kalkulator,0,17,0%,35.59
 https://www.dindrenering.no/drenering/pris,drenering kostnad,0,9,0%,45.22
 https://www.dindrenering.no/drenering/pris,drenering og isolering av grunnmur pris,0,8,0%,25.88
-https://www.dindrenering.no/drenering/pris,drenering pris,0,53,0%,35.17
+https://www.dindrenering.no/drenering/pris,drenering pris,0,54,0%,34.93
 https://www.dindrenering.no/drenering/pris,drenering pris erfaring,0,7,0%,28
 https://www.dindrenering.no/drenering/pris,drenering pris pr meter,0,11,0%,27.55
 https://www.dindrenering.no/drenering/pris,drenering rundt hus pris,0,16,0%,37.94
@@ -553,14 +566,14 @@ https://www.dindrenering.no/drenering/pris,hva koster drenering rundt hus,0,2,0%
 https://www.dindrenering.no/drenering/pris,hva koster drenering rundt huset,0,3,0%,44.33
 https://www.dindrenering.no/drenering/pris,hvor mye koster det å drenere rundt huset,0,4,0%,42
 https://www.dindrenering.no/drenering/pris,hvor mye koster drenering,0,13,0%,46.46
-https://www.dindrenering.no/drenering/pris,pris drenering,0,23,0%,26.91
+https://www.dindrenering.no/drenering/pris,pris drenering,0,25,0%,26.84
 https://www.dindrenering.no/drenering/pris,pris drenering av hus,0,1,0%,46
 https://www.dindrenering.no/drenering/pris,pris drenering hus,0,10,0%,44.3
-https://www.dindrenering.no/drenering/pris,pris drenering og etterisolering,0,14,0%,26.57
+https://www.dindrenering.no/drenering/pris,pris drenering og etterisolering,0,15,0%,26.67
 https://www.dindrenering.no/drenering/pris,pris på drenering,0,6,0%,18.33
 https://www.dindrenering.no/drenering/pris,pris på drenering av grunnmur,0,80,0%,42.6
 https://www.dindrenering.no/drenering/pris,pris på drenering rundt hus,0,1,0%,36
-https://www.dindrenering.no/drenering/pris,sanering pris,0,4,0%,14.25
+https://www.dindrenering.no/drenering/pris,sanering pris,0,5,0%,15.4
 https://www.dindrenering.no/drenering/pris,utvendig,0,1,0%,16
 https://www.dindrenering.no/drenering/sandefjord,drenering i sandnes,0,2,0%,55.5
 https://www.dindrenering.no/drenering/sandefjord,drenering kristiansand,0,2,0%,75.5
@@ -579,29 +592,30 @@ https://www.dindrenering.no/drenering/trondheim,drenere rundt huset pris,0,2,0%,
 https://www.dindrenering.no/drenering/trondheim,drenering trondheim,0,20,0%,27.9
 https://www.dindrenering.no/drenering/typer-drenering,dreinering,0,1,0%,9
 https://www.dindrenering.no/drenering/typer-drenering,drenere,0,1,0%,73
-https://www.dindrenering.no/drenering/typer-drenering,drenere grunnmur,0,29,0%,60.45
-https://www.dindrenering.no/drenering/typer-drenering,drenere hage,0,12,0%,57.92
+https://www.dindrenering.no/drenering/typer-drenering,drenere grunnmur,0,34,0%,60.82
+https://www.dindrenering.no/drenering/typer-drenering,drenere hage,0,15,0%,56.73
 https://www.dindrenering.no/drenering/typer-drenering,drenere hus,0,4,0%,69
 https://www.dindrenering.no/drenering/typer-drenering,drenere selv,0,1,0%,82
-https://www.dindrenering.no/drenering/typer-drenering,drenere vann,0,59,0%,56.14
-https://www.dindrenering.no/drenering/typer-drenering,drenerende materiale grunn,0,14,0%,77.43
-https://www.dindrenering.no/drenering/typer-drenering,drenering,0,514,0%,55.5
-https://www.dindrenering.no/drenering/typer-drenering,drenering av grunnmur,0,17,0%,69.71
+https://www.dindrenering.no/drenering/typer-drenering,drenere vann,0,59,0%,56.31
+https://www.dindrenering.no/drenering/typer-drenering,drenerende materiale grunn,0,15,0%,77.27
+https://www.dindrenering.no/drenering/typer-drenering,drenering,0,515,0%,55.88
+https://www.dindrenering.no/drenering/typer-drenering,drenering av grunnmur,0,20,0%,72.75
 https://www.dindrenering.no/drenering/typer-drenering,drenering av overvann,0,8,0%,85.13
 https://www.dindrenering.no/drenering/typer-drenering,drenering av tomt,0,5,0%,48
 https://www.dindrenering.no/drenering/typer-drenering,drenering definisjon,0,1,0%,54
 https://www.dindrenering.no/drenering/typer-drenering,drenering finnmark,0,1,0%,83
 https://www.dindrenering.no/drenering/typer-drenering,drenering gjøre selv,0,14,0%,75.07
-https://www.dindrenering.no/drenering/typer-drenering,drenering grunnmur,0,16,0%,55.44
+https://www.dindrenering.no/drenering/typer-drenering,drenering grunnmur,0,18,0%,56.06
 https://www.dindrenering.no/drenering/typer-drenering,drenering hus,0,2,0%,63.5
 https://www.dindrenering.no/drenering/typer-drenering,drenering overvann,0,8,0%,90.25
 https://www.dindrenering.no/drenering/typer-drenering,drenering system,0,2,0%,12
 https://www.dindrenering.no/drenering/typer-drenering,dreneringsarbeid,0,1,0%,35
 https://www.dindrenering.no/drenering/typer-drenering,dreneringsbrønn,0,1,0%,77
+https://www.dindrenering.no/drenering/typer-drenering,dreneringsgrøft,0,1,0%,68
 https://www.dindrenering.no/drenering/typer-drenering,dreneringsrør,0,1,0%,4
 https://www.dindrenering.no/drenering/typer-drenering,dreneringssystem,0,6,0%,57.83
 https://www.dindrenering.no/drenering/typer-drenering,drening,0,1,0%,76
-https://www.dindrenering.no/drenering/typer-drenering,drennering,0,7,0%,9.14
+https://www.dindrenering.no/drenering/typer-drenering,drennering,0,6,0%,9
 https://www.dindrenering.no/drenering/typer-drenering,drensen,0,2,0%,14.5
 https://www.dindrenering.no/drenering/typer-drenering,drensgrøft,0,7,0%,4.86
 https://www.dindrenering.no/drenering/typer-drenering,drenskum,0,1,0%,33
@@ -610,27 +624,27 @@ https://www.dindrenering.no/drenering/typer-drenering,drænende armeringssystem,
 https://www.dindrenering.no/drenering/typer-drenering,fransk drenering,0,6,0%,5.83
 https://www.dindrenering.no/drenering/typer-drenering,grunnmur drenering,0,2,0%,58
 https://www.dindrenering.no/drenering/typer-drenering,hva er drenering,0,19,0%,59.05
-https://www.dindrenering.no/drenering/typer-drenering,hvordan drenere hus,0,15,0%,58.33
+https://www.dindrenering.no/drenering/typer-drenering,hvordan drenere hus,0,16,0%,56.38
 https://www.dindrenering.no/drenering/typer-drenering,hvordan drenere rundt hus,0,2,0%,78.5
 https://www.dindrenering.no/drenering/typer-drenering,hvordan legge drenering,0,1,0%,83
-https://www.dindrenering.no/drenering/typer-drenering,lede vannet bort fra huset,0,14,0%,62.93
+https://www.dindrenering.no/drenering/typer-drenering,lede vannet bort fra huset,0,15,0%,63.07
 https://www.dindrenering.no/drenering/typer-drenering,legge drenering selv,0,4,0%,90.75
-https://www.dindrenering.no/drenering/typer-drenering,overflatedrenering,0,61,0%,16.54
+https://www.dindrenering.no/drenering/typer-drenering,overflatedrenering,0,59,0%,16.73
 https://www.dindrenering.no/drenering/typer-drenering,overflatevann drenering,0,12,0%,78.67
-https://www.dindrenering.no/drenering/typer-drenering,overvannsbrønn,0,1,0%,32
+https://www.dindrenering.no/drenering/typer-drenering,overvannsbrønn,0,3,0%,56.67
 https://www.dindrenering.no/drenering/typer-drenering,pumpekum drenering,0,1,0%,31
 https://www.dindrenering.no/drenering/vanninntrenging,drenere vann,0,12,0%,60.83
 https://www.dindrenering.no/drenering/vanninntrenging,drenering,0,6,0%,26.67
 https://www.dindrenering.no/drenering/vanninntrenging,drening,0,1,0%,10
 https://www.dindrenering.no/drenering/vanninntrenging,fuktinntrengning,0,1,0%,10
-https://www.dindrenering.no/drenering/vanninntrenging,grunnvann i kjeller,0,3,0%,49
+https://www.dindrenering.no/drenering/vanninntrenging,grunnvann i kjeller,0,4,0%,46
 https://www.dindrenering.no/drenering/vanninntrenging,hva er drenering,0,2,0%,5.5
 https://www.dindrenering.no/drenering/vanninntrenging,sedimentering i vannrør,0,2,0%,71.5
-https://www.dindrenering.no/drenering/vanninntrenging,vann i kjeller,0,7,0%,47.29
+https://www.dindrenering.no/drenering/vanninntrenging,vann i kjeller,0,8,0%,45.63
 https://www.dindrenering.no/drenering/vanninntrenging,vann i kjelleren etter kraftig regn,0,19,0%,26.42
 https://www.dindrenering.no/drenering/vanninntrenging,vanngjennomtrengning,0,1,0%,1
-https://www.dindrenering.no/drenering/vanninntrenging,vanninntrengning,0,75,0%,7.08
-https://www.dindrenering.no/drenering/vanninntrenging,vanninntrengning i kjeller,0,11,0%,17.27
+https://www.dindrenering.no/drenering/vanninntrenging,vanninntrengning,0,77,0%,7.17
+https://www.dindrenering.no/drenering/vanninntrenging,vanninntrengning i kjeller,0,12,0%,18.08
 https://www.dindrenering.no/drenering/vanninntrenging,vannrenne,0,1,0%,94
 https://www.dindrenering.no/hvordan-funker-det,drenering,0,9,0%,51
 https://www.dindrenering.no/hvordan-funker-det,drenering definisjon,0,2,0%,88
@@ -639,18 +653,18 @@ https://www.dindrenering.no/hvordan-funker-det,drensen,0,2,0%,19.5
 https://www.dindrenering.no/hvordan-funker-det,durnering,0,3,0%,7.67
 https://www.dindrenering.no/om-oss,hva er drenering,0,1,0%,18
 https://www.dindrenering.no/om-oss/kontakt,dreinering,0,6,0%,8
-https://www.dindrenering.no/om-oss/kontakt,drenering bamble,0,4,0%,72.75
+https://www.dindrenering.no/om-oss/kontakt,drenering bamble,0,3,0%,74
 https://www.dindrenering.no/om-oss/kontakt,drenering follo,0,3,0%,39.33
 https://www.dindrenering.no/om-oss/kontakt,drenering fredrikstad,0,1,0%,44
 https://www.dindrenering.no/om-oss/kontakt,drenering gausdal,0,5,0%,27
-https://www.dindrenering.no/om-oss/kontakt,drenering kristiansand,0,3,0%,64.67
-https://www.dindrenering.no/om-oss/kontakt,drenering larvik,0,8,0%,35.38
+https://www.dindrenering.no/om-oss/kontakt,drenering kristiansand,0,1,0%,80
+https://www.dindrenering.no/om-oss/kontakt,drenering larvik,0,6,0%,37.33
 https://www.dindrenering.no/om-oss/kontakt,drenering lillehammer,0,3,0%,32.33
 https://www.dindrenering.no/om-oss/kontakt,drenering lillestrøm,0,3,0%,43.67
 https://www.dindrenering.no/om-oss/kontakt,drenering nittedal,0,2,0%,47.5
 https://www.dindrenering.no/om-oss/kontakt,drenering sandnes,0,1,0%,48
 https://www.dindrenering.no/om-oss/kontakt,drenering sarpsborg,0,4,0%,30.5
-https://www.dindrenering.no/om-oss/kontakt,drenering trondheim,0,3,0%,71.33
+https://www.dindrenering.no/om-oss/kontakt,drenering trondheim,0,2,0%,69.5
 https://www.dindrenering.no/om-oss/kontakt,drenering tønsberg,0,9,0%,25.56
 https://www.dindrenering.no/om-oss/kontakt,drenering viken,0,3,0%,59.33
 https://www.dindrenering.no/om-oss/kontakt,drenering ørsta,0,3,0%,60
@@ -676,7 +690,7 @@ https://www.dindrenering.no/tilbud,drenering kristiansand,0,1,0%,83
 https://www.dindrenering.no/tilbud,drenering stranda,0,2,0%,66.5
 https://www.dindrenering.no/tilbud,drenering tønsberg,0,3,0%,71.67
 https://www.dindrenering.no/tjenester,drenere hus,0,4,0%,13
-https://www.dindrenering.no/tjenester,drenering,0,51,0%,11.43
+https://www.dindrenering.no/tjenester,drenering,0,58,0%,11.4
 https://www.dindrenering.no/tjenester,drenering av hus,0,3,0%,27.67
 https://www.dindrenering.no/tjenester,drenering av hus pris,0,1,0%,27
 https://www.dindrenering.no/tjenester,drenering av overvann,0,12,0%,18.83
@@ -690,32 +704,33 @@ https://www.dindrenering.no/tjenester,hva er drenering,0,1,0%,8
 https://www.dindrenering.no/tjenester/boligdrenering,drenere grunnmur,0,1,0%,73
 https://www.dindrenering.no/tjenester/boligdrenering,drenere hus,0,1,0%,65
 https://www.dindrenering.no/tjenester/boligdrenering,drenere hus pris,0,1,0%,41
-https://www.dindrenering.no/tjenester/boligdrenering,drenere pris,0,6,0%,58.33
+https://www.dindrenering.no/tjenester/boligdrenering,drenere pris,0,7,0%,61.71
 https://www.dindrenering.no/tjenester/boligdrenering,drenere rundt hus,0,3,0%,52.67
 https://www.dindrenering.no/tjenester/boligdrenering,drenere rundt hus stranda,0,4,0%,30.5
 https://www.dindrenering.no/tjenester/boligdrenering,drenere rundt huset pris,0,8,0%,41.25
-https://www.dindrenering.no/tjenester/boligdrenering,drenere rundt huset selv,0,2,0%,54.5
+https://www.dindrenering.no/tjenester/boligdrenering,drenere rundt huset selv,0,3,0%,54.67
 https://www.dindrenering.no/tjenester/boligdrenering,drenerende fyllmasse,0,1,0%,59
 https://www.dindrenering.no/tjenester/boligdrenering,drenering,0,9,0%,65.33
 https://www.dindrenering.no/tjenester/boligdrenering,drenering av bolig,0,1,0%,30
 https://www.dindrenering.no/tjenester/boligdrenering,drenering av enebolig,0,7,0%,23
-https://www.dindrenering.no/tjenester/boligdrenering,drenering av gammel grunnmur,0,2,0%,56
+https://www.dindrenering.no/tjenester/boligdrenering,drenering av gammel grunnmur,0,3,0%,59.33
 https://www.dindrenering.no/tjenester/boligdrenering,drenering av hus,0,42,0%,37.52
 https://www.dindrenering.no/tjenester/boligdrenering,drenering av hus pris,0,2,0%,48
 https://www.dindrenering.no/tjenester/boligdrenering,drenering av tomt,0,1,0%,71
 https://www.dindrenering.no/tjenester/boligdrenering,drenering follo,0,1,0%,73
 https://www.dindrenering.no/tjenester/boligdrenering,drenering gjøre selv,0,1,0%,75
-https://www.dindrenering.no/tjenester/boligdrenering,drenering grunnmur,0,4,0%,63.5
+https://www.dindrenering.no/tjenester/boligdrenering,drenering grunnmur,0,5,0%,63.4
 https://www.dindrenering.no/tjenester/boligdrenering,drenering hedmark,0,1,0%,60
 https://www.dindrenering.no/tjenester/boligdrenering,drenering hus,0,14,0%,29.5
 https://www.dindrenering.no/tjenester/boligdrenering,drenering hus pris,0,2,0%,39.5
 https://www.dindrenering.no/tjenester/boligdrenering,drenering kalkulator,0,5,0%,40.4
 https://www.dindrenering.no/tjenester/boligdrenering,drenering kostnad,0,3,0%,33
 https://www.dindrenering.no/tjenester/boligdrenering,drenering kristiansand,0,1,0%,82
+https://www.dindrenering.no/tjenester/boligdrenering,drenering og graving,0,1,0%,86
 https://www.dindrenering.no/tjenester/boligdrenering,drenering plate på mark,0,1,0%,32
 https://www.dindrenering.no/tjenester/boligdrenering,drenering pris,0,5,0%,42.6
 https://www.dindrenering.no/tjenester/boligdrenering,drenering pris pr meter,0,3,0%,49
-https://www.dindrenering.no/tjenester/boligdrenering,drenering rundt hus,0,2,0%,74.5
+https://www.dindrenering.no/tjenester/boligdrenering,drenering rundt hus,0,4,0%,74.75
 https://www.dindrenering.no/tjenester/boligdrenering,drenering rundt hus pris,0,3,0%,49.67
 https://www.dindrenering.no/tjenester/boligdrenering,drenerings duk,0,1,0%,17
 https://www.dindrenering.no/tjenester/boligdrenering,graving og drenering,0,4,0%,63.25
@@ -725,24 +740,27 @@ https://www.dindrenering.no/tjenester/boligdrenering,hva koster det å drenere e
 https://www.dindrenering.no/tjenester/boligdrenering,hvor mye koster drenering,0,3,0%,35.67
 https://www.dindrenering.no/tjenester/boligdrenering,hvordan drenere hus,0,2,0%,60
 https://www.dindrenering.no/tjenester/boligdrenering,hvordan drenere rundt hus,0,5,0%,55
-https://www.dindrenering.no/tjenester/boligdrenering,lede vannet bort fra huset,0,1,0%,78
+https://www.dindrenering.no/tjenester/boligdrenering,lede vannet bort fra huset,0,2,0%,80.5
 https://www.dindrenering.no/tjenester/boligdrenering,legge drenering selv,0,1,0%,46
 https://www.dindrenering.no/tjenester/boligdrenering,pris drenering,0,2,0%,41
 https://www.dindrenering.no/tjenester/boligdrenering,pris drenering av hus,0,1,0%,36
 https://www.dindrenering.no/tjenester/boligdrenering,pris drenering hus,0,3,0%,38.33
 https://www.dindrenering.no/tjenester/boligdrenering,pris på drenering av grunnmur,0,4,0%,42
+https://www.dindrenering.no/tjenester/boligdrenering,pukk til drenering,0,1,0%,17
 https://www.dindrenering.no/tjenester/boligdrenering,sprenging nær hus,0,3,0%,78.33
 https://www.dindrenering.no/tjenester/drensror-installasjon,drenering,0,1,0%,58
 https://www.dindrenering.no/tjenester/drensror-installasjon,drensrør hull opp eller ned,0,2,0%,59
 https://www.dindrenering.no/tjenester/drensror-installasjon,drensrør legging,0,3,0%,7
 https://www.dindrenering.no/tjenester/drensror-installasjon,drensrør tett,0,2,0%,89
-https://www.dindrenering.no/tjenester/drensror-installasjon,hvordan legge drensrør,0,1,0%,18
+https://www.dindrenering.no/tjenester/drensror-installasjon,hvilken vei skal drensrør ligge,0,1,0%,27
+https://www.dindrenering.no/tjenester/drensror-installasjon,hvordan legge drensrør,0,2,0%,20
 https://www.dindrenering.no/tjenester/drensror-installasjon,landbruksrør installasjon,0,3,0%,20
 https://www.dindrenering.no/tjenester/drensror-installasjon,legging av dreneringsrør,0,1,0%,3
 https://www.dindrenering.no/tjenester/drensror-installasjon,legging av drensrør,0,7,0%,9.43
 https://www.dindrenering.no/tjenester/drensror-installasjon,spyling av drensrør,0,7,0%,11.29
 https://www.dindrenering.no/tjenester/drensror-installasjon,spyling av rør,0,1,0%,39
 https://www.dindrenering.no/tjenester/drensror-installasjon,spyling av vannrør,0,1,0%,95
+https://www.dindrenering.no/tjenester/industriell-drenering,bygging av næringsbygg,0,1,0%,41
 https://www.dindrenering.no/tjenester/industriell-drenering,dreietrykksondering akershus,0,1,0%,54
 https://www.dindrenering.no/tjenester/industriell-drenering,drenering av overvann,0,9,0%,5.33
 https://www.dindrenering.no/tjenester/industriell-drenering,drenering overvann,0,2,0%,7
@@ -754,28 +772,28 @@ https://www.dindrenering.no/tjenester/industriell-drenering,overflatevann drener
 https://www.dindrenering.no/tjenester/industriell-drenering,sprengningstjenester,0,1,0%,86
 https://www.dindrenering.no/tjenester/industriell-drenering,teknisk drift næringsbygg,0,2,0%,45.5
 https://www.dindrenering.no/tjenester/industriell-drenering,totalsondering akershus,0,1,0%,52
-https://www.dindrenering.no/tjenester/industriell-drenering,ultrahøytrykk,0,1,0%,51
 https://www.dindrenering.no/tjenester/industriell-drenering,vannbehandling eiendom og industri,0,1,0%,80
 https://www.dindrenering.no/tjenester/industriell-drenering,vanning borettslag,0,1,0%,53
 https://www.dindrenering.no/tjenester/industriell-drenering,ventilasjon næringsbygg,0,7,0%,20.14
 https://www.dindrenering.no/tjenester/overvannshandtering,bruk av regnvann,0,1,0%,77
-https://www.dindrenering.no/tjenester/overvannshandtering,drenere vann,0,14,0%,78.07
-https://www.dindrenering.no/tjenester/overvannshandtering,drenering av overvann,0,16,0%,48.94
+https://www.dindrenering.no/tjenester/overvannshandtering,drenere vann,0,15,0%,75.13
+https://www.dindrenering.no/tjenester/overvannshandtering,drenering av overvann,0,17,0%,46.82
 https://www.dindrenering.no/tjenester/overvannshandtering,drenering overvann,0,13,0%,59
 https://www.dindrenering.no/tjenester/overvannshandtering,drensvann,0,1,0%,1
-https://www.dindrenering.no/tjenester/overvannshandtering,hva gjør man når vann trenger inn i vegg eller tak?,0,9,0%,60.89
+https://www.dindrenering.no/tjenester/overvannshandtering,hva gjør man når vann trenger inn i vegg eller tak?,0,10,0%,61.1
 https://www.dindrenering.no/tjenester/overvannshandtering,håndtering overvann,0,1,0%,66
-https://www.dindrenering.no/tjenester/overvannshandtering,lede vannet bort fra huset,0,15,0%,54.67
-https://www.dindrenering.no/tjenester/overvannshandtering,lokal overvannshåndtering,0,4,0%,86.5
+https://www.dindrenering.no/tjenester/overvannshandtering,lede vannet bort fra huset,0,17,0%,54.06
+https://www.dindrenering.no/tjenester/overvannshandtering,lokal overvannshåndtering,0,5,0%,80.4
+https://www.dindrenering.no/tjenester/overvannshandtering,overflateavrenning,0,2,0%,64
 https://www.dindrenering.no/tjenester/overvannshandtering,overflatevann drenering,0,10,0%,58.3
 https://www.dindrenering.no/tjenester/overvannshandtering,overvann dimensjonering,0,2,0%,80.5
 https://www.dindrenering.no/tjenester/overvannshandtering,overvann fra nabo,0,3,0%,16.67
-https://www.dindrenering.no/tjenester/overvannshandtering,overvannsanlegg,0,10,0%,90.9
-https://www.dindrenering.no/tjenester/overvannshandtering,overvannshåndtering,0,58,0%,64.67
-https://www.dindrenering.no/tjenester/overvannshandtering,overvannshåndtering enebolig,0,4,0%,65.25
+https://www.dindrenering.no/tjenester/overvannshandtering,overvannsanlegg,0,9,0%,91.44
+https://www.dindrenering.no/tjenester/overvannshandtering,overvannshåndtering,0,57,0%,64.72
+https://www.dindrenering.no/tjenester/overvannshandtering,overvannshåndtering enebolig,0,5,0%,55
 https://www.dindrenering.no/tjenester/overvannshandtering,overvannshåndtering i urbane områder,0,6,0%,60.67
 https://www.dindrenering.no/tjenester/overvannshandtering,overvannshåndtering østfold,0,27,0%,58.52
 https://www.dindrenering.no/tjenester/overvannshandtering,overvannsløsning,0,3,0%,52
 https://www.dindrenering.no/tjenester/overvannshandtering,regnvannshåndtering,0,2,0%,96
 https://www.dindrenering.no/tjenester/overvannshandtering,rensing av overvann,0,3,0%,87
-https://www.dindrenering.no/tjenester/overvannshandtering,tomt for varmtvann,0,2,0%,59.5
+https://www.dindrenering.no/tjenester/overvannshandtering,tomt for varmtvann,0,3,0%,52.33
