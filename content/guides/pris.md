@@ -2,10 +2,10 @@
 title: "Drenering pris: hva koster det å drenere rundt huset?"
 metaTitle: "Drenering pris: hva koster det? Prisdrivere og tilbud"
 navTitle: "Pris på drenering"
-description: "Hva koster drenering rundt hus? Se hva som styrer prisen, hvordan du regner ut meter grunnmur, og hva et tilbud på drenering bør inneholde."
+description: "Pris på drenering av grunnmur: hva som styrer prisen, tillegg som ofte kommer på regningen, hvordan du regner meter og hva et tilbud bør inneholde."
 summary: "Prisen på drenering rundt hus avhenger i hovedsak av hvor mange meter grunnmur som skal graves ut, hvor dypt, hvilke grunnforhold du har og hvor lett maskinene kommer til. Derfor finnes det ingen riktig fastpris: det eneste som gir et pålitelig tall er skriftlige tilbud fra flere firma etter befaring."
 date: "2025-03-01"
-updated: "2026-11-12"
+updated: "2026-12-17"
 readingTime: 7
 order: 2
 image: "/illustrations/hus-omkrets.svg"
@@ -15,6 +15,8 @@ faq:
     a: "Det finnes ingen fast pris. Prisen følger i hovedsak antall meter grunnmur, hvor dypt det må graves, grunnforhold, adkomst for maskiner og hva som skal kjøres bort. To like hus kan få svært ulike tilbud. Be om skriftlige tilbud fra flere firma etter en befaring."
   - q: "Hva betyr pris per meter ved drenering?"
     a: "Det er prisen per løpemeter grunnmur som graves ut og dreneres. Hva meterprisen inkluderer varierer mellom firma (masser, isolasjon, bortkjøring, tilbakefylling), så to meterpriser kan ikke sammenlignes uten at innholdet er likt."
+  - q: "Hva kan komme som tillegg på prisen?"
+    a: "Vanlige tilleggsposter er bortkjøring og nye masser, riggkostnader for maskin, fjell eller uventede ledninger, skader på grunnmuren som oppdages underveis, overvannsløsning og istandsetting av hagen. Be om skriftlig svar på hver post, og om hvordan uforutsette forhold prises."
   - q: "Er det billigere å gjøre drenering selv?"
     a: "Du sparer arbeidstimer, men tar selv risikoen for feil fall, feil masser eller skade på grunnmur og ledninger. Dyp graving langs en grunnmur er også en sikkerhetsrisiko. Mange velger å grave selv og la en fagperson vurdere resten, men det bør avtales på forhånd."
   - q: "Dekker forsikringen drenering?"
@@ -33,14 +35,14 @@ Hva som normalt er med i jobben, står under [boligdrenering](/tjenester/boligdr
 
 ## Hva sier kildene om pris per meter?
 
-Vi har ikke egne prisdata ennå, og vi gjetter ikke. Det vi kan vise til er åpne kilder, med forbehold:
+Vi gjetter ikke på priser. Det vi kan vise til er åpne kilder, med forbehold:
 
 - **Huseierne** (oppdatert 6. november 2025): «Priser for drenering varierer mellom 4000 og 9000 kroner per løpemeter.» Artikkelen sier ikke om beløpet er med eller uten mva., eller hva som er inkludert.
 - **Forum:** På byggebolig.no finnes mange tråder der privatpersoner oppgir meterpriser. Tallene vi fant i en av de mest leste trådene er 15 år gamle (2010–2011), så vi gjengir dem ikke som pris. De viser først og fremst hvor mye tallene sprikker og at mange spør om hva som er med.
 
 Les derfor tallene som en ramme, ikke som et overslag for din bolig. Vil du regne ut meterne og se spennet i kroner, finnes en enkel [drenering kalkulator](/drenering/kalkulator). Se også [hvor lenge drenering varer](#hvor-lenge-varer-en-drenering) før du vurderer om jobben haster.
 
-## Hva påvirker prisen på drenering?
+## Hva påvirker prisen på drenering av grunnmur?
 
 Ni forhold går igjen når firma forklarer hvorfor tilbudene sprikker. Noen kan du selv beregne, andre ser firmaet først ved befaring.
 
@@ -55,6 +57,21 @@ Ni forhold går igjen når firma forklarer hvorfor tilbudene sprikker. Noen kan 
 | Gammel drenering og tilstand på muren | Gammelt drensrør skal fjernes. Fukt- eller sprekkskader på grunnmuren som oppdages underveis kan gi tilleggsarbeid. |
 | Overvann og tilknytning | Hvor vannet skal ledes, om det er kommunal ledning, kum eller [pumpekum](/blog/pumpekum), kan endre omfanget betydelig. |
 | Tid på året og ledig kapasitet | Gravesesongen er travel. Firma som har ledig kapasitet kan være mer fleksible, men frost og tele kan også gjøre arbeid dyrere om vinteren. |
+
+## Tillegg og ekstrakostnader du bør spørre om
+
+Mange av overraskelsene i en dreneringsjobb ligger i det tilbudet ikke nevner. Gå gjennom listen under sammen med firmaet og få skriftlig svar på om hver post er med i prisen, kommer som tillegg, eller ikke er aktuell hos deg. Ingen av postene har en fast pris. Hva de koster, avhenger av din tomt og av firmaet.
+
+- **Transport og mottak av masser.** Bortkjøring av gamle masser og levering av nye er ofte egne poster. Avstand og mengde avgjør.
+- **Riggkostnader for maskin.** Frakt av gravemaskin til og fra tomten, og eventuelt mindre maskin der adkomsten er trang.
+- **Fjell, store steiner og uventede ledninger.** Prises ofte etter medgått tid, og er en vanlig kilde til tillegg. Be om at tilbudet sier hvordan det regnes.
+- **Skade på grunnmuren som oppdages underveis.** Sprekker, fukt og gammel tetting kan gi arbeid som ikke kunne ses før muren ble gravd fri.
+- **Overvann og tilknytning.** Ny kum, pumpekum eller omlegging av nedløp er sjelden med uten at det står.
+- **Bytte av sluk, kummer og rør nær huset** som viser seg å være i dårlig stand når grøften er åpen.
+- **Istandsetting av hage.** Plen, beplantning, heller, terrasse og innkjørsel som må fjernes og legges tilbake, regnes ofte ikke med automatisk.
+- **Prisen uten eller med mva.** Samme jobb kan se ut som to ulike beløp. Sammenlign alltid likt.
+
+Et tilbud der slike poster er avklart på forhånd, er lettere å sammenligne enn det laveste tallet på en side.
 
 ## Drenering pris per meter: hvorfor tallene ikke kan sammenlignes
 

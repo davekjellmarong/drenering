@@ -77,6 +77,6 @@ Dette er produsentens monteringsråd for ett produkt. Be firmaet vise hvilken mo
 - Hvordan toppen avsluttes og om muren isoleres over terreng.
 - At drenering med og uten isolasjon er prissatt hver for seg.
 
-Slik ser du tillegget og kan sammenligne tilbud. Hvordan du vurderer firmaene, står i [hvordan velge dreneringsfirma](/blog/hvordan-velge-riktig-dreneringsfirma), og hva en dreneringsjobb typisk omfatter, i [boligdrenering](/tjenester/boligdrenering). Prisdriverne finner du i [prisguiden](/drenering/pris).
+Slik ser du tillegget og kan sammenligne tilbud. Hvordan du vurderer firmaene, står i [hvordan velge dreneringsfirma](/blog/hvordan-velge-riktig-dreneringsfirma), og hva en dreneringsjobb typisk omfatter, i [boligdrenering](/tjenester/boligdrenering). Prisdriverne og [tilleggene du bør spørre om](/drenering/pris#tillegg-og-ekstrakostnader-du-bor-sporre-om) finner du i [prisguiden](/drenering/pris).
 
 Ønsker du å få vurdert både drenering og isolasjon, kan du [be om tilbud](/tilbud) og skrive i meldingen at du vil ha begge deler priset hver for seg.

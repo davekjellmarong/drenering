@@ -98,6 +98,6 @@ Ingen av disse beviser noe alene, men flere sammen bør få deg til å vente med
 
 ## Sammenlign tilbudene likt
 
-Legg tilbudene ved siden av hverandre og gå gjennom dem med samme liste: antall meter, dybde, masser, isolasjon og plate, bortkjøring, utslipp, overflate, pris og prisform, fremdrift, garanti. Det billigste tilbudet er sjelden det laveste når omfanget er likt. Mer om dette står i [drenering pris](/drenering/pris), og i [tjenesten boligdrenering](/tjenester/boligdrenering) finner du en oversikt over hva et typisk oppdrag omfatter.
+Legg tilbudene ved siden av hverandre og gå gjennom dem med samme liste: antall meter, dybde, masser, isolasjon og plate, bortkjøring, utslipp, overflate, pris og prisform, fremdrift, garanti. Det billigste tilbudet er sjelden det laveste når omfanget er likt. Hvilke poster som ofte kommer som tillegg, står under [tillegg og ekstrakostnader på drenering](/drenering/pris#tillegg-og-ekstrakostnader-du-bor-sporre-om), og mer om prisen i [drenering pris](/drenering/pris), og i [tjenesten boligdrenering](/tjenester/boligdrenering) finner du en oversikt over hva et typisk oppdrag omfatter.
 
 Når du er klar, kan du [be om tilbud](/tilbud) gjennom skjemaet vårt. Forespørselen sendes videre til dreneringsfirma, og du velger selv hvem du går videre med og sjekker dem som beskrevet over.

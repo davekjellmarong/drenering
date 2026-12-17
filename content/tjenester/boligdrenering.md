@@ -67,7 +67,7 @@ Er du usikker på tilstanden, kan en kamerainspeksjon av drensrørene vise noe f
 
 ## Hva koster boligdrenering?
 
-Huseierne skriver: «Priser for drenering varierer mellom 4000 og 9000 kroner per løpemeter», og at prisen avhenger av hvor du bor, forholdene rundt bygningen og husets utforming. De sier ikke om det er med eller uten mva., eller hva som er med. Tallet er derfor en grov ramme, ikke et overslag for din bolig. Gravedybde, grunnforhold, adkomst, bortkjøring av masser og isolasjon avgjør mye, og det er forklart i guiden om [pris på drenering](/drenering/pris). Vil du regne ut hvor mange meter huset har, kan du bruke [kalkulatoren](/drenering/kalkulator).
+Huseierne skriver: «Priser for drenering varierer mellom 4000 og 9000 kroner per løpemeter», og at prisen avhenger av hvor du bor, forholdene rundt bygningen og husets utforming. De sier ikke om det er med eller uten mva., eller hva som er med. Tallet er derfor en grov ramme, ikke et overslag for din bolig. Gravedybde, grunnforhold, adkomst, bortkjøring av masser og isolasjon avgjør mye, og det er forklart i guiden om [pris på drenering](/drenering/pris), som også har en liste over [tillegg og ekstrakostnader du bør spørre om](/drenering/pris#tillegg-og-ekstrakostnader-du-bor-sporre-om). Vil du regne ut hvor mange meter huset har, kan du bruke [kalkulatoren](/drenering/kalkulator).
 
 Vi oppgir ingen priser for enkelte byer eller kommuner. Det eneste som gir deg et tall du kan stole på, er skriftlige tilbud på din bolig.
 
