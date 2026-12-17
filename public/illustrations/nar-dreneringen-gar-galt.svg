@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600">
+  <rect width="1200" height="600" fill="#eff6ff"/>
+  <rect y="400" width="1200" height="200" fill="#a16207" opacity="0.35"/>
+  <rect y="400" width="1200" height="16" fill="#65a30d" opacity="0.7"/>
+  <path d="M170 230l170-120 170 120v170H170z" fill="#fff" stroke="#1e3a8a" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M150 240l190-135 190 135" fill="none" stroke="#1e3a8a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="300" y="300" width="70" height="100" rx="6" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="5"/>
+  <rect x="200" y="260" width="70" height="60" rx="6" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="5"/>
+  <rect x="410" y="260" width="70" height="60" rx="6" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="5"/>
+  <rect x="170" y="400" width="340" height="90" fill="#d6d3d1" stroke="#1e3a8a" stroke-width="5"/>
+  <path d="M430 400l-14 30 16 22-12 30" fill="none" stroke="#1e3a8a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M470 430q14 22 0 36q-14-14 0-36z" fill="#2563eb"/>
+  <path d="M500 455q10 16 0 26q-10-10 0-26z" fill="#60a5fa"/>
+  <path d="M560 400v110q0 14 14 14h150q14 0 14-14V400" fill="#78350f" opacity="0.35"/>
+  <rect x="575" y="470" width="150" height="22" rx="11" fill="#1e3a8a"/>
+  <g transform="translate(760 220)">
+    <circle cx="60" cy="40" r="34" fill="#fde68a" stroke="#1e3a8a" stroke-width="5"/>
+    <circle cx="48" cy="36" r="4" fill="#1e3a8a"/><circle cx="72" cy="36" r="4" fill="#1e3a8a"/>
+    <path d="M48 54q12 6 24 0" stroke="#1e3a8a" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M20 180V110q0-30 40-30t40 30v70" fill="#2563eb" stroke="#1e3a8a" stroke-width="5"/>
+    <rect x="-40" y="100" width="70" height="50" rx="8" fill="#1e3a8a"/>
+    <circle cx="-5" cy="125" r="15" fill="#bfdbfe" stroke="#fff" stroke-width="4"/>
+    <path d="M30 120l-30 0" stroke="#1e3a8a" stroke-width="10" stroke-linecap="round"/>
+    <path d="M20 180l-10 80M100 180l10 80" stroke="#1e3a8a" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(5 1010 300)">
+    <rect x="930" y="170" width="170" height="220" rx="12" fill="#fff" stroke="#1e3a8a" stroke-width="5"/>
+    <rect x="955" y="200" width="90" height="12" rx="6" fill="#1e3a8a"/>
+    <g fill="#bfdbfe"><rect x="955" y="235" width="120" height="10" rx="5"/><rect x="955" y="260" width="105" height="10" rx="5"/><rect x="955" y="285" width="115" height="10" rx="5"/><rect x="955" y="310" width="80" height="10" rx="5"/></g>
+    <path d="M985 350l15 15 30-35" stroke="#2563eb" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#60a5fa" opacity="0.8">
+    <path d="M620 90q10 16 0 26q-10-10 0-26z"/><path d="M700 60q10 16 0 26q-10-10 0-26z"/><path d="M560 140q10 16 0 26q-10-10 0-26z"/>
+  </g>
+</svg>

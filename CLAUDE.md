@@ -121,7 +121,7 @@ whole site its credibility.
 - Custom events go through `track()` in `src/utils/track.ts` (never names,
   phone, email or address). Current events: `quote_form_viewed`,
   `quote_step_completed`, `quote_submitted`, `quote_submit_failed`,
-  `quote_quickstart_submitted`, `calculator_used`, plus `quote_cta_clicked` and
+  `quote_quickstart_submitted`, `calculator_used`, `offer_compare_used`, plus `quote_cta_clicked` and
   `faq_opened` from the site-wide listener in `src/components/site/Analytics.tsx`.
   A new link to `/tilbud` is tracked automatically; give prominent ones a
   `data-cta="<location>"` attribute so they can be told apart.

@@ -51,7 +51,11 @@ export default async function DreneringHub() {
           <Link href="/drenering/kalkulator" className="font-medium text-brand-700 underline underline-offset-2">
             drenering kalkulator
           </Link>
-          .
+          . Har du fått tilbud som spriker? Bruk{" "}
+          <Link href="/drenering/sammenlign-tilbud" className="font-medium text-brand-700 underline underline-offset-2">
+            sammenlign tilbud på drenering
+          </Link>{" "}
+          for å se hva som mangler i hvert av dem.
         </p>
 
         {posts.length > 0 && (

@@ -39,22 +39,27 @@ export default function ThankYouPage() {
       </div>
 
       <div className="mx-auto mt-8 max-w-2xl rounded-2xl bg-ink-900 p-6 text-white sm:p-8">
-        <h2 className="text-lg font-semibold">Mens du venter</h2>
+        <h2 className="text-lg font-semibold">Les dette før tilbudene kommer</h2>
         <p className="mt-2 text-slate-300">
-          Se hva et godt tilbud bør inneholde, så er det lettere å sammenligne
-          når tilbudene kommer.
+          Tilbud på drenering kan sprike mye, ofte fordi de ikke dekker den
+          samme jobben. Bruk sjekklisten vår når tilbudene kommer, så ser du hva som mangler i hvert av
+          dem og hva du bør spørre om før du velger.
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
-          <Link href="/drenering/pris" className="rounded-lg bg-white px-4 py-2 font-semibold text-ink-900">
-            Prisguide og sjekkliste
+          <Link href="/drenering/sammenlign-tilbud" data-cta="thanks-compare"
+            className="rounded-lg bg-white px-4 py-2 font-semibold text-ink-900">
+            Sammenlign tilbudene
           </Link>
-          <Link
-            href="/drenering/drenering-rundt-hus"
-            className="rounded-lg border border-slate-500 px-4 py-2 font-semibold text-white"
-          >
-            Slik gjøres jobben
+          <Link href="/blog/nar-dreneringen-gar-galt" data-cta="thanks-problems"
+            className="rounded-lg border border-slate-500 px-4 py-2 font-semibold text-white">
+            Hvis noe går galt
           </Link>
         </div>
+        <p className="mt-4 text-sm text-slate-400">
+          Vil du vite mer om hva jobben bør koste og hvordan den gjøres? Se{" "}
+          <Link href="/drenering/pris" className="underline">drenering pris</Link> og{" "}
+          <Link href="/drenering/drenering-rundt-hus" className="underline">drenering rundt hus</Link>.
+        </p>
       </div>
     </div>
   );

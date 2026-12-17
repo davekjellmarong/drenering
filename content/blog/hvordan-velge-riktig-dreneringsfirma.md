@@ -5,7 +5,7 @@ navTitle: "Velge dreneringsfirma"
 description: "Slik velger du dreneringsfirma: hva du sjekker på forhånd, spørsmål til befaringen, hva kontrakten bør si og hva håndverkertjenesteloven gir deg."
 summary: "Be om befaring og skriftlig tilbud fra minst to eller tre firma, og sammenlign dem punkt for punkt. Sjekk firmaet i Enhetsregisteret, få avtalen skriftlig med omfang, pris og hva som gjelder ved tillegg, og husk at håndverkertjenesteloven gir deg vern mot store prisoverskridelser og rett til å reklamere i inntil fem år på arbeid på fast eiendom."
 date: "2025-02-28"
-updated: "2026-11-18"
+updated: "2026-12-17"
 readingTime: 8
 image: "/illustrations/hvordan-velge-riktig-dreneringsfirma.svg"
 imageAlt: "En husinnehaver med en sjekkliste og forstørrelsesglass ved siden av et hus med en åpen drensgrøft, og en kontrakt med en penn ligger på en stabel."
@@ -43,7 +43,7 @@ Håndverkertjenesteloven gjelder når du som privatperson bestiller arbeid av et
 - **Du kan be om spesifisert faktura**, og firmaet kan ikke legge på bestillings-, ordre- eller ekspedisjonsgebyr (§ 36).
 - **Mangler gir deg rettigheter**: holde tilbake betaling (§ 23), kreve retting (§ 24), prisavslag (§ 25) og i verste fall heving (§ 26), pluss erstatning for tap (§ 28).
 
-Husk at du selv har en plikt: Si fra om feil innen rimelig tid etter at du oppdaget dem. Ved arbeid på fast eiendom er lengste frist fem år (§ 22), med mindre firmaet har gitt lengre garanti. Uten skriftlig dokumentasjon av hva som er avtalt, blir det ord mot ord.
+Husk at du selv har en plikt: Si fra om feil innen rimelig tid etter at du oppdaget dem. Ved arbeid på fast eiendom er lengste frist fem år (§ 22), med mindre firmaet har gitt lengre garanti. Uten skriftlig dokumentasjon av hva som er avtalt, blir det ord mot ord. Hvordan du reklamerer, hva du kan kreve og hvor du klager hvis firmaet sier nei, står i [feil på dreneringen: slik klager du](/blog/nar-dreneringen-gar-galt).
 
 Dette er en forenklet oversikt, ikke juridisk rådgivning. Er det en tvist om store beløp, finn lovteksten på Lovdata (lenke under kildene) og få hjelp fra en jurist eller Forbrukerrådet.
 
@@ -98,6 +98,6 @@ Ingen av disse beviser noe alene, men flere sammen bør få deg til å vente med
 
 ## Sammenlign tilbudene likt
 
-Legg tilbudene ved siden av hverandre og gå gjennom dem med samme liste: antall meter, dybde, masser, isolasjon og plate, bortkjøring, utslipp, overflate, pris og prisform, fremdrift, garanti. Det billigste tilbudet er sjelden det laveste når omfanget er likt. Hvilke poster som ofte kommer som tillegg, står under [tillegg og ekstrakostnader på drenering](/drenering/pris#tillegg-og-ekstrakostnader-du-bor-sporre-om), og mer om prisen i [drenering pris](/drenering/pris), og i [tjenesten boligdrenering](/tjenester/boligdrenering) finner du en oversikt over hva et typisk oppdrag omfatter.
+Legg tilbudene ved siden av hverandre og gå gjennom dem med samme liste: antall meter, dybde, masser, isolasjon og plate, bortkjøring, utslipp, overflate, pris og prisform, fremdrift, garanti. Det billigste tilbudet er sjelden det laveste når omfanget er likt. Med verktøyet [sammenlign tilbud på drenering](/drenering/sammenlign-tilbud) krysser du av punktene for hvert tilbud og får en ferdig liste med spørsmål til hvert firma. Hvilke poster som ofte kommer som tillegg, står under [tillegg og ekstrakostnader på drenering](/drenering/pris#tillegg-og-ekstrakostnader-du-bor-sporre-om), og mer om prisen i [drenering pris](/drenering/pris), og i [tjenesten boligdrenering](/tjenester/boligdrenering) finner du en oversikt over hva et typisk oppdrag omfatter.
 
 Når du er klar, kan du [be om tilbud](/tilbud) gjennom skjemaet vårt. Forespørselen sendes videre til dreneringsfirma, og du velger selv hvem du går videre med og sjekker dem som beskrevet over.
