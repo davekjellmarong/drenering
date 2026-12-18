@@ -91,8 +91,8 @@ Check the search results for each before writing, keep one intent per page, and 
 - [x] (done 2026-12-10) Article: takrenner, nedløp og overvann (connection to drainage, simple fixes first).
 - [x] (done 2026-12-11) Article: pumpekum og pumpesump.
 - [ ] City data: Sarpsborg, Ålesund, Sandefjord.
-- [ ] Article: spyling og inspeksjon av drensrør (kamera-inspeksjon, when it's worth it).
-- [ ] `/tjenester/drensror-installasjon`: expand.
+- [x] (done 2026-12-18, folded into `/tjenester/drensror-installasjon` instead of a separate article) Article: spyling og inspeksjon av drensrør (kamera-inspeksjon, when it's worth it).
+- [x] (done 2026-12-18) `/tjenester/drensror-installasjon`: expand.
 - [ ] Article: drenering med egeninnsats (what's realistic to do yourself, what isn't).
 - [ ] Article: søknadsplikt for drenering (only what dibk.no / the municipality states).
 - [ ] Linkable asset: data story from SSB, e.g. detached houses by building year per county vs typical drainage lifetime. Every number from statbank, with table IDs cited.
@@ -108,6 +108,8 @@ Check the search results for each before writing, keep one intent per page, and 
 - [ ] Price index from partner quote data (STRATEGY.md section 6).
 
 ## Done
+
+- 2026-12-18: Data check first: 62 sitemap URLs checked, all indexed with own canonical (homepage differs only by trailing slash); export ends 2026-12-15; no CHANGES.md follow-up due before 2026-12-21; no broken pages found. No avløp page (last 2026-12-12; next from 2026-12-19). Expanded `/tjenester/drensror-installasjon` (3 → 7 min; "spyling av drensrør" 64 impr at pos 9.7, "legging av drensrør" 3–9) with when-to-flush table, what the camera shows and doesn't, questions before booking, legging spec (Huseierne: 1:200, 5–10 cm 4–16 mm bed, 10 cm cover, fiberduk, drenskum), 5 FAQs, new SVG `drensror-spyling.svg`. Information gain: decision order "see first, flush second, replace only if the camera says so" with questions that make a firm commit; says plainly that kroner figures are one vendor's price list. Sources opened: Huseierne (06.11.2025), Spylevakta (vendor). Not verified: TEK17/SINTEF text on fall and pipe height (sources disagree), so only Huseierne's figures used. Inbound links from snosmelting and etterisolering articles. Next: avløp "Pålegg om oppgradering" (from 2026-12-19).
 
 - 2026-12-17: Helping homeowners after the request (owner idea: offers spread from 200k to 600k and homeowners can't tell why). New tool `/drenering/sammenlign-tilbud` (client component `SammenlignTilbud`: up to 3 offers, 26 checklist points in three groups, Ja/Nei/Uklart per offer, kr per meter, warning notes for no written contract, prepayment, unwritten extras, unclear price type, a copyable question list per firm, print, saved only in localStorage, event `offer_compare_used`). New article `/blog/nar-dreneringen-gar-galt` (reklamasjon steps, § 22 deadlines, remedies table §§ 23–28, § 32 15 % cap, § 36 invoice, Forbrukertilsynet mediation 269 kr and Forbrukerklageutvalget 1 345 kr in 2026, ~15–17 months). Sources opened this run: Lovdata håndverkertjenesteloven, Forbrukerrådet (misfornøyd med håndverkeren, bruk av håndverker), Forbrukertilsynet (tvisteløsning, Forbrukerklageutvalget, betaling). Not verified: Byggtvistnemnda (site unreachable), so it isn't mentioned. Thank-you page now says "Les dette før tilbudene kommer" with both links; linked from the /drenering hub and hvordan-velge-riktig-dreneringsfirma. Email texts in `docs/homeowner-emails.md`. Two new SVGs. Info gain: no Norwegian drenering site offers a side-by-side offer checklist that produces questions per firm.
 

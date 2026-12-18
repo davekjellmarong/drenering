@@ -57,7 +57,7 @@ Rekkefølgen er viktig. Fra muren og utover er det vanlige oppsettet slik:
 3. [Grunnmursplate](/blog/grunnmursplate-knotteplast) (knasteplate) på utsiden av isolasjonen, hvis ikke isolasjonsplaten selv er laget med drensspor. Rockwool skriver at deres Drensplate ikke trenger egen grunnmursplate; det er en produktegenskap, ikke en regel for alle.
 4. Fiberduk og [drenerende masser](/blog/drenerende-masser) rundt drensrøret (se også [dreneringsmatte og drensplate](/blog/drenerende-masser) hvis tilbudet bruker plate).
 
-Selve drensrøret, fallet og materialene er beskrevet i [guiden til drenering rundt hus](/drenering/drenering-rundt-hus).
+Selve drensrøret, fallet og materialene er beskrevet i [guiden til drenering rundt hus](/drenering/drenering-rundt-hus). Er du usikker på om røret kan spyles eller må byttes, les om [spyling, kamerainspeksjon og utskifting av drensrør](/tjenester/drensror-installasjon).
 
 ## Det som oftest blir glemt
 

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img">
+  <rect width="1200" height="600" fill="#eff6ff"/>
+  <!-- ground cut-away -->
+  <rect y="230" width="1200" height="370" fill="#c9a27e"/>
+  <rect y="190" width="1200" height="50" fill="#7fae6b"/>
+  <!-- house wall + foundation -->
+  <rect x="80" y="40" width="220" height="150" fill="#bfdbfe"/>
+  <path d="M80 190 H300 V470 H80 Z" fill="#9ca3af"/>
+  <path d="M300 190 H330 V500 H300 Z" fill="#60a5fa"/>
+  <!-- gravel trench -->
+  <path d="M330 420 H1100 V540 H330 Z" fill="#ebe4d8" stroke="#2563eb" stroke-width="5" stroke-dasharray="14 9"/>
+  <g fill="#b6a58f">
+    <circle cx="380" cy="520" r="12"/><circle cx="520" cy="525" r="10"/><circle cx="700" cy="520" r="12"/><circle cx="900" cy="525" r="11"/><circle cx="1050" cy="515" r="10"/>
+    <circle cx="450" cy="440" r="9"/><circle cx="780" cy="438" r="10"/><circle cx="980" cy="442" r="9"/>
+  </g>
+  <!-- pipe sloping slightly down to the right -->
+  <path d="M340 455 L1100 478 L1100 520 L340 497 Z" fill="#1e3a8a"/>
+  <g fill="#60a5fa"><ellipse cx="460" cy="466" rx="12" ry="5"/><ellipse cx="620" cy="471" rx="12" ry="5"/><ellipse cx="780" cy="476" rx="12" ry="5"/><ellipse cx="940" cy="481" rx="12" ry="5"/></g>
+  <!-- clog -->
+  <ellipse cx="700" cy="487" rx="45" ry="20" fill="#7c5b3a"/>
+  <!-- inspection well -->
+  <rect x="560" y="190" width="70" height="290" fill="#eff6ff" stroke="#1e3a8a" stroke-width="6"/>
+  <rect x="548" y="176" width="94" height="22" rx="6" fill="#1e3a8a"/>
+  <!-- camera cable going down the well and into pipe -->
+  <path d="M595 120 V420 Q595 470 640 482 L690 487" fill="none" stroke="#2563eb" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="598" cy="110" r="22" fill="#60a5fa" stroke="#1e3a8a" stroke-width="5"/>
+  <circle cx="700" cy="487" r="0" fill="none"/>
+  <!-- camera head with face -->
+  <rect x="670" y="472" width="38" height="30" rx="10" fill="#2563eb" stroke="#1e3a8a" stroke-width="4"/>
+  <circle cx="689" cy="487" r="8" fill="#eff6ff"/><circle cx="691" cy="487" r="3" fill="#1e3a8a"/>
+  <!-- light cone -->
+  <path d="M708 487 L780 462 L780 512 Z" fill="#fef9c3" opacity="0.7"/>
+  <!-- water drops at wall -->
+  <g fill="#60a5fa"><path d="M345 330 q10 18 0 26 q-10 -8 0 -26z"/><path d="M360 380 q10 18 0 26 q-10 -8 0 -26z"/></g>
+</svg>

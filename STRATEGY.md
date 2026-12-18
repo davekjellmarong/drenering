@@ -107,7 +107,7 @@ Status: ✔ exists and is good, ◐ exists but needs work, ○ planned.
 | Process | drenering uten graving | /blog/drenering-uten-graving | ✓ rewritten 2026-11-24 |
 | Process | drenering egeninnsats | /blog/drenering-egeninnsats | ○ |
 | Process | hvor lang tid tar drenering | section in rundt-hus pillar | ○ |
-| Process | drensrør spyling / rørinspeksjon | /blog/spyling-og-inspeksjon-av-drensror | ○ |
+| Process | drensrør spyling / rørinspeksjon | /tjenester/drensror-installasjon | ✓ 2026-12-18 |
 | Process | pumpekum, pumpesump | /blog/pumpekum | ✓ 2026-12-11 |
 | Process | dreneringsrenne | /drenering/drenerings-renne | ◐ |
 | Problem | vann i kjeller, vanninntrenging | /drenering/vanninntrenging | ✓ (2026-11-10) |

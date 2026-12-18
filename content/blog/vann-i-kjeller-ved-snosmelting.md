@@ -48,7 +48,7 @@ Det er flere typiske årsaker, og de kan opptre sammen:
 | Frossen eller tett bakke | Vann på overflaten som renner mot huset | Snø og is inntil muren, fall på terrenget |
 | Frosset eller tett sluk | Vann i kjellertrapp eller garasjenedkjørsel som går inn | Sluk og sandfang ved trapp og nedkjørsel |
 | Nedløp som tømmer ved veggen | Vått akkurat der nedløpet står | Hvor nedløpsvannet havner |
-| Tett eller skadet drensrør | Vann langs muren, fulle drenskummer, fuktflekker som vokser | Kamerainspeksjon av drensrørene |
+| Tett eller skadet drensrør | Vann langs muren, fulle drenskummer, fuktflekker som vokser | [Kamerainspeksjon og spyling av drensrørene](/tjenester/drensror-installasjon) |
 
 ## Hva du gjør når vannet kommer nå
 
