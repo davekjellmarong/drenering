@@ -62,7 +62,8 @@ head terms.
    - Also edit 2 or more existing pages so they link to the new page, with
      descriptive anchor text (never "les mer" or "klikk her").
    - Orphan pages don't rank.
-7. **Quality over quantity.** One strong item per run. Use the length the
+7. **Quality over quantity.** One strong item per run, and one new article a
+   week (see the weekly rhythm in section 10). Use the length the
    intent needs (often 1 200–2 000 words for guides) and never pad.
 8. **Titles** ≤ 60 characters with the keyword at the front. Descriptions are
    ≤ 155 characters and contain a concrete promise. One H1 per page.
@@ -232,6 +233,20 @@ Never use paid links, link networks or link exchanges at scale.
 
 ## 10. Measurement and the daily run
 
+- **Weekly rhythm (owner, 2026-12-19).** One new article a week; the other
+  days improve what exists. Every run starts with the data fixes below, then:
+  - Monday: the week's one new article (drenering and avløp alternate weeks),
+    built on Wednesday's research note.
+  - Tuesday and Friday: improve one existing page with the biggest
+    opportunity in GSC/PostHog data, or a fact audit.
+  - Wednesday: research for next Monday's article in
+    `content/research/<slug>.md` (intent, what ranking pages miss, outline,
+    every fact with exact wording, URL and date).
+  - Thursday: a link-worthy asset (section 8) or a fact audit.
+  Runs use Opus and should take the time they need (20–40 minutes is normal;
+  the 2–3 minute runs before 2026-12-19 were too thin). Never prices or
+  intervals from a contractor's own page.
+
 - **GSC data, every weekday:** the owner's Mac fetches Search Console at about
   09:00 Oslo (`scripts/gsc.mjs`, local task "dindrenering-gsc-daily") into
   `content/data/gsc/YYYY-MM/`: last 90 days of Queries, Pages, PageQueries
@@ -314,7 +329,7 @@ Rules so the site stays a drenering site:
 - Same source and writing rules as everything else. Regulations come from
   Lovdata (forurensningsforskriften kapittel 12 and 13), Miljødirektoratet,
   Norsk Vann or the municipality; prices only from a source that states them.
-- Pace: at most one avløp page per week, alternating with drenering work,
+- Pace: avløp and drenering alternate as the one new article of the week,
   4–5 strong pages first. Then check the next GSC export: if drenering pages
   hold or improve, continue; if they drop, pause avløp and tell the owner.
 - Suggested first pages, one search intent each: minirenseanlegg (what it is,

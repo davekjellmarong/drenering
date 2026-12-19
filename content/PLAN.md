@@ -1,6 +1,8 @@
 # Content plan
 
-Work top to bottom, one item per daily run, done properly. When finished, tick
+Work top to bottom. New-page items go out one a week (Monday); the other
+weekdays improve existing pages, research the next article or build a
+linkable asset (STRATEGY.md section 10, weekly rhythm). When finished, tick
 the item, move it to "Done" with the date, a one-line summary and its
 information-gain element, and add genuinely new ideas to the right section.
 Read `STRATEGY.md` (priorities, keyword map) and `CLAUDE.md` (writing, facts and
@@ -26,6 +28,11 @@ large group.
 ### Next up (added 2026-12-02 from a first look at `content/data/gsc/2026-12/`)
 The next run is an optimisation run on this export (STRATEGY.md section 10); use these notes as a starting point, then reorder the backlog from the full data.
 - [x] (done 2026-12-12) Avløp section started (STRATEGY.md section 10b): first page `/avlop/minirenseanlegg`, route unparked to `app/avlop/[slug]`, hub indexable, footer link live. The "Avløp" job type is in the full quote form only, not the homepage/city quick start.
+
+### Seasonal: snowmelt (added 2026-12-19)
+- [ ] (Tuesday/Friday slot, 2027-01-04 to 2027-01-29) Refresh the snowmelt pages before February: `/blog/vann-i-kjeller-ved-snosmelting`, `/drenering/vanninntrenging`, `/blog/fukt-i-kjeller`, `/blog/takrenner-og-overvann`. Re-check every source, add what GSC shows people searching for, sharpen the "Kort svar", bump `updated`.
+- [ ] (Thursday slot, by 2027-01-22) Draft the snowmelt press pitch for the owner in `content/outreach/2027-snosmelting.md`: a short email to bolig journalists (klikk.no/Bolig, regional papers) built on a sourced checklist from the site, plus 5–10 suitable recipients' public desk addresses or contact pages (no private emails). The owner sends it (STRATEGY.md section 11, 5b).
+- [ ] (Thursday slot) Linkable asset: "Sjekkliste før du signerer med dreneringsfirma", a printable checklist page that reuses `/drenering/sammenlign-tilbud`'s 26 points and the pris guide's extras, sourced, worth linking to from forums and the press pitch.
 
 ### Avløp queue (one page a week at most, alternating with drenering work; STRATEGY.md 10b)
 Check the search results for each before writing, keep one intent per page, and link between them. Regulations from Lovdata/Miljødirektoratet/the municipality; no kroner unless a source states them and what they include. Note for all avløp pages: Lovdata's own text of forurensningsforskriften kapittel 12 could not be read verbatim on 2026-12-12 (only Miljødirektoratet's commentary), so open §§ 12-8, 12-9 and 12-13 on Lovdata before citing rensekrav or the serviceavtale rule as law.
