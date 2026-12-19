@@ -5,7 +5,7 @@ navTitle: "TG2 og TG3 drenering"
 description: "TG2 på drenering betyr ofte bare at den er gammel. Se hva tilstandsgradene betyr, hva Finansklagenemnda har sagt, og hva du gjør som kjøper eller selger."
 summary: "TG2 på drenering betyr «avvik som kan kreve tiltak». Ofte er det alderen som utløser den, ikke at noe er funnet galt. Det betyr at du bør regne med å bytte drenering før eller siden, og i flere saker i Finansklagenemnda har TG2 og høy alder talt mot kjøpere som senere krevde pengene tilbake."
 date: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-19"
 readingTime: 7
 image: "/illustrations/tg2-tg3-drenering-tilstandsrapport.svg"
 imageAlt: "Et eldre hus med kjeller og et skjult drensrør i grunnen. En skala fra grønt via gult til rødt ligger ved siden av, og en lupe holdes over rørlinjen."
@@ -65,13 +65,13 @@ Les teksten under dreneringen, ikke bare graden. Se etter hva som er oppgitt om 
 
 Regn med dreneringen i kjøpet hvis den er fra byggeåret og gammel. Kostnaden avhenger av meter grunnmur, dybde og adkomst, se [drenering pris](/drenering/pris). Som tall fra én enkelt sak: i FinKN 2025-335 lå et tilbud på utbedring av drenering rundt en tomannsbolig på 280 000 kr inkludert mva. Det er et eksempel og ikke et prisanslag for din bolig.
 
-Vurder å få en kamerainspeksjon av drensrøret (se [spyling og inspeksjon av drensrør](/tjenester/drensror-installasjon#spyling-og-inspeksjon)) før du bestemmer deg, og spør om det finnes dokumentasjon på tidligere arbeid.
+Vurder å få en kamerainspeksjon av drensrøret (se [spyling og inspeksjon av drensrør](/tjenester/drensror-installasjon#spyling-og-inspeksjon)) før du bestemmer deg, og spør om det finnes dokumentasjon på tidligere arbeid. Er du fortsatt usikker, kan en fagperson se på dreneringen før du gir bud; [her står det når det lønner seg](#nar-bor-du-fa-en-fagperson-til-a-se-pa-dreneringen), og du kan [be om en vurdering](/tilbud).
 
 ## Hva du gjør som selger
 
 Det du opplyser i rapporten og egenerklæringen avgjør hva kjøper kan forvente. Gi opplysninger om alder, utført arbeid og eventuell fukt, slik at kjøper har grunnlag for å vurdere risikoen. Opplysninger om fukt like før salget kan i seg selv være avgjørende i en tvist, som i 2026-203. Selger bør også dokumentere hvem som utførte tidligere arbeid. I 2026-152 var det den ufagmessige utførelsen av tidligere arbeid som ga kjøper medhold.
 
-Du trenger ikke skifte drenering bare fordi den har TG2. Men en vurdering fra en fagperson og eventuelt kamerainspeksjon kan gjøre rapporten tryggere å selge på. Hvilke tiltak som lønner seg, må vurderes for hver bolig.
+Du trenger ikke skifte drenering bare fordi den har TG2. Men en vurdering fra en fagperson og eventuelt kamerainspeksjon kan gjøre rapporten tryggere å selge på. Hvilke tiltak som lønner seg, må vurderes for hver bolig, og du kan [be firma i området om en vurdering](/tilbud) før du legger ut boligen.
 
 ## Når bør du få en fagperson til å se på dreneringen
 

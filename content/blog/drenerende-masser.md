@@ -70,6 +70,8 @@ Tallene som 11/16 og 16/22 er to grenser for størrelsen på steinene. Kildene b
 
 Det du bør sjekke i tilbudet er ikke at de bruker akkurat ett tall, men at massen er ren, grov og uten jord, og at firmaet kan si hva de bruker.
 
+Husk at massene bare er en del av prisen. Meter vegg, dybde, adkomst og fjell betyr mer for hva jobben koster, se [drenering pris](/drenering/pris). Hvor massene kommer inn i hele jobben, står steg for steg i [drenering rundt hus](/drenering/drenering-rundt-hus).
+
 ## Drenerende fyllmasse og materiale i grunnen rundt huset
 
 Søker du på «drenerende fyllmasse» eller «drenerende materiale i grunnen», er det samme spørsmål som over, bare formulert annerledes: hva skal ligge mot grunnmuren, og hva kan du fylle på med til slutt? Massene som ligger tettest på røret og muren er de drenerende. Lenger oppe og ut fra muren kan du ifølge Huseierne bruke stedlige masser hvis det er fiberduk i mellom. Uten duk bør også tilbakefyllingen være masser som drenerer og ikke er telefarlige, altså ikke holder på vann som kan fryse.

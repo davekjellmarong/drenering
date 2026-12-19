@@ -256,9 +256,13 @@ Never use paid links, link networks or link exchanges at scale.
   page again before its 14-day check unless something is broken.
 - **Visitor behaviour:** a local job writes a PostHog report every Monday to
   `content/data/posthog/YYYY-WW.md` (what's read, scroll depth, quote-form
-  drop-off, bot traffic, 3 content suggestions). Read the newest one when
-  choosing which existing page to improve, and weigh its suggestions alongside
-  PLAN.md; small samples are hints, not proof.
+  drop-off, quote-flow replays, bot traffic, 3 suggestions). The daily run
+  carries out its suggestions the same day (blog/guide links and CTAs, and
+  quote-flow or calculator fixes in TSX), before the PLAN.md item, and logs
+  each one, or why it declined, in `content/data/posthog/CHANGES.md` with
+  check dates. Small samples are hints, not proof, so prefer cheap,
+  reversible changes (owner, 2026-12-19: findings must be acted on, not just
+  reported).
 - **Refresh runs:** PLAN.md mixes in refresh and fact-audit runs. Old pages
   with unsourced claims hurt trust more than missing pages do.
 - **Leads:** if a run notices the quote form failing, put it at the top of
