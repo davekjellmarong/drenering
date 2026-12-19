@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { ArrowLeft, ArrowRight, Check } from "lucide-react";
@@ -14,6 +14,31 @@ import {
   TIMING,
   jobTypeById,
 } from "./options";
+import { FACTORS } from "@/src/components/site/DreneringKalkulator";
+
+// The calculator's "Hvor dypt går grunnmuren?" answer, as a BASEMENT option.
+const BASEMENT_FROM_CALCULATOR: Record<string, string> = {
+  kjeller: "Ja, full kjeller",
+  grunn: "Nei",
+  usikker: "Vet ikke",
+};
+
+// Turns the calculator answers in the URL into readable lines for the lead
+// email. Ground, access, insulation and outlet have no field of their own, so
+// they go in the description, where the visitor can see and change them.
+function calculatorNotes(params: URLSearchParams): string {
+  const lines: string[] = [];
+  const meter = Number(params.get("meter"));
+  if (Number.isFinite(meter) && meter > 0 && meter <= 500) {
+    lines.push(`Ca. ${Math.round(meter)} meter grunnmur`);
+  }
+  for (const factor of FACTORS) {
+    if (factor.id === "dybde") continue; // goes in the basement field
+    const option = factor.options.find((o) => o.v === params.get(factor.id));
+    if (option) lines.push(`${factor.label.replace(/\?$/, "")}: ${option.t}`);
+  }
+  return lines.length ? `Fra priskalkulatoren:\n${lines.join("\n")}` : "";
+}
 
 // Job first, contact details last: contractors need to know what the job is,
 // and visitors are more willing to share their number once they've described
@@ -117,12 +142,20 @@ export function QuoteWizard() {
     email: "",
   });
 
-  // Carry over answers from the quick start on the home and city pages.
+  // Carry over answers from the quick start on the home and city pages and
+  // from the price calculator. When the job is already chosen, open on step 2
+  // so the visitor doesn't land on a question they have answered.
+  const started = useRef(false);
   useEffect(() => {
     const job = jobTypeById(params.get("jobb"));
+    const notes = calculatorNotes(params);
+    const basement = BASEMENT_FROM_CALCULATOR[params.get("dybde") ?? ""];
+    const skipJobStep = Boolean(job) && !started.current;
     track("quote_form_viewed", {
       prefilled_job: job?.id,
       prefilled_postcode: Boolean(params.get("postnr")),
+      from_calculator: Boolean(notes || basement),
+      start_step: skipJobStep ? 2 : 1,
       city: params.get("by") ?? undefined,
     });
     setAnswers((prev) => ({
@@ -130,7 +163,11 @@ export function QuoteWizard() {
       jobtype: job?.value ?? prev.jobtype,
       zip: params.get("postnr") ?? prev.zip,
       city: params.get("by") ?? prev.city,
+      basement: basement ?? prev.basement,
+      description: prev.description || notes,
     }));
+    if (skipJobStep) setStep(1);
+    started.current = true;
   }, [params]);
 
   const set = (field: keyof Answers) => (value: string) =>
@@ -225,6 +262,28 @@ export function QuoteWizard() {
           </li>
         ))}
       </ol>
+
+      {step > 0 && answers.jobtype && (
+        <div className="mb-4 flex items-start justify-between gap-3 rounded-xl border border-border bg-white px-4 py-3 text-sm">
+          <div className="min-w-0">
+            <p className="text-text-muted">Du har valgt</p>
+            <p className="font-semibold text-ink-900">{answers.jobtype}</p>
+            {answers.description && (
+              <p className="mt-1 whitespace-pre-line text-text-subtle">{answers.description}</p>
+            )}
+          </div>
+          <button
+            type="button"
+            onClick={() => {
+              setError("");
+              setStep(0);
+            }}
+            className="shrink-0 font-medium text-brand-600 underline"
+          >
+            Endre
+          </button>
+        </div>
+      )}
 
       <div className="rounded-2xl border border-border bg-white p-5 shadow-xl shadow-ink-900/5 sm:p-8">
         {step === 0 && (

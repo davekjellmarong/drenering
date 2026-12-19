@@ -10,7 +10,7 @@ import Link from "next/link";
 const LOW = 4000;
 const HIGH = 9000;
 
-const FACTORS = [
+export const FACTORS = [
   {
     id: "dybde",
     label: "Hvor dypt går grunnmuren?",
@@ -83,6 +83,13 @@ export function DreneringKalkulator() {
     const o = f.options.find((x) => x.v === svar[f.id]);
     return o && o.note ? [{ label: f.label, ...o }] : [];
   });
+
+  // Carry the answers over to the quote form so the visitor doesn't start
+  // again there. Only codes go in the URL; QuoteWizard turns them into text.
+  const query = new URLSearchParams({ jobb: "ny-drenering" });
+  if (gyldig) query.set("meter", String(Math.round(meter)));
+  for (const f of FACTORS) if (svar[f.id]) query.set(f.id, svar[f.id]);
+  const tilbudHref = `/tilbud?${query.toString()}`;
 
   const input =
     "mt-1 w-full rounded-lg border border-border bg-white px-3 py-2 text-ink-900";
@@ -172,7 +179,7 @@ export function DreneringKalkulator() {
         )}
       </div>
 
-      <Link href="/tilbud?jobb=ny-drenering" data-cta="calculator"
+      <Link href={tilbudHref} data-cta="calculator"
         className="mt-6 inline-block rounded-lg bg-clay-500 px-5 py-3 font-semibold text-white hover:bg-clay-600">
         Få pris på din bolig
       </Link>
